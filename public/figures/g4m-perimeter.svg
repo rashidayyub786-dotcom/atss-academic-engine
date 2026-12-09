@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180" font-family="sans-serif">
+<rect width="360" height="180" fill="#fff"/>
+<rect x="60" y="30" width="240" height="110" fill="#fde7ea" stroke="#c8102e" stroke-width="4"/>
+<g font-size="16" font-weight="700" fill="#222" text-anchor="middle">
+<text x="180" y="22">6 cm</text><text x="180" y="162">6 cm</text><text x="38" y="90">4 cm</text><text x="324" y="90">4 cm</text></g>
+<text x="180" y="92" text-anchor="middle" font-size="15" fill="#c8102e">P = 6 + 4 + 6 + 4 = 20 cm</text>
+<text x="180" y="176" text-anchor="middle" font-size="12" fill="#555">walk all the way round the edge</text>
+</svg>

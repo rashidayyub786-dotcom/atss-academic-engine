@@ -1,6 +1,9 @@
 # Changelog
 
 
+## v2.6 - 9 Dec 2026
+- Ready lessons: Grade 4 Mathematics (10 topics) with place-value, angles and perimeter diagrams.
+
 ## v2.5 - 9 Dec 2026
 - Ready lessons: Grade 5 Health & PE (4 topics) and Art & Drawing (4 topics) with long-jump and perspective diagrams. Grade 5 now has ready lessons in every subject (70 of 70 library topics).
 

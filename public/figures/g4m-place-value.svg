@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150" font-family="sans-serif">
+<rect width="420" height="150" fill="#fff"/>
+<g font-size="10" font-weight="700" text-anchor="middle">
+<rect x="10" y="10" width="57" height="40" fill="#c8102e"/><text x="38" y="34" fill="#fff">Millions</text>
+<rect x="67" y="10" width="57" height="40" fill="#e05a6a"/><text x="95" y="28" fill="#fff">Hundred</text><text x="95" y="42" fill="#fff">Th.</text>
+<rect x="124" y="10" width="57" height="40" fill="#e05a6a"/><text x="152" y="28" fill="#fff">Ten</text><text x="152" y="42" fill="#fff">Th.</text>
+<rect x="181" y="10" width="57" height="40" fill="#e05a6a"/><text x="209" y="34" fill="#fff">Thousands</text>
+<rect x="238" y="10" width="57" height="40" fill="#333"/><text x="266" y="34" fill="#fff">Hundreds</text>
+<rect x="295" y="10" width="57" height="40" fill="#333"/><text x="323" y="34" fill="#fff">Tens</text>
+<rect x="352" y="10" width="57" height="40" fill="#333"/><text x="380" y="34" fill="#fff">Ones</text>
+</g>
+<g font-size="30" font-weight="700" text-anchor="middle" fill="#222">
+<rect x="10" y="50" width="399" height="50" fill="none" stroke="#999"/>
+<text x="38" y="86" fill="#bbb">0</text><text x="95" y="86">4</text><text x="152" y="86">5</text><text x="209" y="86">6</text><text x="266" y="86">3</text><text x="323" y="86">2</text><text x="380" y="86">0</text>
+</g>
+<text x="210" y="125" text-anchor="middle" font-size="13" fill="#222">456,320 = four hundred fifty-six thousand, three hundred twenty</text>
+<text x="210" y="143" text-anchor="middle" font-size="13" fill="#c8102e">Pakistani system: 4,56,320 = four lakh fifty-six thousand ...</text>
+</svg>
