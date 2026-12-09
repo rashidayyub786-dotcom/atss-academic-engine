@@ -1,6 +1,9 @@
 # Changelog
 
 
+## v3.3 - 9 Dec 2026
+- Ready lessons: Grade 1 AI & Digital Skills (5 topics) and Computer Science (5 topics) with a computer-parts picture.
+
 ## v3.2 - 9 Dec 2026
 - Ready lessons: Grade 1 General Knowledge (5 topics) and Health & PE (4 topics).
 
