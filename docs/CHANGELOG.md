@@ -1,6 +1,9 @@
 # Changelog
 
 
+## v2.9 - 9 Dec 2026
+- Ready lessons: Grade 1 Urdu (6 topics).
+
 ## v2.8 - 9 Dec 2026
 - Ready lessons: Grade 1 English (7 topics) with a Thirsty Crow picture.
 
