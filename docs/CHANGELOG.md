@@ -1,5 +1,7 @@
 # Changelog
 
+## v6.4 - 9 Dec 2026 - Ready lessons: Grade 6 Urdu (7 topics).
+
 ## v6.3 - 9 Dec 2026 - Ready lessons: Grade 6 English (9 topics).
 
 ## v6.2 - 9 Dec 2026 - Ready lessons: Grade 6 Mathematics (10 topics). Middle-school tests are 20 marks.
