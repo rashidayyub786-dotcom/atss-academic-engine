@@ -1,6 +1,9 @@
 # Changelog
 
 
+## v2.4 - 9 Dec 2026
+- Ready lessons: Grade 5 Quran (5 topics: Idgham, Madd, weekly Para target, last ten surahs, meaning of Al-Fatiha), written in Urdu with Arabic examples. Arabic print spacing tightened.
+
 ## v2.3 - 9 Dec 2026
 - Ready lessons: Grade 5 Urdu (7 topics: kinds of verbs, kinds of sentences, proverbs, summary writing, story writing, dialogue writing, central idea of a poem). Passages are original; poem lines are from Allama Iqbal (public domain).
 

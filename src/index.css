@@ -30,7 +30,7 @@ body { @apply bg-white text-ink antialiased; }
 .doc-content hr { margin: 1rem 0; border-color: #999; }
 .doc-content code { font-family: inherit; }
 .lang-ur, .font-urdu { font-family: var(--font-urdu); line-height: 2.3; }
-@media print { .lang-ur { line-height: 2.05; } .lang-ur td, .lang-ur th { line-height: 1.8; } }
+@media print { .lang-ur { line-height: 2.05; } .lang-ar { line-height: 1.75; font-size: 1.05em; } :is(.lang-ur, .lang-ar) :is(td, th) { line-height: 1.7; } }
 .lang-ar { font-family: var(--font-arabic); line-height: 2; font-size: 1.1em; }
 /* English words inside RTL text keep a readable font */
 .lang-ur :is(code, .ltr), .lang-ar :is(code, .ltr) { font-family: system-ui, sans-serif; direction: ltr; unicode-bidi: isolate; }
