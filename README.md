@@ -8,7 +8,7 @@ Built and maintained by Claude (the only AI developer and AI provider for this p
 ## How teachers use it
 1. Classes (Play Group to Grade 10) and age-appropriate subjects are preloaded. **School Setup** lets you add sections or change the period length (default 35 minutes).
 2. **Settings & Backup**: paste the Claude API key once on each computer.
-3. **Topics**: choose class and subject, type topics one per line, press "Add topics".
+3. **Topics**: choose class and subject, tick ready-made topics (or type your own) and press **Add & prepare everything**.
 4. Open a topic and press **Generate full pack**. Read each draft, edit if needed, press **Approve**.
 5. **A4 print preview**: choose teacher copy, student copy or answer key, then Print / Save as PDF.
 6. **Add to diary**, then mark the lesson Completed, Partly done or Not taught. Print the weekly diary.

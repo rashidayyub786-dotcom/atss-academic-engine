@@ -1,0 +1,192 @@
+## Grade 9 | English
+Grammar > Tenses review and usage :: present perfect vs simple past
+Grammar > Articles and determiners :: the Indus, a university
+Grammar > Active and passive voice :: The letter has been posted.
+Grammar > Direct and indirect narration :: all sentence types
+Grammar > Punctuation :: semicolon and colon
+Reading > Comprehension of prose lessons :: questions on a textbook-style passage
+Poetry > Poem appreciation: theme and summary :: identifying the central idea
+Writing > Letter and application writing :: application to the principal
+Writing > Story writing :: moral stories with a clear ending
+Writing > Dialogue writing :: between a doctor and a patient
+Translation > Urdu to English paragraph translation :: idiomatic translation
+## Grade 9 | Urdu
+نثر > سبق کا خلاصہ اور سوالات :: مصنف کا تعارف
+نظم > نظم کی تشریح :: مرکزی خیال، حوالہ متن
+غزل > اشعار کی تشریح :: سیاق و سباق
+قواعد > اسم، فعل، حرف :: اقسام اور مثالیں
+قواعد > محاورات و ضرب الامثال :: جملوں میں استعمال
+تحریر > خط و درخواست :: مدیر کے نام خط
+تحریر > مضمون نویسی :: "سائنس کے کرشمے"
+تحریر > مکالمہ و کہانی :: اخلاقی سبق کے ساتھ
+## Grade 9 | Mathematics
+Matrices > Matrices and determinants :: |2 3; 1 4| = 5
+Real Numbers > Real and complex numbers :: i² = −1
+Logarithms > Laws of logarithms :: log(ab) = log a + log b
+Algebra > Algebraic expressions and formulas :: (a + b)³
+Algebra > Factorisation :: x² + 5x + 6 = (x + 2)(x + 3)
+Algebra > HCF and LCM of polynomials :: by factorisation
+Algebra > Linear equations and inequalities :: 2x + 3 < 7
+Geometry > Linear graphs :: y = 2x + 1
+Geometry > Congruent triangles theorems :: proofs
+Geometry > Parallelograms and triangles :: opposite sides equal
+Geometry > Practical geometry: triangles :: construct with given sides
+## Grade 9 | Quran (Nazra / Tarjuma)
+Tarjuma > Selected surahs with translation :: Surah Al-Anfal (selected)
+Tarjuma > Word-by-word translation practice :: لفظی ترجمہ
+Reflection > Lessons for daily life :: trust and justice
+Tajweed > Fluent recitation assessment :: recite one ruku
+## Grade 9 | Islamiat
+قرآن > منتخب آیات کا ترجمہ و تشریح :: آیات کا مفہوم
+حدیث > منتخب احادیث :: اعمال کا دارومدار نیت پر ہے
+عقائد > توحید، رسالت، آخرت :: عقلی و نقلی دلائل
+عبادات > نماز، روزہ، زکوٰۃ، حج کی حکمت :: فرد اور معاشرے پر اثرات
+سیرت > نبی ﷺ بطور معلم و منتظم :: ریاست مدینہ
+اخلاق > حسن اخلاق :: صدق، امانت، ایفائے عہد
+## Grade 9 | AI & Digital Skills
+Programming > Python: data structures :: lists, dictionaries
+Programming > Project: student grade report generator (sample data) :: average and grade
+AI Applications > AI in health, farming and education :: crop disease detection
+Prompt Engineering > Structured prompts for writing and research :: outline → draft → check
+Data Literacy > Spreadsheet data analysis and charts :: pivot-style summaries
+Digital Skills > Freelancing fundamentals (age-appropriate, supervised) :: portfolio, client brief, honesty
+Responsible AI > Bias, privacy and copyright :: check facts, respect creators
+## Grade 9 | Computer Science
+Problem Solving > Problem-solving steps and algorithms :: define, plan, solve, test
+Problem Solving > Flowcharts and pseudocode :: find the largest of three numbers
+Binary System > Number systems and conversions :: 25 = 11001₂
+Networks > Networks and the internet :: topologies: star, bus
+Data & Privacy > Data and privacy :: encryption basics
+Designing Websites > HTML basics :: tags, links, images
+Programming > Programming fundamentals :: variables, data types
+## Grade 9 | Biology
+Introduction > Introduction to biology and its branches :: zoology, botany
+Introduction > Solving a biological problem :: scientific method with malaria example
+Biodiversity > Classification and five kingdoms :: binomial nomenclature
+Cells > Cell structure and functions :: mitochondria are the powerhouse
+Cells > Cell cycle: mitosis and meiosis :: stages of mitosis
+Enzymes > Enzymes and their action :: lock-and-key model
+Bioenergetics > Photosynthesis and respiration :: 6CO₂ + 6H₂O → C₆H₁₂O₆ + 6O₂
+Nutrition > Human nutrition and digestion :: balanced diet and digestive enzymes
+Transport > Transport in plants and humans :: xylem, phloem, heart
+## Grade 9 | Chemistry
+Fundamentals > Fundamentals of chemistry :: atomic mass, mole concept
+Atomic Structure > Structure of the atom :: electronic configuration of Na: 2, 8, 1
+Periodic Table > Periodic table and periodicity :: groups and periods
+Bonding > Chemical bonding :: ionic NaCl, covalent H₂O
+States of Matter > Physical states of matter :: gas laws (Boyle's law)
+Solutions > Solutions and concentration :: molarity
+Electrochemistry > Oxidation and reduction :: electrolysis of water
+Chemical Reactivity > Metals and non-metals :: reactivity series
+## Grade 9 | Physics
+Physical Quantities > Physical quantities and measurement :: vernier callipers
+Kinematics > Motion: distance, speed, acceleration :: v = u + at
+Dynamics > Newton's laws of motion :: F = ma
+Turning Effect > Moments and equilibrium :: see-saw balance
+Gravitation > Law of gravitation :: g = 9.8 m/s²
+Work & Energy > Work, energy and power :: W = Fd
+Matter > Properties of matter: pressure and density :: ρ = m/V
+Thermal Physics > Thermal properties of matter :: specific heat capacity
+Thermal Physics > Transfer of heat :: conduction in metals
+## Grade 9 | Pakistan Studies
+Ideology > Ideological basis of Pakistan :: Two-Nation Theory
+History > Making of Pakistan :: Pakistan Resolution 1940
+History > Role of Allama Iqbal and Quaid-e-Azam :: Allahabad Address 1930
+Early Years > Problems after independence :: refugees, Kashmir issue
+Constitution > Constitutional development :: 1956, 1962, 1973 constitutions
+Geography > Land and climate of Pakistan :: northern mountains, Indus plain
+## Grade 10 | English
+Grammar > Clauses and sentence types :: compound and complex sentences
+Grammar > Modals and conditionals :: third conditional
+Grammar > Correction of common errors :: "He don't" → "He doesn't"
+Reading > Comprehension and summary writing :: unseen passage
+Poetry > Critical appreciation of poems :: tone and poetic devices
+Writing > Essay writing :: "Role of Youth in Nation Building"
+Writing > Letter, application and email :: job enquiry email
+Writing > Paragraph and précis :: 300 → 100 words
+Translation > Urdu to English translation :: paragraph practice
+Speaking > Interview and presentation skills :: answering confidently
+## Grade 10 | Urdu
+نثر > نصابی اسباق کا تجزیہ :: سبق کا مرکزی خیال
+نظم > منتخب نظموں کی تشریح :: شاعر کا پیغام
+غزل > غزل کی تشریح :: اشعار کا مفہوم
+قواعد > صنائع بدائع :: تشبیہ، استعارہ، تلمیح
+تحریر > مضمون نویسی :: "محنت کامیابی کی کنجی ہے"
+تحریر > خلاصہ اور تلخیص :: سبق کا خلاصہ
+تحریر > خطوط و درخواستیں :: دوست کے نام خط
+## Grade 10 | Mathematics
+Quadratics > Quadratic equations :: x² − 5x + 6 = 0 → x = 2, 3
+Quadratics > Nature of roots :: discriminant b² − 4ac
+Variation > Ratio, proportion and variation :: y ∝ x
+Algebra > Partial fractions :: 1/(x(x + 1)) = 1/x − 1/(x + 1)
+Sets > Sets and functions :: domain and range
+Statistics > Basic statistics :: mean, median, mode of grouped data
+Trigonometry > Introduction to trigonometry :: sin 30° = 1/2
+Geometry > Projection of a side of a triangle :: obtuse and acute cases
+Geometry > Chords and arcs of a circle :: equal chords, equal arcs
+Geometry > Tangent to a circle :: tangent ⟂ radius
+Geometry > Practical geometry: circles :: inscribed circle
+## Grade 10 | Quran (Nazra / Tarjuma)
+Tarjuma > Selected surahs with translation :: Surah Al-Hashr (last ayaat)
+Tarjuma > Grammar in translation :: verb forms in ayaat
+Reflection > Quranic guidance for youth :: honesty, hard work
+Tajweed > Fluent recitation assessment :: recite with tajweed rules
+## Grade 10 | Islamiat
+قرآن > منتخب آیات کا ترجمہ و تشریح :: حقوق و فرائض
+حدیث > منتخب احادیث کی تشریح :: مسلمان مسلمان کا بھائی ہے
+اسلامی معاشرہ > اسلامی معاشرت کے اصول :: مساوات اور عدل
+معیشت > اسلام کا معاشی نظام :: حلال کمائی، سود کی ممانعت
+سیرت > خلفائے راشدین کا طرز حکمرانی :: مشاورت
+اخلاق > جدید مسائل اور اسلامی رہنمائی :: سوشل میڈیا کے آداب
+## Grade 10 | AI & Digital Skills
+Programming > Python: files and simple data analysis :: read a CSV of sample marks
+Automation > Automating everyday tasks :: rename many files with a script
+AI Applications > Building a simple chatbot flow :: FAQ bot for school admissions
+Prompt Engineering > Advanced prompting and evaluation :: compare two AI answers
+Capstone > Capstone project planning :: problem, users, solution, demo
+Digital Skills > Portfolio and freelancing preparation (supervised) :: profile, pricing basics, scam safety
+Responsible AI > Ethics, law and careers in AI :: data protection and jobs
+## Grade 10 | Computer Science
+Programming > Introduction to C/Python programming :: printf / print
+Programming > Data types, input and output :: int, float, char
+Programming > Control structures: if-else, switch :: grade from marks
+Programming > Loops: for, while :: sum of 1 to 100
+Programming > Arrays and functions :: average of array elements
+Web > HTML forms and CSS :: a contact form
+Applications > Computer applications in society :: e-commerce, e-government
+## Grade 10 | Biology
+Gaseous Exchange > Gaseous exchange in plants and humans :: stomata, alveoli
+Homeostasis > Homeostasis and excretion :: kidney structure
+Coordination > Nervous and hormonal coordination :: reflex arc
+Support > Support and movement :: human skeleton and joints
+Reproduction > Reproduction in plants and animals :: asexual vs sexual
+Inheritance > Inheritance and genetics :: Mendel's laws
+Evolution > Man and his environment :: ecosystem and food webs
+Biotechnology > Biotechnology :: insulin production
+Pharmacology > Pharmacology :: antibiotics and vaccines
+## Grade 10 | Chemistry
+Equilibrium > Chemical equilibrium :: reversible reactions, Le Chatelier
+Acids & Bases > Acids, bases and salts :: pH scale
+Organic > Organic chemistry :: alkanes, functional groups
+Hydrocarbons > Hydrocarbons :: methane, ethene, ethyne
+Biochemistry > Biochemistry :: carbohydrates, proteins, lipids
+Environment > Environmental chemistry: atmosphere :: ozone depletion
+Environment > Environmental chemistry: water :: water hardness and treatment
+Industry > Chemical industries :: Solvay process, urea
+## Grade 10 | Physics
+Oscillations > Simple harmonic motion :: simple pendulum
+Waves > Sound :: echo and speed of sound
+Optics > Geometrical optics :: lens formula 1/f = 1/u + 1/v
+Electrostatics > Electrostatics :: Coulomb's law
+Current Electricity > Current electricity :: Ohm's law V = IR
+Electromagnetism > Electromagnetism :: motor and generator
+Electronics > Basic electronics :: logic gates AND, OR, NOT
+Communication > Information and communication technology :: fibre optics
+Nuclear Physics > Atomic and nuclear physics :: radioactivity and half-life
+## Grade 10 | Pakistan Studies
+Geography > Land and climate of Pakistan :: climatic regions
+Resources > Natural resources :: water, forests, minerals
+Economy > Industrial and economic development :: textile industry, remittances
+Population > Population, society and culture :: literacy rate and languages
+Foreign Policy > Foreign policy of Pakistan :: relations with China and neighbours
+Development > Pakistan in the modern world :: CPEC, IT exports

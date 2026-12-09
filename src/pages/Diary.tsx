@@ -15,12 +15,12 @@ export function nextSchoolDay(date: string): string {
   if (d.getUTCDay() === 0) d = new Date(d.getTime() + 86400000)
   return iso(d)
 }
-export const STATUS_LABEL: Record<DiaryStatus, string> = { completed: 'Completed', partial: 'Partly done', not_taught: 'Not taught' }
+export const STATUS_LABEL: Record<DiaryStatus, string> = { planned: 'Planned (confirm after class)', completed: 'Completed', partial: 'Partly done', not_taught: 'Not taught' }
 
 export default function Diary() {
   const [params] = useSearchParams()
   const nav = useNavigate()
-  const [anchor, setAnchor] = useState(iso(new Date()))
+  const [anchor, setAnchor] = useState(params.get('week') || iso(new Date()))
   const [from, to] = useMemo(() => weekRange(anchor), [anchor])
   const entries = useLiveQuery(() => db.diary.where('date').between(from, to, true, true).sortBy('date'), [from, to], [])
   const topics = useLiveQuery(() => db.topics.toArray(), [], [])
@@ -50,7 +50,7 @@ export default function Diary() {
       {entries.length === 0 ? <Card><Empty>No diary entries this week. Open a topic and press "Add to diary".</Empty></Card> : entries.map((e) => {
         const { t, label } = info(e)
         return (
-          <Card key={e.id} title={`${e.date} · ${label}`} actions={<Badge tone={e.status === 'completed' ? 'green' : e.status === 'partial' ? 'amber' : 'red'}>{STATUS_LABEL[e.status]}</Badge>}>
+          <Card key={e.id} title={`${e.date} · ${label}`} actions={<Badge tone={e.status === 'completed' ? 'green' : e.status === 'planned' ? 'gray' : e.status === 'partial' ? 'amber' : 'red'}>{STATUS_LABEL[e.status]}</Badge>}>
             <div className={focus === e.id ? 'ring-2 ring-brand rounded p-2' : ''}>
               <p className="text-sm mb-2">Topic: {t ? <Link className="text-brand underline" to={`/topics/${t.id}`}>{t.title}</Link> : '(deleted)'}</p>
               <div className="grid md:grid-cols-2 gap-x-4">
@@ -63,7 +63,7 @@ export default function Diary() {
                 <Field label="Remarks / difficulties"><TextArea rows={3} value={e.remarks} onChange={(ev) => update(e.id!, { remarks: ev.target.value })} /></Field>
               </div>
               <div className="flex gap-2">
-                {e.status !== 'completed' && <Button onClick={() => reschedule(e)}>Reschedule to {nextSchoolDay(e.date)}</Button>}
+                {(e.status === 'partial' || e.status === 'not_taught') && <Button onClick={() => reschedule(e)}>Reschedule to {nextSchoolDay(e.date)}</Button>}
                 <Button variant="danger" onClick={() => confirm('Delete this diary entry?') && db.diary.delete(e.id!)}>Delete</Button>
               </div>
             </div>

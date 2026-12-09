@@ -19,7 +19,7 @@ export interface GeneratedDoc {
   id?: number; topicId: number; kind: DocKind; level?: Level; version: number
   status: DocStatus; source: Source; content: string; createdAt: string; updatedAt: string
 }
-export type DiaryStatus = 'completed' | 'partial' | 'not_taught'
+export type DiaryStatus = 'planned' | 'completed' | 'partial' | 'not_taught'
 export interface DiaryEntry {
   id?: number; topicId: number; date: string; status: DiaryStatus
   taught: string; classwork: string; homework: string; remarks: string

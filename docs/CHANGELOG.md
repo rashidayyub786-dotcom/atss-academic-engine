@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.4 - 9 Dec 2026
+- Ready-made topic library: 824 starter topics with examples for every class (Play Group to Grade 10) and subject. Written by Claude, not an official syllabus.
+- "Add & prepare everything": one click adds the chosen topics, generates lesson plan, 3 worksheets, homework, test and a planned diary entry.
+- Diary status "Planned" until the teacher confirms after class.
+
 ## v0.3 - 9 Dec 2026
 - All ATSS classes and age-appropriate subjects preloaded on first use.
 - Lesson plans fit the period length (default 35 min) with a minute-by-minute table, start-of-period revision and end-of-period recall questions.

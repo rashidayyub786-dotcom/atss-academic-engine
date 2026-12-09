@@ -1,0 +1,193 @@
+## Grade 1 | English
+Phonics > Long vowel sounds (magic e) :: cap → cape, kit → kite
+Grammar > Nouns: people, places, things :: teacher, Haripur, bag
+Grammar > Singular and plural (-s) :: one book, two books
+Grammar > Articles a and an :: a cat, an egg
+Reading > Reading a short story :: "The Thirsty Crow"
+Writing > Capital letters and full stops :: "My name is Ahmed."
+Speaking > Talking about my family :: "I have one sister."
+## Grade 1 | Urdu
+قواعد > اسم :: احمد، لاہور، کتاب
+الفاظ > واحد جمع :: کتاب، کتابیں
+الفاظ > متضاد الفاظ :: دن، رات
+پڑھنا > آسان کہانی پڑھنا :: "خرگوش اور کچھوا"
+لکھنا > جملے مکمل کرنا :: "میں ___ جاتا ہوں۔" (سکول)
+نظم > نظم پڑھنا اور سمجھنا :: "لب پہ آتی ہے دعا"
+## Grade 1 | Mathematics
+Numbers > Numbers up to 100 :: 67 = 6 tens 7 ones
+Numbers > Ordinal numbers :: 1st, 2nd, 3rd
+Addition > Adding 2-digit numbers without carrying :: 23 + 14 = 37
+Subtraction > Subtracting 2-digit numbers without borrowing :: 48 − 15 = 33
+Measurement > Measuring with non-standard units :: the table is 6 hand-spans long
+Time > Reading o'clock :: the short hand on 3 means 3 o'clock
+Shapes > Sides and corners of shapes :: a square has 4 sides
+## Grade 1 | Quran (Nazra / Tarjuma)
+Nazra > Reading with harakaat and sukoon :: أَنْ، مِنْ
+Nazra > Shaddah :: رَبَّ
+Short Surahs > Surah Al-Asr :: وَالْعَصْرِ
+Short Surahs > Surah Al-Feel :: أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ
+Duas > Dua when leaving home :: بِسْمِ اللّٰهِ تَوَكَّلْتُ عَلَى اللّٰهِ
+## Grade 1 | Islamiat
+قرآن > سورۃ الفاتحہ کا مفہوم :: اللہ سے سیدھے راستے کی دعا
+عقائد > توحید :: اللہ ایک ہے
+عبادات > وضو کے فرائض :: منہ دھونا، کہنیوں تک ہاتھ دھونا
+سیرت > نبی ﷺ کا بچپن :: حضرت حلیمہ سعدیہؓ کے پاس پرورش
+اخلاق > ہمسایوں کے حقوق :: ہمسائے کو تکلیف نہ دینا
+## Grade 1 | General Knowledge
+Living Things > Living and non-living things :: a bird is living, a stone is not
+Our Body > Keeping clean :: brush teeth twice a day
+Water > Uses of water :: drinking, washing, watering plants
+Our Country > Provinces of Pakistan :: Khyber Pakhtunkhwa, Punjab
+Safety > Fire safety :: never play with matches
+## Grade 1 | Art & Drawing
+Drawing > Drawing a landscape :: hills, sun and a tree
+Colouring > Mixing colours :: blue + yellow = green
+Craft > Paper boat :: fold a square sheet
+Calligraphy > Writing "اللہ" in big letters :: outline and colour
+## Grade 1 | AI & Digital Skills
+Unplugged > Sequencing pictures :: seed → plant → flower
+Unplugged > Directions: left, right, forward :: guide a friend to the door
+Computer Basics > Turning a computer on and off safely :: use the start menu
+What is AI? > Machines that learn :: a phone that recognises your face
+Safety > Personal information :: never share your home address online
+## Grade 1 | Health & Physical Education
+Health > Healthy food plate :: fruits, vegetables, milk
+Health > Hand washing steps :: soap for 20 seconds
+PE > Running and stopping games :: "Red light, green light"
+PE > Throwing and catching a ball :: two-hand catch
+## Grade 1 | Computer Science
+Computer Basics > What is a computer :: a machine that helps us work
+Computer Basics > Parts of a computer :: monitor, CPU, keyboard
+Computer Basics > Uses of computers :: school, bank, hospital
+Mouse Skills > Click, double-click and drag :: drag a shape into a box
+Paint > Drawing with a paint program :: draw a circle and fill colour
+## Grade 2 | English
+Grammar > Proper and common nouns :: Ali (proper), boy (common)
+Grammar > Pronouns :: he, she, it, they
+Grammar > Action words (verbs) :: run, eat, write
+Grammar > Adjectives :: a red ball, a tall tree
+Reading > Comprehension: finding answers in a text :: "Where did Sara go?"
+Writing > Writing 5 sentences about my school :: "My school is big."
+Speaking > Asking and answering questions :: "What is your favourite colour?"
+## Grade 2 | Urdu
+قواعد > اسم اور فعل :: لڑکا (اسم)، کھیلتا ہے (فعل)
+قواعد > مذکر مؤنث :: لڑکا، لڑکی
+الفاظ > ہم آواز الفاظ :: سال، شال
+فہم عبارت > سبق پڑھ کر سوالات کے جواب :: "قائداعظم کہاں پیدا ہوئے؟"
+تحریر > اپنے بارے میں پانچ جملے :: "میرا نام ___ ہے۔"
+املا > مشکل الفاظ کا املا :: خوبصورت، ضروری
+## Grade 2 | Mathematics
+Numbers > Numbers up to 1000 :: 452 = 4 hundreds 5 tens 2 ones
+Addition > Adding with carrying :: 38 + 25 = 63
+Subtraction > Subtracting with borrowing :: 52 − 27 = 25
+Multiplication > Multiplication as repeated addition :: 3 + 3 + 3 + 3 = 4 × 3
+Multiplication > Tables of 2, 5 and 10 :: 5 × 7 = 35
+Fractions > Half and quarter :: half of a roti
+Time > Half past and quarter past :: 2:30 is half past two
+Money > Adding rupees :: Rs 20 + Rs 50 = Rs 70
+## Grade 2 | Quran (Nazra / Tarjuma)
+Nazra > Madd letters :: قَالَ، قِيْلَ، يَقُوْلُ
+Nazra > Reading Para 1 (first pages) :: Surah Al-Baqarah opening
+Short Surahs > Surah Quraish :: لِإِيْلَافِ قُرَيْشٍ
+Short Surahs > Surah Al-Ma'un :: أَرَأَيْتَ الَّذِيْ
+Duas > Dua for knowledge :: رَبِّ زِدْنِيْ عِلْمًا
+## Grade 2 | Islamiat
+قرآن > سورۃ الاخلاص کا مفہوم :: اللہ ایک اور بے نیاز ہے
+عبادات > نماز کی رکعات :: فجر کی دو فرض رکعات
+سیرت > ہجرت مدینہ :: مکہ سے مدینہ کا سفر
+اخلاق > امانت داری :: نبی ﷺ کو "الامین" کہا جاتا تھا
+اسلامی تہوار > عید الفطر اور عید الاضحیٰ :: رمضان کے بعد عید الفطر
+## Grade 2 | General Knowledge
+Plants > What plants need :: sunlight, water, air, soil
+Animals > Animal homes :: a bird lives in a nest
+Our Earth > Land and water :: oceans, rivers, mountains
+Pakistan > Famous places :: Badshahi Mosque, Faisal Mosque
+Good Habits > Saving water and electricity :: switch off the fan
+## Grade 2 | Art & Drawing
+Drawing > Drawing animals with shapes :: a cat from two circles
+Craft > Paper chain :: strips joined in loops
+Painting > Water colours basics :: wet brush, light colours
+Islamic Art > Simple geometric pattern :: star from two squares
+## Grade 2 | AI & Digital Skills
+Unplugged > Writing an algorithm :: steps to brush your teeth
+Unplugged > Finding mistakes in steps (debugging) :: socks after shoes is wrong
+AI Around Us > Voice assistants and maps :: maps show the shortest road
+Digital Creativity > Drawing on a tablet or computer :: draw your favourite fruit
+Safety > Telling an adult if something online scares you :: tell your teacher
+## Grade 2 | Health & Physical Education
+Health > Food groups :: energy food: rice, roti
+Health > Sleep and rest :: 9–10 hours of sleep
+PE > Balance and hopping :: hop on one foot
+PE > Team games and fair play :: passing the ball
+## Grade 2 | Computer Science
+Keyboard > Keys of the keyboard :: Enter, Space, Shift
+Typing > Typing your name :: capital first letter with Shift
+Paint > Shapes and colours in Paint :: draw a house
+Files > Saving your work :: File → Save
+Safety > Sitting correctly at a computer :: back straight, screen at eye level
+## Grade 3 | English
+Grammar > Simple present tense :: She reads a book.
+Grammar > Simple past tense :: He played cricket yesterday.
+Grammar > Prepositions of place :: in, on, under, behind
+Grammar > Conjunctions and, but, because :: I was tired but I finished.
+Vocabulary > Synonyms and antonyms :: big – large, hot – cold
+Reading > Story elements: characters and setting :: "The Lion and the Mouse"
+Writing > Writing a short paragraph :: "My Best Friend"
+Speaking > Short oral presentation :: 1 minute about my hobby
+## Grade 3 | Urdu
+قواعد > صفت :: اچھا لڑکا، سرخ پھول
+قواعد > زمانہ حال، ماضی :: وہ پڑھتا ہے، وہ پڑھتا تھا
+الفاظ > مترادف :: آسمان، فلک
+فہم عبارت > سبق کا خلاصہ :: سبق کو تین جملوں میں لکھنا
+تحریر > درخواست لکھنا :: چھٹی کی درخواست
+تحریر > کہانی مکمل کرنا :: "لالچی کتا"
+نظم > نظم کا مفہوم :: "ہمارا پاکستان"
+## Grade 3 | Mathematics
+Numbers > Numbers up to 10,000 :: 7,305
+Multiplication > Tables 2 to 10 :: 7 × 8 = 56
+Multiplication > Multiplying 2-digit by 1-digit :: 24 × 3 = 72
+Division > Division as sharing :: 12 sweets ÷ 3 children = 4 each
+Fractions > Equal parts and comparing fractions :: 1/2 > 1/4
+Measurement > Length in cm and m :: 100 cm = 1 m
+Geometry > Lines, rays and angles :: a corner of a page is a right angle
+Data > Pictographs :: 1 picture = 2 students
+## Grade 3 | Quran (Nazra / Tarjuma)
+Nazra > Rules of noon sakin (simple) :: مِنْ رَبِّهِمْ
+Nazra > Continuing Para reading :: daily 1 page with tajweed
+Short Surahs > Surah Al-Kafirun :: قُلْ يَا أَيُّهَا الْكَافِرُوْنَ
+Short Surahs > Surah An-Nasr :: إِذَا جَاءَ نَصْرُ اللّٰهِ
+Duas > Dua at the end of a gathering :: سُبْحَانَكَ اللّٰهُمَّ وَبِحَمْدِكَ
+## Grade 3 | Islamiat
+قرآن > قرآن مجید کا تعارف :: 114 سورتیں، 30 پارے
+عقائد > رسالت :: حضرت محمد ﷺ آخری نبی ہیں
+عبادات > روزہ :: سحری اور افطاری
+سیرت > غار حرا اور پہلی وحی :: "اقرأ"
+اخلاق > صبر :: مشکل میں صبر کرنا
+## Grade 3 | General Knowledge
+Science > States of matter :: ice, water, steam
+Science > Our solar system :: the Earth goes around the Sun
+Environment > Pollution and cleanliness :: throw rubbish in the bin
+Pakistan > National heroes :: Quaid-e-Azam, Allama Iqbal
+Maps > Directions on a map :: North, South, East, West
+## Grade 3 | Art & Drawing
+Drawing > Drawing people (simple proportions) :: head, body, limbs
+Painting > Warm and cool colours :: red is warm, blue is cool
+Craft > Clay pots :: coil method
+Calligraphy > Writing Bismillah with a broad pen :: practise strokes
+## Grade 3 | AI & Digital Skills
+Unplugged > Loops: repeating steps :: "jump 3 times" instead of jump, jump, jump
+Block Coding > Moving a sprite :: move 10 steps, turn 90°
+What is AI? > How machines learn from examples :: showing many cat pictures
+Digital Creativity > Making a digital greeting card :: Eid card with text and picture
+Safety > Strong passwords :: mix letters and numbers
+## Grade 3 | Health & Physical Education
+Health > Dental care :: brush, floss, fewer sweets
+Health > First aid for small cuts :: wash, cover with a bandage
+PE > Skipping rope :: count 20 skips
+PE > Relay races :: passing the baton
+## Grade 3 | Computer Science
+Word Processing > Typing and editing text :: backspace and delete
+Word Processing > Bold, italic, underline :: make the title bold
+Files > Folders and files :: save in "My Work" folder
+Internet > What is the internet :: a network of computers
+Safety > Safe searching with an adult :: kid-safe search

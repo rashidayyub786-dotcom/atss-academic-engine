@@ -1,19 +1,12 @@
 import { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
-import { db, type DocKind, type GeneratedDoc, type Level } from '../lib/db'
-import { extractSection, generateDoc } from '../lib/generate'
+import { db, type GeneratedDoc } from '../lib/db'
+import { ensureDiaryEntry, FULL_PACK, generateDoc } from '../lib/generate'
 import { KIND_LABEL } from '../lib/prompts'
 import { Badge, Button, Card, Empty } from '../components/ui'
 
-const JOBS: { kind: DocKind; level?: Level; label: string }[] = [
-  { kind: 'lesson_plan', label: 'Lesson Plan' },
-  { kind: 'worksheet', level: 'foundation', label: 'Worksheet (Foundation)' },
-  { kind: 'worksheet', level: 'standard', label: 'Worksheet (Standard)' },
-  { kind: 'worksheet', level: 'challenge', label: 'Worksheet (Challenge)' },
-  { kind: 'homework', label: 'Homework' },
-  { kind: 'test', label: 'Topic Test' },
-]
+const JOBS = FULL_PACK
 
 export const statusTone = (s: GeneratedDoc['status']) => (s === 'approved' ? 'green' : s === 'draft' ? 'amber' : 'gray')
 
@@ -33,22 +26,12 @@ export default function TopicView() {
     setError('')
     for (const j of jobs) {
       setBusy(`Claude is writing: ${j.label}…`)
-      try { await generateDoc(topic, j.kind, j.level) } catch (e) { setError((e as Error).message); break }
+      try { await generateDoc(topic, j.kind, j.level) } catch (e) { setError((e as Error).message); setBusy(''); return }
     }
+    if (jobs.some((j) => j.kind === 'lesson_plan')) await ensureDiaryEntry(topic)
     setBusy('')
   }
-  const addDiary = async () => {
-    const plan = docs.find((d) => d.kind === 'lesson_plan' && d.status === 'approved')
-    const hw = docs.find((d) => d.kind === 'homework' && d.status === 'approved')
-    const entryId = await db.diary.add({
-      topicId: id, date: topic.plannedDate, status: 'completed',
-      taught: plan ? extractSection(plan.content, /learning outcomes/i) : topic.title,
-      classwork: plan ? extractSection(plan.content, /classwork/i) : '',
-      homework: plan ? extractSection(plan.content, /^#+\s*\d*\.?\s*homework/i) : hw ? 'See approved homework sheet' : '',
-      remarks: '',
-    })
-    nav(`/diary?focus=${entryId}`)
-  }
+  const addDiary = async () => nav(`/diary?focus=${await ensureDiaryEntry(topic)}&week=${topic.plannedDate}`)
   const del = async () => {
     if (!confirm('Delete this topic and all its documents and diary entries?')) return
     await db.transaction('rw', db.topics, db.docs, db.diary, async () => {
@@ -61,7 +44,7 @@ export default function TopicView() {
   return (
     <>
       <Link to="/topics" className="text-sm text-brand underline">← All topics</Link>
-      <Card title={topic.title} actions={<><Button variant="ghost" onClick={addDiary}>Add to diary</Button><Button variant="danger" onClick={del}>Delete topic</Button></>}>
+      <Card title={topic.title} actions={<><Button variant="ghost" onClick={addDiary}>Open diary entry</Button><Button variant="danger" onClick={del}>Delete topic</Button></>}>
         <p className="text-sm text-gray-700">{cls?.grade}{cls?.section && ` - ${cls.section}`} · {sub?.name} · {topic.chapter || 'No chapter'} · {topic.plannedDate} · {topic.periods} period(s)</p>
         {topic.notes && <p className="text-sm text-gray-500 mt-1">Notes: {topic.notes}</p>}
       </Card>

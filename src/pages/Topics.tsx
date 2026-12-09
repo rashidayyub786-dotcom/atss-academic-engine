@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db, now } from '../lib/db'
 import { subjectFits } from '../lib/defaults'
+import TopicLibrary from '../components/TopicLibrary'
 import { Badge, Button, Card, Empty, Field, Input, Select, TextArea } from '../components/ui'
 
 const today = () => new Date().toISOString().slice(0, 10)
@@ -44,10 +45,15 @@ export default function Topics() {
 
   return (
     <>
-      <Card title="Add topics">
-        <div className="grid md:grid-cols-3 gap-x-4">
+      <Card title="Choose class and subject">
+        <div className="grid md:grid-cols-2 gap-x-4">
           <Field label="Class"><Select value={cId} onChange={(e) => setClassId(+e.target.value)}>{classes.map((c) => <option key={c.id} value={c.id}>{label(c.id!)}</option>)}</Select></Field>
           <Field label="Subject"><Select value={sId} onChange={(e) => setSubjectId(+e.target.value)}>{fitting.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}</Select></Field>
+        </div>
+      </Card>
+      <TopicLibrary key={`${cId}-${sId}`} classId={cId} subjectId={sId} grade={grade ?? ''} subject={subjects.find((s) => s.id === sId)?.name ?? ''} />
+      <Card title="Add your own topics">
+        <div className="grid md:grid-cols-3 gap-x-4">
           <Field label="Chapter / Unit"><Input value={chapter} onChange={(e) => setChapter(e.target.value)} placeholder="e.g. Unit 3: Fractions" /></Field>
           <Field label="First teaching date"><Input type="date" value={date} onChange={(e) => setDate(e.target.value)} /></Field>
           <Field label="Periods per topic"><Input type="number" min={1} max={10} value={periods} onChange={(e) => setPeriods(Math.max(1, +e.target.value))} /></Field>

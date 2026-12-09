@@ -1,0 +1,153 @@
+# Format: "## Class | Subject" then lines "Chapter > Topic :: Example". ATSS starter list, written by Claude, aligned in spirit with SNC/KP early-years outcomes; not an official list.
+## Play Group | English
+Listening & Speaking > Greetings and my name :: "Hello, my name is Ali."
+Phonics > Letter sounds a, b, c :: a for apple, b for ball, c for cat
+Phonics > Letter sounds d to h :: d for dog, f for fish
+Vocabulary > Colours :: red apple, yellow banana
+Vocabulary > Body parts :: eyes, nose, hands
+Rhymes > Action rhymes :: "Head, shoulders, knees and toes"
+Pre-writing > Standing, sleeping and slanting lines :: | — /
+## Play Group | Urdu
+سننا اور بولنا > سلام اور تعارف :: "السلام علیکم، میرا نام سارہ ہے۔"
+حروف شناسی > ا سے ث تک حروف کی پہچان :: ا سے انار، ب سے بکری
+حروف شناسی > ج سے خ تک حروف :: ج سے جہاز، چ سے چڑیا
+ذخیرہ الفاظ > پھلوں کے نام :: سیب، آم، کیلا
+نظمیں > آسان نظمیں :: "مچھلی جل کی رانی ہے"
+تحریر سے پہلے > لکیریں اور دائرے :: آڑی، سیدھی لکیریں
+## Play Group | Mathematics
+Pre-number > Big and small :: an elephant is big, an ant is small
+Pre-number > Sorting by colour and shape :: put all red blocks together
+Numbers > Counting 1 to 5 :: 3 pencils
+Numbers > Counting 6 to 10 :: 7 marbles
+Shapes > Circle, square, triangle :: a roti is a circle
+Patterns > Simple patterns :: red, blue, red, blue, ...
+## Play Group | Quran (Nazra / Tarjuma)
+Noorani Qaida > Arabic letters ا to خ :: ا ب ت ث ج ح خ
+Noorani Qaida > Arabic letters د to ق :: د ذ ر ز س ش
+Duas > Bismillah :: بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ
+Duas > Dua before eating :: بِسْمِ اللّٰهِ وَعَلٰى بَرَكَةِ اللّٰهِ
+Short Surahs > Surah Al-Fatiha (listening) :: listen and repeat after the teacher
+## Play Group | Islamiat
+بنیادی عقائد > اللہ ہمارا خالق ہے :: اللہ نے سورج، چاند اور ہمیں بنایا
+آداب > سلام کرنا :: بڑوں کو السلام علیکم کہنا
+آداب > کھانے کے آداب :: دائیں ہاتھ سے کھانا
+صفائی > صفائی نصف ایمان ہے :: ہاتھ دھونا
+کلمہ > پہلا کلمہ :: لَا إِلٰهَ إِلَّا اللّٰهُ مُحَمَّدٌ رَّسُوْلُ اللّٰهِ
+## Play Group | General Knowledge
+Myself > My family :: mother, father, brother, sister
+Animals > Farm animals and their sounds :: a cow says "moo"
+Fruits > Common fruits :: mango is the king of fruits
+My School > Things in my classroom :: chair, table, board
+Weather > Sunny, rainy and cold days :: we use an umbrella when it rains
+## Play Group | Art & Drawing
+Colouring > Colouring inside lines :: colour a big apple red
+Craft > Paper tearing and pasting :: make a tree with torn green paper
+Drawing > Drawing with circles :: a sun with lines
+Clay > Rolling clay balls :: make three small balls
+## Play Group | AI & Digital Skills
+Unplugged > Following simple instructions :: "Clap two times, then sit down"
+Unplugged > Finding patterns :: circle, star, circle, star
+Technology Around Us > Machines at home :: fan, fridge, television
+Safety > Screen time rules :: watch with an adult, then play outside
+## Nursery | English
+Phonics > All letter sounds a to z :: m for moon, s for sun
+Phonics > Capital and small letters :: A a, B b
+Writing > Tracing letters a to z :: trace "a" in the air, then on paper
+Vocabulary > Animals and their young :: cat – kitten, dog – puppy
+Speaking > Saying a sentence about myself :: "I am four years old."
+Rhymes > Rhymes and actions :: "Twinkle, twinkle, little star"
+Reading > Three-letter words :: c-a-t = cat
+## Nursery | Urdu
+حروف تہجی > تمام حروف کی پہچان :: د سے ڈھول، ر سے ریل
+حروف تہجی > حروف کی لکھائی :: ب، پ، ت کو جوڑ کر لکھنا
+الفاظ > دو حرفی الفاظ :: اب، اگ
+الفاظ > تین حرفی الفاظ :: آم، گھر
+بولنا > تصویر دیکھ کر بولنا :: "یہ بلی ہے۔"
+نظمیں > نظم یاد کرنا :: "پیاری ماں"
+## Nursery | Mathematics
+Numbers > Counting and writing 1 to 20 :: 15 balloons
+Numbers > Before, after, between :: 5 comes after 4
+Comparison > More and less :: 6 is more than 3
+Shapes > Rectangle, oval and star :: a door is a rectangle
+Addition > Adding with objects up to 5 :: 2 apples + 1 apple = 3 apples
+Measurement > Long and short, heavy and light :: a pencil is shorter than a ruler
+## Nursery | Quran (Nazra / Tarjuma)
+Noorani Qaida > All Arabic letters :: ط ظ ع غ ف ق ك ل م ن
+Noorani Qaida > Joined letters :: بـ + ت = بت
+Short Surahs > Surah Al-Ikhlas :: قُلْ هُوَ اللّٰهُ أَحَدٌ
+Short Surahs > Surah Al-Kausar :: إِنَّا أَعْطَيْنَاكَ الْكَوْثَرَ
+Duas > Dua before sleeping :: اَللّٰهُمَّ بِاسْمِكَ أَمُوْتُ وَأَحْيَا
+## Nursery | Islamiat
+عقائد > اللہ ایک ہے :: اللہ کا کوئی شریک نہیں
+سیرت > ہمارے نبی ﷺ :: حضرت محمد ﷺ مکہ میں پیدا ہوئے
+عبادات > وضو کا طریقہ (آسان) :: پہلے ہاتھ دھونا
+آداب > سچ بولنا :: سچ بولنے والا سب کو پیارا ہوتا ہے
+کلمہ > دوسرا کلمہ :: أَشْهَدُ أَنْ لَّا إِلٰهَ إِلَّا اللّٰهُ
+## Nursery | General Knowledge
+My Body > Five senses :: we see with our eyes
+Food > Healthy and junk food :: milk is healthy, chips are junk
+Helpers > Community helpers :: a doctor helps sick people
+Transport > Land, air and water transport :: a boat moves on water
+Pakistan > Our flag :: green and white with a crescent and star
+## Nursery | Art & Drawing
+Drawing > Drawing a house :: a square with a triangle roof
+Colouring > Primary colours :: red, yellow, blue
+Craft > Making a paper fan :: fold paper forward and back
+Printing > Finger and leaf printing :: print leaves with green paint
+## Nursery | AI & Digital Skills
+Unplugged > Giving step-by-step instructions :: steps to wash hands
+Unplugged > Sorting pictures into groups :: animals vs. vehicles
+Technology Around Us > Parts of a computer :: screen, keyboard, mouse
+Safety > Asking an adult before using a phone :: "Ammi, may I use it?"
+## Prep | English
+Phonics > Short vowel sounds :: a in bat, e in bed
+Phonics > Blending CVC words :: s-u-n = sun
+Reading > Sight words :: the, is, a, I, and
+Grammar > Naming words (nouns) :: boy, book, Lahore
+Grammar > This and that :: This is a pen. That is a bus.
+Writing > Writing simple words :: cat, hen, pin
+Speaking > Describing a picture :: "The girl is happy."
+## Prep | Urdu
+حروف > حروف کی جوڑ توڑ :: ب + ا + ت = بات
+اعراب > زبر، زیر، پیش :: بَ، بِ، بُ
+الفاظ > چار حرفی الفاظ :: کتاب، قلم
+جملے > آسان جملے بنانا :: "یہ میرا گھر ہے۔"
+املا > آسان الفاظ کا املا :: آم، نل، گھر
+کہانی > تصویری کہانی سننا اور سنانا :: پیاسا کوا
+## Prep | Mathematics
+Numbers > Counting and writing 1 to 50 :: 42 = 4 tens and 2 ones
+Numbers > Counting in tens :: 10, 20, 30, ...
+Addition > Adding single digits :: 4 + 3 = 7
+Subtraction > Taking away with objects :: 5 sweets − 2 = 3 sweets
+Shapes > 2D shapes around us :: a clock is a circle
+Time > Morning, afternoon, night :: we sleep at night
+Money > Pakistani coins and notes :: Rs 10 note
+## Prep | Quran (Nazra / Tarjuma)
+Noorani Qaida > Harakaat (zabar, zer, pesh) :: بَ بِ بُ
+Noorani Qaida > Tanween :: بً بٍ بٌ
+Short Surahs > Surah An-Nas :: قُلْ أَعُوْذُ بِرَبِّ النَّاسِ
+Short Surahs > Surah Al-Falaq :: قُلْ أَعُوْذُ بِرَبِّ الْفَلَقِ
+Duas > Dua for parents :: رَبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِيْ صَغِيْرًا
+## Prep | Islamiat
+عقائد > ایمان کی باتیں :: اللہ، فرشتے، کتابیں، رسول
+عبادات > نماز کے اوقات :: فجر، ظہر، عصر، مغرب، عشاء
+سیرت > نبی ﷺ کا بچوں سے پیار :: آپ ﷺ بچوں کو سلام کرتے تھے
+اخلاق > والدین کی عزت :: والدین کی بات ماننا
+کلمہ > تیسرا کلمہ :: سُبْحَانَ اللّٰهِ وَالْحَمْدُ لِلّٰهِ
+## Prep | General Knowledge
+Plants > Parts of a plant :: root, stem, leaf, flower
+Animals > Wild and pet animals :: a lion is wild, a cat is a pet
+Seasons > Four seasons of Pakistan :: summer, winter, spring, autumn
+Safety > Road safety :: cross at the zebra crossing
+Pakistan > National symbols :: jasmine is the national flower
+## Prep | Art & Drawing
+Drawing > Drawing fruits :: a mango and a banana
+Colouring > Shading with crayons :: light and dark colouring
+Craft > Paper plate animals :: a lion face from a paper plate
+Pattern Art > Border designs :: zig-zag border
+## Prep | AI & Digital Skills
+Unplugged > Algorithms in daily life :: steps to make a sandwich
+Unplugged > Yes/No sorting game :: "Is it an animal?"
+Computer Basics > Using a mouse :: click on a picture
+Smart Machines > Talking devices :: a phone that answers questions
+Safety > Kind words online and offline :: say please and thank you

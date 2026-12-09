@@ -1,0 +1,254 @@
+## Grade 6 | English
+Grammar > Parts of speech review :: "The quick fox jumped quietly." (adjective, noun, verb, adverb)
+Grammar > Present perfect tense :: I have finished my work.
+Grammar > Active and passive voice (simple) :: Ali wrote a letter → A letter was written by Ali.
+Grammar > Punctuation: commas and apostrophes :: Sara's bag
+Reading > Reading a poem for meaning :: imagery in "Daffodils"
+Reading > Fact and opinion :: "Lahore is in Punjab" vs "Lahore is the best city"
+Writing > Paragraph with topic sentence :: "Benefits of Reading"
+Writing > Diary entry :: my first day in Grade 6
+Speaking > Short speech :: "Importance of Trees"
+## Grade 6 | Urdu
+قواعد > مرکب ناقص و مرکب تام :: نیک لڑکا / لڑکا نیک ہے
+قواعد > تذکیر و تانیث کے اصول :: شیر، شیرنی
+الفاظ > سابقے لاحقے :: بے + ادب = بے ادب
+نثر > سبق کی تشریح :: "قائداعظم کی تقریر"
+نظم > شعر کی تشریح :: علامہ اقبال کا شعر
+تحریر > مضمون :: "وقت کی پابندی"
+تحریر > روداد نویسی :: سکول کی سالانہ تقریب
+## Grade 6 | Mathematics
+Sets > Sets and their types :: A = {1, 2, 3}
+Whole Numbers > Properties of whole numbers :: 3 + 5 = 5 + 3
+Integers > Integers on a number line :: −3 < 2
+Fractions > Operations on fractions :: 3/4 ÷ 1/2 = 3/2
+Ratio > Ratio and proportion :: 2 : 3 = 4 : 6
+Algebra > Algebraic expressions :: 3x + 2 when x = 4 is 14
+Algebra > Simple linear equations :: x + 5 = 12 → x = 7
+Geometry > Construction of angles :: 60° with a compass
+Geometry > Perimeter and area of triangles :: ½ × 6 × 4 = 12 cm²
+Data > Mean (average) :: (4 + 6 + 8) ÷ 3 = 6
+## Grade 6 | Quran (Nazra / Tarjuma)
+Tarjuma > Surah Al-Hujurat (selected ayaat) :: do not mock others
+Tajweed > Waqf signs :: stopping marks in the Mushaf
+Memorisation > Surah Al-Mulk (first ruku) :: تَبَارَكَ الَّذِيْ
+Vocabulary > Common Quranic words :: رَبّ، عِلْم، قَلْب
+## Grade 6 | Islamiat
+قرآن > سورۃ الحجرات کے آداب :: غیبت سے بچنا
+عقائد > کتب سماوی :: تورات، زبور، انجیل، قرآن
+عبادات > حج کا تعارف :: احرام، طواف
+سیرت > میثاق مدینہ :: پہلا تحریری معاہدہ
+اخلاق > ایثار :: انصار کی قربانی
+مشاہیر > حضرت عثمان غنیؓ :: سخاوت
+## Grade 6 | AI & Digital Skills
+Programming > Scratch projects: a quiz game :: ask and wait, if answer = ...
+AI Literacy > Training data and bias :: a model trained only on cats can't spot dogs
+Prompt Engineering > Role, context, task, format :: "You are a science teacher. Explain..."
+Data Literacy > Collecting and charting class data :: favourite sports survey
+Responsible AI > Checking AI answers against sources :: compare with the textbook
+Digital Skills > Graphic design basics (Canva-style) :: contrast, alignment
+## Grade 6 | Health & Physical Education
+Health > Nutrition and growth :: protein for growing bodies
+Health > Mental well-being :: talking about feelings
+PE > Volleyball basics :: underarm serve
+PE > Fitness test :: 50 m sprint
+## Grade 6 | General Science
+Biology > Cells, tissues and organs :: muscle cells form muscle tissue
+Biology > Classification of living things :: five kingdoms
+Biology > Nutrition in plants and animals :: autotrophs and heterotrophs
+Chemistry > Elements, compounds and mixtures :: water is a compound
+Chemistry > Acids and bases (everyday) :: lemon is acidic, soap is basic
+Physics > Measurement and SI units :: metre, kilogram, second
+Physics > Force and motion :: friction slows things down
+Physics > Light: reflection and refraction :: a pencil looks bent in water
+Earth > Atmosphere and weather :: layers of the atmosphere
+## Grade 6 | Social Studies
+Geography > Latitude and longitude :: Pakistan lies between 24°N and 37°N
+Geography > Landforms: mountains, plateaus, plains :: Potohar Plateau
+History > Early civilisations: Gandhara :: Taxila near Haripur
+History > Arrival of Islam in the subcontinent :: Muhammad bin Qasim, 712 AD
+Civics > Constitution of Pakistan (introduction) :: 1973 Constitution
+Economics > Natural resources of Pakistan :: minerals, forests, water
+## Grade 6 | Computer Science
+Computer Systems > Hardware and software :: Windows is software
+Computer Systems > Number systems: binary :: 5 = 101
+Algorithms > Flowcharts :: start → input → process → output → end
+Programming > Introduction to Scratch/Python :: print("Hello")
+Office Skills > Formatting a document professionally :: headings and page numbers
+Digital Citizenship > Digital footprint :: posts stay online
+## Grade 6 | Arabic
+الحروف والكلمات > Arabic greetings :: السلام عليكم، كيف حالك؟
+الأسماء > Masculine and feminine nouns :: طالب، طالبة
+الأسماء > Demonstratives هذا / هذه :: هذا كتاب، هذه سيارة
+الأعداد > Numbers 1–10 :: واحد، اثنان، ثلاثة
+المحادثة > Introducing yourself :: اسمي أحمد، أنا من باكستان
+المفردات > Classroom words :: قلم، كتاب، باب
+## Grade 7 | English
+Grammar > Past perfect tense :: The train had left before we arrived.
+Grammar > Active and passive voice (all tenses) :: The work is being done.
+Grammar > Direct and indirect speech :: She asked, "Where are you going?"
+Grammar > Clauses and complex sentences :: I stayed home because it was raining.
+Vocabulary > Idioms :: "a piece of cake"
+Reading > Summarising a passage :: 100 words → 30 words
+Writing > Formal letter of complaint :: to the municipal officer about rubbish
+Writing > Story with dialogue :: "The Honest Woodcutter"
+Speaking > Debate basics :: for and against
+## Grade 7 | Urdu
+قواعد > اسم کی اقسام :: اسم معرفہ، اسم نکرہ
+قواعد > علامات اوقاف :: سکتہ، ختمہ، سوالیہ
+نثر > افسانے کا خلاصہ :: مرکزی کردار اور سبق
+نظم > غزل کا تعارف :: ردیف اور قافیہ
+تحریر > تقریر نویسی :: "تعلیم کی اہمیت"
+تحریر > درخواست برائے فیس معافی :: رسمی انداز
+الفاظ > محاورات کا جملوں میں استعمال :: ہاتھ پاؤں مارنا
+## Grade 7 | Mathematics
+Rational Numbers > Operations on rational numbers :: −2/3 + 1/6 = −1/2
+Exponents > Laws of exponents :: 2³ × 2² = 2⁵
+Square Roots > Squares and square roots :: √144 = 12
+Ratio > Direct and inverse proportion :: more workers, fewer days
+Financial Maths > Profit, loss and discount :: cost Rs 500, sold Rs 600 → 20% profit
+Algebra > Algebraic operations :: (2x + 3) + (x − 1) = 3x + 2
+Algebra > Linear equations :: 3x − 4 = 11 → x = 5
+Geometry > Congruent triangles :: SAS rule
+Geometry > Circumference and area of a circle :: A = πr²
+Data > Mean, median and mode :: data 2, 3, 3, 5, 7
+## Grade 7 | Quran (Nazra / Tarjuma)
+Tarjuma > Surah Luqman: advice to a son :: do not walk proudly
+Tajweed > Rules of meem sakin :: ikhfa shafawi
+Memorisation > Surah Al-Mulk (complete) :: weekly portions
+Vocabulary > Root words in the Quran :: ع ل م → عِلْم، عَالِم
+## Grade 7 | Islamiat
+قرآن > سورۃ لقمان کی نصیحتیں :: والدین سے حسن سلوک
+عقائد > ختم نبوت :: نبی ﷺ آخری نبی
+عبادات > جمعہ کی نماز :: خطبہ اور دو رکعت
+سیرت > غزوہ بدر :: ایمان اور نظم و ضبط
+اخلاق > حیا اور پردہ پوشی :: دوسروں کی عزت کی حفاظت
+مشاہیر > حضرت علیؓ :: علم اور بہادری
+## Grade 7 | AI & Digital Skills
+Programming > Python basics: variables and input :: name = input("Name: ")
+Programming > Conditions and loops in Python :: for i in range(5)
+AI Literacy > Machine learning: training and testing :: teachable-machine style demo
+Prompt Engineering > Improving answers with examples :: few-shot prompts
+Responsible AI > Privacy and deepfakes :: never upload friends' photos without permission
+Digital Skills > Video editing basics :: cut, trim, add titles
+## Grade 7 | Health & Physical Education
+Health > Communicable diseases :: dengue prevention
+Health > Drug awareness :: saying no to drugs
+PE > Basketball basics :: dribble and lay-up
+PE > Endurance training :: 800 m run
+## Grade 7 | General Science
+Biology > Human digestive and excretory systems :: kidneys filter blood
+Biology > Respiration in plants and animals :: glucose + oxygen → energy
+Biology > Reproduction in plants :: pollination and seed dispersal
+Chemistry > Physical and chemical changes :: melting vs burning
+Chemistry > Solutions and solubility :: sugar dissolves in water
+Physics > Heat and temperature :: conduction, convection, radiation
+Physics > Sound waves :: sound needs a medium
+Physics > Electricity: series and parallel circuits :: house wiring is parallel
+Earth > Solar system and space exploration :: planets and satellites
+## Grade 7 | Social Studies
+Geography > Climate regions of the world :: tropical, temperate, polar
+Geography > Population of Pakistan :: urban vs rural
+History > Mughal Empire :: Akbar, Shah Jahan, Badshahi Mosque
+History > Arrival of the British :: East India Company
+Civics > Human rights and child rights :: right to education
+Economics > Trade and transport in Pakistan :: CPEC, Karachi port
+## Grade 7 | Computer Science
+Computer Systems > Operating systems :: Windows, Android
+Networks > Types of networks :: LAN, WAN, internet
+Programming > Python: lists and loops :: marks = [70, 85, 90]
+Spreadsheets > Functions SUM, AVERAGE, MAX :: =AVERAGE(B2:B10)
+Web > Introduction to HTML :: <h1>My Page</h1>
+Digital Citizenship > Copyright and fair use :: credit the creator
+## Grade 7 | Arabic
+الأفعال > Past tense verbs :: كَتَبَ، ذَهَبَ
+الأسماء > Singular, dual, plural :: كتاب، كتابان، كتب
+الضمائر > Pronouns :: أنا، أنتَ، هو، هي
+المحادثة > At school :: أين الفصل؟
+القراءة > Reading a short passage :: قصة قصيرة
+المفردات > Days of the week :: السبت، الأحد
+## Grade 8 | English
+Grammar > Conditional sentences :: If it rains, we will stay inside.
+Grammar > Modal verbs :: should, must, might
+Grammar > Gerunds and infinitives :: I enjoy reading / I want to read
+Grammar > Reported questions and commands :: He told me to sit down.
+Vocabulary > Word formation :: decide → decision → decisive
+Reading > Comprehension with inference and vocabulary :: an article on climate change
+Writing > Essay: introduction, body, conclusion :: "Uses and Abuses of Mobile Phones"
+Writing > Report writing :: report on a sports day
+Speaking > Presentation with slides :: "My Dream Career"
+## Grade 8 | Urdu
+قواعد > جملے کی ساخت :: فاعل، مفعول، فعل
+قواعد > تشبیہ و استعارہ :: "وہ شیر کی طرح بہادر ہے"
+نثر > سبق کا تنقیدی جائزہ :: مصنف کا پیغام
+نظم > نظم و غزل کی تشریح :: حوالہ، تشریح، مرکزی خیال
+تحریر > مضمون :: "پاکستان کے مسائل اور ان کا حل"
+تحریر > خلاصہ نویسی :: ایک صفحے کا خلاصہ
+تحریر > کہانی نویسی بمع اخلاقی سبق :: "اتفاق میں برکت"
+## Grade 8 | Mathematics
+Sets > Operations on sets :: A ∪ B, A ∩ B
+Real Numbers > Rational and irrational numbers :: √2 is irrational
+Financial Maths > Compound interest (intro) and zakat :: zakat 2.5% of savings
+Algebra > Polynomials and factorisation :: x² − 9 = (x − 3)(x + 3)
+Algebra > Algebraic identities :: (a + b)² = a² + 2ab + b²
+Algebra > Simultaneous linear equations :: x + y = 10, x − y = 2
+Geometry > Pythagoras theorem :: 3² + 4² = 5²
+Geometry > Volume and surface area of cuboid and cylinder :: V = πr²h
+Data > Frequency tables and histograms :: marks grouped in tens
+Probability > Basic probability :: P(head) = 1/2
+## Grade 8 | Quran (Nazra / Tarjuma)
+Tarjuma > Surah Al-Furqan: qualities of Ibad-ur-Rahman :: walking humbly
+Tajweed > Complete rules review :: practice with a qari
+Memorisation > Surah Yaseen (first ruku) :: يس
+Reflection > Applying Quranic values :: honesty in trade
+## Grade 8 | Islamiat
+قرآن > عباد الرحمن کی صفات :: عاجزی اور میانہ روی
+عقائد > تقدیر پر ایمان :: محنت اور توکل
+عبادات > نماز کے روحانی و سماجی اثرات :: نظم و ضبط
+سیرت > صلح حدیبیہ :: صبر اور حکمت
+اخلاق > ماحول کا تحفظ اسلام کی روشنی میں :: پانی ضائع نہ کرنا
+مشاہیر > حضرت خدیجہؓ اور حضرت عائشہؓ :: علم اور خدمت
+## Grade 8 | AI & Digital Skills
+Programming > Python functions :: def area(l, w): return l * w
+Programming > Mini project: calculator or quiz app :: menu with options
+AI Literacy > How large language models work (simple) :: predicting the next word from patterns
+Prompt Engineering > Prompting for research and summaries :: ask for sources, then verify
+Robotics > Sensors and actuators :: a line-following robot
+Digital Skills > Building a simple website :: HTML + CSS portfolio page
+Responsible AI > Academic honesty with AI :: cite AI help
+## Grade 8 | Health & Physical Education
+Health > Adolescence and healthy habits :: sleep, food, exercise
+Health > First aid: burns and fractures :: cool water for burns
+PE > Badminton basics :: high serve
+PE > Team leadership in sports :: captain's role
+## Grade 8 | General Science
+Biology > Human nervous system :: brain, spinal cord, nerves
+Biology > Heredity (introduction) :: traits passed from parents
+Biology > Microorganisms: useful and harmful :: yeast vs bacteria
+Chemistry > Atomic structure :: protons, neutrons, electrons
+Chemistry > Periodic table (first 20 elements) :: H, He, Li ...
+Chemistry > Chemical reactions and equations :: H₂ + O₂ → H₂O
+Physics > Pressure in solids, liquids and gases :: P = F/A
+Physics > Magnetism and electromagnets :: a nail with a coil
+Physics > Lenses and the human eye :: convex lens
+## Grade 8 | Social Studies
+Geography > Natural disasters in Pakistan :: 2005 earthquake, 2022 floods
+Geography > Water resources and dams :: Tarbela Dam near Haripur
+History > War of Independence 1857 :: causes and results
+History > Aligarh Movement :: Sir Syed Ahmad Khan
+History > Creation of Pakistan 1947 :: 14 August 1947
+Civics > Democracy and elections :: voting age 18
+Economics > Economic challenges of Pakistan :: inflation, unemployment
+## Grade 8 | Computer Science
+Computer Systems > Data storage units :: 1 KB = 1024 bytes
+Networks > How the internet works :: IP address, router
+Programming > Python: functions and simple projects :: grade calculator
+Databases > Introduction to databases :: tables, records, fields
+Web > HTML and CSS: styling a page :: color: red;
+Cyber Security > Phishing and scams :: fake prize messages
+## Grade 8 | Arabic
+الأفعال > Present tense verbs :: يَكْتُبُ، يَذْهَبُ
+الجملة > Nominal and verbal sentences :: الطالبُ مجتهدٌ / ذهبَ الطالبُ
+القواعد > Prepositions :: في، على، من، إلى
+المحادثة > At the market :: بكم هذا؟
+القراءة > Reading and answering questions :: نص قصير عن مكة
+الكتابة > Writing short sentences :: أنا أحب مدرستي
