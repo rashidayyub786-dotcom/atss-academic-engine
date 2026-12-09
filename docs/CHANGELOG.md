@@ -1,5 +1,7 @@
 # Changelog
 
+## v5.2 - 9 Dec 2026 - Ready lessons: Grade 3 Health & PE (4) and Art & Drawing (4). Grade 3 is now complete in every subject (56 of 56 topics).
+
 ## v5.1 - 9 Dec 2026 - Ready lessons: Grade 3 Computer Science (5 topics).
 
 ## v5.0 - 9 Dec 2026 - Ready lessons: Grade 3 AI & Digital Skills (5 topics).
