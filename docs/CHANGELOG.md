@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.1 - 9 Dec 2026
+- Easier Claude chat flow: two buttons only. "Open in Claude" copies the request and opens claude.ai with it filled in; "Paste & save" reads the copied answer and saves the drafts in one click (paste box kept as a fallback).
+
 ## v1.0 - 9 Dec 2026
 - Free mode, no API key needed: "Use Claude chat" builds one prompt, opens claude.ai, and the pasted answer is split automatically into draft documents (plus a diary entry when a lesson plan is included). Works for topic packs and the Question Bank. The API key is now optional.
 

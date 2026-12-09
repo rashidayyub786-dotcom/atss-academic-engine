@@ -65,7 +65,7 @@ export default function TopicView() {
         {error && <p role="alert" className="mt-3 text-sm text-red-700">{error}</p>}
       </Card>
 
-      {chatJobs && <ChatBridge key={chatJobs.map((j) => j.label).join()} title={`Free method: ${chatJobs.length > 1 ? 'full pack' : chatJobs[0].label} with Claude chat`}
+      {chatJobs && <ChatBridge key={chatJobs.map((j) => j.label).join()} title={`Prepare ${chatJobs.length > 1 ? "everything" : chatJobs[0].label} with Claude`}
         makePrompt={() => buildChatPrompt(topic, chatJobs)} onClose={() => setChatJobs(null)}
         onSave={async (answer) => { const saved = await saveChatAnswer(topic, answer, chatJobs); if (chatJobs.some((j) => j.kind === 'lesson_plan')) await ensureDiaryEntry(topic); return `Saved as drafts: ${saved.join(', ')}. Review them below.` }} />}
 
