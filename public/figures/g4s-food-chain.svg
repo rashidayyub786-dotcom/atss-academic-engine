@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 235" font-family="Arial, sans-serif">
+<rect width="300" height="235" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#222"/></marker></defs>
+<g text-anchor="middle">
+<circle cx="70" cy="60" r="44" fill="#ffe680"/><text x="70" y="66" font-size="18" font-weight="bold">Sun</text><text x="70" y="84" font-size="12">energy</text>
+<circle cx="230" cy="60" r="44" fill="#b8e6b0"/><text x="230" y="66" font-size="18" font-weight="bold">Grass</text><text x="230" y="84" font-size="12">producer</text>
+<circle cx="230" cy="185" r="44" fill="#f2d4b0"/><text x="230" y="191" font-size="18" font-weight="bold">Goat</text><text x="230" y="209" font-size="12">herbivore</text>
+<circle cx="70" cy="185" r="44" fill="#f6c0c0"/><text x="70" y="191" font-size="18" font-weight="bold">Lion</text><text x="70" y="209" font-size="12">carnivore</text>
+</g>
+<g stroke="#222" stroke-width="3"><line x1="116" y1="60" x2="180" y2="60" marker-end="url(#a)"/><line x1="230" y1="106" x2="230" y2="138" marker-end="url(#a)"/><line x1="184" y1="185" x2="120" y2="185" marker-end="url(#a)"/></g>
+</svg>

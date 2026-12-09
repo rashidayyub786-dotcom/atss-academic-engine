@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" font-family="Arial, sans-serif">
+<rect width="300" height="300" fill="#fff"/>
+<defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#c8102e"/></marker></defs>
+<rect x="30" y="4" width="240" height="40" rx="10" fill="#fde2e4" stroke="#c8102e" stroke-width="2"/>
+<text x="150" y="22" text-anchor="middle" font-size="17" font-weight="bold">1. Mouth</text>
+<text x="150" y="38" text-anchor="middle" font-size="13" fill="#444">chew + saliva</text>
+<line x1="150" y1="46" x2="150" y2="62" stroke="#c8102e" stroke-width="3" marker-end="url(#a)"/>
+<rect x="30" y="64" width="240" height="40" rx="10" fill="#fde2e4" stroke="#c8102e" stroke-width="2"/>
+<text x="150" y="82" text-anchor="middle" font-size="17" font-weight="bold">2. Food pipe</text>
+<text x="150" y="98" text-anchor="middle" font-size="13" fill="#444">pushes food down</text>
+<line x1="150" y1="106" x2="150" y2="122" stroke="#c8102e" stroke-width="3" marker-end="url(#a)"/>
+<rect x="30" y="124" width="240" height="40" rx="10" fill="#fde2e4" stroke="#c8102e" stroke-width="2"/>
+<text x="150" y="142" text-anchor="middle" font-size="17" font-weight="bold">3. Stomach</text>
+<text x="150" y="158" text-anchor="middle" font-size="13" fill="#444">churns with juices</text>
+<line x1="150" y1="166" x2="150" y2="182" stroke="#c8102e" stroke-width="3" marker-end="url(#a)"/>
+<rect x="30" y="184" width="240" height="40" rx="10" fill="#fde2e4" stroke="#c8102e" stroke-width="2"/>
+<text x="150" y="202" text-anchor="middle" font-size="17" font-weight="bold">4. Small intestine</text>
+<text x="150" y="218" text-anchor="middle" font-size="13" fill="#444">food into blood</text>
+<line x1="150" y1="226" x2="150" y2="242" stroke="#c8102e" stroke-width="3" marker-end="url(#a)"/>
+<rect x="30" y="244" width="240" height="40" rx="10" fill="#fde2e4" stroke="#c8102e" stroke-width="2"/>
+<text x="150" y="262" text-anchor="middle" font-size="17" font-weight="bold">5. Large intestine</text>
+<text x="150" y="278" text-anchor="middle" font-size="13" fill="#444">takes back water</text>
+</svg>

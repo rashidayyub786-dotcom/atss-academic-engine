@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 220" font-family="Arial, sans-serif" font-size="13">
+<rect width="420" height="220" fill="#fff"/>
+<circle cx="55" cy="45" r="26" fill="#ffd23f"/>
+<g stroke="#f0a500" stroke-width="3"><line x1="90" y1="60" x2="160" y2="95"/><line x1="85" y1="75" x2="150" y2="115"/></g>
+<text x="55" y="92" text-anchor="middle">Sunlight</text>
+<rect x="203" y="110" width="10" height="90" fill="#7a4a1e"/>
+<ellipse cx="208" cy="95" rx="55" ry="30" fill="#3aa655"/>
+<ellipse cx="208" cy="95" rx="55" ry="30" fill="none" stroke="#1e6b33" stroke-width="2"/>
+<text x="208" y="100" text-anchor="middle" fill="#fff" font-weight="bold">Leaf makes food</text>
+<path d="M160 205 Q180 190 203 195" stroke="#1f6feb" stroke-width="3" fill="none"/>
+<text x="120" y="214" fill="#1f6feb">Water from roots</text>
+<text x="300" y="45" fill="#555">Carbon dioxide in</text>
+<path d="M300 52 L262 80" stroke="#555" stroke-width="2" marker-end="url(#a)"/>
+<text x="300" y="150" fill="#c8102e">Oxygen out</text>
+<path d="M262 112 L300 140" stroke="#c8102e" stroke-width="2" marker-end="url(#b)"/>
+<text x="300" y="185" fill="#1e6b33" font-weight="bold">Food = sugar</text>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#555"/></marker><marker id="b" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#c8102e"/></marker></defs>
+</svg>
