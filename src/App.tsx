@@ -15,6 +15,8 @@ import ReportImport from './pages/ReportImport'
 import QuestionBank from './pages/QuestionBank'
 import Papers from './pages/Papers'
 import PrintPaper from './pages/PrintPaper'
+import Academy from './pages/Academy'
+import PrintCertificate from './pages/PrintCertificate'
 
 export default function App() {
   return (
@@ -31,12 +33,14 @@ export default function App() {
           <Route path="teachers" element={<Teachers />} />
           <Route path="questions" element={<QuestionBank />} />
           <Route path="papers" element={<Papers />} />
+          <Route path="academy" element={<Academy />} />
           <Route path="report/:data" element={<ReportImport />} />
         </Route>
         <Route path="print/doc/:id" element={<PrintDoc />} />
         <Route path="print/diary" element={<PrintDiary />} />
         <Route path="t/:data" element={<TeacherView />} />
         <Route path="print/paper/:id" element={<PrintPaper />} />
+        <Route path="print/certificate/:id" element={<PrintCertificate />} />
       </Routes>
     </HashRouter>
   )

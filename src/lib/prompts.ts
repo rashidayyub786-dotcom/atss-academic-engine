@@ -60,11 +60,25 @@ export function buildPrompt(kind: DocKind, c: PromptContext): string {
       return `${base}\n${LEVEL_RULE[c.level ?? 'standard']}\n\nCreate a printable WORKSHEET. Start with: Name: ______  Date: ______  Total Marks: __. Then clear instructions. Use a mix of suitable item types (fill in the blanks, MCQ, matching, true/false, short answers, a diagram or table task where relevant, one critical-thinking item). Show marks for each section. Leave answer space with lines (______). After a line "---" add a section "Teacher Answer Key" with all answers.${planRef}`
     case 'homework':
       return `${base}\n\nCreate HOMEWORK for this topic at three levels: Foundation, Standard and Challenge (clearly headed). Keep workload age-appropriate (about 15-30 minutes). Include clear instructions for students and parents. After a line "---" add "Teacher Answer Key".${planRef}`
+    case 'project':
+      return `${base}\n\nCreate a PRACTICAL PROJECT PACK for this digital-skills / AI module. Students must build something real. Sections:
+1. Learning Objectives and Competencies (what the student will be able to DO)
+2. Free Tools Needed (age-appropriate, free or school-licensed; note platform minimum ages)
+3. Teacher Demonstration (exact steps the teacher shows, with what to say)
+4. Step-by-Step Guided Practice (numbered, beginner-friendly)
+5. Independent Task
+6. Final Project Brief (written like a simple client brief: goal, audience, requirements, deadline in periods)
+7. Rubric (table: criteria x Beginner / Developing / Proficient / Advanced)
+8. Portfolio Evidence Checklist (what the student saves: file, screenshot, short reflection)
+9. Teacher Verification Checklist (competencies observed before marking complete)
+10. Safety, Ethics and Law: privacy, copyright, honest work, AI use rules, scam awareness; parental consent and supervision for any online/earning activity; follow platform age limits; never share personal contact details; no unsupervised contact with unknown clients; never promise income
+11. Extension for Advanced Students`
     case 'test':
       return `${base}\n\nCreate a TOPIC TEST with: title, total marks, duration, instructions; Section A objective (MCQs with 4 options, no answer clues), Section B short questions, Section C one longer/application question. Map each question to a learning outcome and difficulty (easy/medium/hard) in a small table at the end of the paper. Label it "Practice test (school-made), not an official board paper". After a line "---" add "Answer Key and Marking Scheme" with step marks.${planRef}`
   }
 }
 
 export const KIND_LABEL: Record<DocKind, string> = {
+  project: 'Project Pack',
   lesson_plan: 'Lesson Plan', worksheet: 'Worksheet', homework: 'Homework', test: 'Topic Test',
 }

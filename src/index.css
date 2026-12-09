@@ -83,3 +83,5 @@ body { @apply bg-white text-ink antialiased; }
   }
   .grid-glow { background-image: linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px); background-size: 28px 28px; }
 }
+.cert-border { border: 6px double var(--color-brand); padding: 12mm; min-height: 255mm; }
+.cert-line { border-bottom: 1.5px solid #000; width: 70%; margin: 18px auto 10px; height: 18px; }

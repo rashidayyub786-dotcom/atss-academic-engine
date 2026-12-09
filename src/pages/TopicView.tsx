@@ -7,7 +7,7 @@ import { KIND_LABEL } from '../lib/prompts'
 import { Badge, Button, Card, Empty } from '../components/ui'
 import SendPanel from '../components/SendPanel'
 
-const JOBS = FULL_PACK
+const JOBS = [...FULL_PACK, { kind: 'project' as const, label: 'Project Pack' }]
 
 export const statusTone = (s: GeneratedDoc['status']) => (s === 'approved' ? 'green' : s === 'draft' ? 'amber' : 'gray')
 
@@ -53,7 +53,7 @@ export default function TopicView() {
       <Card title="Generate with Claude">
         {!hasPlan && <p className="text-sm text-amber-800 mb-3">Tip: generate and approve the lesson plan first, so worksheets and tests follow it.</p>}
         <div className="flex gap-2 flex-wrap">
-          <Button disabled={!!busy} onClick={() => run(JOBS)}>Generate full pack</Button>
+          <Button disabled={!!busy} onClick={() => run(FULL_PACK)}>Generate full pack</Button>
           {JOBS.map((j) => <Button key={j.label} variant="ghost" disabled={!!busy} onClick={() => run([j])}>{j.label}</Button>)}
         </div>
         {busy && <p role="status" className="mt-3 text-sm">{busy} This can take up to a minute.</p>}

@@ -18,8 +18,8 @@ Done = implemented and covered by a passing test or verified screenshot.
 | R26 | Backup and restore | Done | lib.test.ts |
 | R03-R06 | Logins, roles, audit logs | Not applicable under GitHub-only, no student data (D9, D10) | |
 | R18 | Question bank, blueprints, paper versions A-D, answer keys | Done | assessment.test.ts |
-| R20 | AI subject PG-10, coding, robotics | Planned | |
-| R21 | Digital skills academy and portfolios | Planned | |
+| R20 | AI subject PG-10, coding, robotics | Done | academy.test.ts, topic library |
+| R21 | Digital skills academy, project packs, certificates (portfolios kept by students; no student data stored) | Done | academy.test.ts |
 | R22 | BISE Abbottabad board prep (verified sources only) | Planned | |
 | R23 | Video learning packages (scripts/storyboards) | Planned | |
 | R24 | Offline install (PWA) | Planned | |

@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.8 - 9 Dec 2026
+- AI & Skills Academy: AI pathway Play Group to Grade 10; 16 Digital Skills & Earning courses with modules; one click adds modules with lesson plan + project pack (tools, steps, client-style brief, rubric, portfolio checklist, teacher verification, child-safety and legal rules); printable competency certificate (name by hand; no student data stored).
+
 ## v0.7 - 9 Dec 2026
 - New look: sidebar menu on computers, bottom bar + menu grid on mobile (no sideways scrolling), glass cards, 3D tiles, red/black gradient hero, icons.
 
