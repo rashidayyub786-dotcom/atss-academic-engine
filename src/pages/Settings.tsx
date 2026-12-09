@@ -24,12 +24,6 @@ export default function Settings() {
 
   return (
     <>
-      <Card title="Claude AI connection">
-        <p className="text-sm text-gray-600 mb-3"><b>Optional.</b> Without a key the app uses the free method: it gives you a prompt to paste into your normal Claude chat (claude.ai) and you paste the answer back. With a key, generation is automatic but paid per use. To use a key, paste your Anthropic API key (from console.anthropic.com). It is saved only on this computer and is never included in backups.</p>
-        <Field label="Claude API key"><Input type="password" value={apiKey} onChange={(e) => setApiKey(e.target.value)} placeholder="sk-ant-..." autoComplete="off" /></Field>
-        <Field label="Claude model"><Input value={model} onChange={(e) => setModel(e.target.value)} /></Field>
-        <Button onClick={async () => { await setSetting('apiKey', apiKey.trim()); await setSetting('model', model.trim() || DEFAULT_MODEL); setMsg('AI settings saved.') }}>Save AI settings</Button>
-      </Card>
       <Card title="Backup and restore">
         <p className="text-sm text-gray-600 mb-3">Everything is stored in this browser. Download a backup regularly, and use it to move your work to another computer.</p>
         <div className="flex gap-2 flex-wrap">
@@ -39,6 +33,14 @@ export default function Settings() {
         </div>
       </Card>
       {msg && <p role="status" className="text-sm text-green-800">{msg}</p>}
+      <details className="mb-4"><summary className="cursor-pointer text-sm text-gray-600 px-1 py-2">Advanced (optional, paid): Claude API key</summary>
+      <Card title="Claude API key (optional)">
+        <p className="text-sm text-gray-600 mb-3"><b>Not needed.</b> Ready lessons work without any key. A key only adds automatic writing of new material, and Anthropic charges per use. To use a key, paste your Anthropic API key (from console.anthropic.com). It is saved only on this computer and is never included in backups.</p>
+        <Field label="Claude API key"><Input type="password" value={apiKey} onChange={(e) => setApiKey(e.target.value)} placeholder="sk-ant-..." autoComplete="off" /></Field>
+        <Field label="Claude model"><Input value={model} onChange={(e) => setModel(e.target.value)} /></Field>
+        <Button onClick={async () => { await setSetting('apiKey', apiKey.trim()); await setSetting('model', model.trim() || DEFAULT_MODEL); setMsg('AI settings saved.') }}>Save AI settings</Button>
+      </Card>
+      </details>
     </>
   )
 }

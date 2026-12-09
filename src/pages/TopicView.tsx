@@ -61,7 +61,8 @@ export default function TopicView() {
         <p className="text-sm mb-2">Claude has already written this topic's lesson plan, worksheet, homework and test. Load them, then review and approve.</p>
         <Button onClick={async () => { await loadReadyPack(topic) }}>Load ready-made lessons</Button>
       </Card>}
-      <Card title="Generate with Claude">
+      <details className="mb-4"><summary className="cursor-pointer text-sm text-gray-600 px-1 py-2">Optional: write extra or new material yourself (not needed for ready lessons)</summary>
+      <Card title="Write with Claude chat (optional)">
         {!hasPlan && <p className="text-sm text-amber-800 mb-3">Tip: generate and approve the lesson plan first, so worksheets and tests follow it.</p>}
         <div className="flex gap-2 flex-wrap">
           <Button disabled={!!busy} onClick={() => run(FULL_PACK)}>Generate full pack</Button>
@@ -74,6 +75,7 @@ export default function TopicView() {
       {chatJobs && <ChatBridge key={chatJobs.map((j) => j.label).join()} title={`Prepare ${chatJobs.length > 1 ? "everything" : chatJobs[0].label} with Claude`}
         makePrompt={() => buildChatPrompt(topic, chatJobs)} onClose={() => setChatJobs(null)}
         onSave={async (answer) => { const saved = await saveChatAnswer(topic, answer, chatJobs); if (chatJobs.some((j) => j.kind === 'lesson_plan')) await ensureDiaryEntry(topic); return `Saved as drafts: ${saved.join(', ')}. Review them below.` }} />}
+      </details>
 
       <SendPanel topic={topic} />
 

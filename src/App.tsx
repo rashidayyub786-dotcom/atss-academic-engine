@@ -1,3 +1,5 @@
+import Library from './pages/Library'
+import ContentProgress from './pages/ContentProgress'
 import { HashRouter, Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout'
 import Dashboard from './pages/Dashboard'
@@ -27,6 +29,8 @@ export default function App() {
           <Route index element={<Dashboard />} />
           <Route path="setup" element={<Setup />} />
           <Route path="settings" element={<Settings />} />
+          <Route path="library" element={<Library />} />
+          <Route path="progress" element={<ContentProgress />} />
           <Route path="topics" element={<Topics />} />
           <Route path="topics/:id" element={<TopicView />} />
           <Route path="docs/:id" element={<DocView />} />

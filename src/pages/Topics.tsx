@@ -53,7 +53,9 @@ export default function Topics() {
         </div>
       </Card>
       <TopicLibrary key={`${cId}-${sId}`} classId={cId} subjectId={sId} grade={grade ?? ''} subject={subjects.find((s) => s.id === sId)?.name ?? ''} />
+      <details className="mb-4"><summary className="cursor-pointer text-sm text-gray-600 px-1 py-2">Optional: prepare your own topics with Claude chat</summary>
       <BatchPrepare classId={cId} subjectId={sId} subject={subjects.find((s) => s.id === sId)?.name ?? ''} />
+      </details>
       <Card title="Add your own topics">
         <div className="grid md:grid-cols-3 gap-x-4">
           <Field label="Chapter / Unit"><Input value={chapter} onChange={(e) => setChapter(e.target.value)} placeholder="e.g. Unit 3: Fractions" /></Field>

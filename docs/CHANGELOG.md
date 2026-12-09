@@ -1,5 +1,9 @@
 # Changelog
 
+## v1.5 - 9 Dec 2026
+- Lesson Library page (Class → Subject → Chapter → Topic → Open lesson) and Content Progress dashboard (ready / verified per grade and subject, counted from real content).
+- API key and Claude-chat writing moved to optional sections; the core flow needs no key and no paid service.
+
 ## v1.4 - 9 Dec 2026
 - Simpler, student-level ready-made lessons: big idea, pictures, auto-drawn mind maps (```mindmap blocks), critical thinking, creative writing; lesson plan fits 2 A4 pages. Grade 5 Mathematics rewritten with 8 diagrams (public/figures).
 

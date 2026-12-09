@@ -51,3 +51,26 @@ export async function loadReadyPack(topic: Topic): Promise<number> {
   if (docs.some((d) => d.kind === 'lesson_plan')) await ensureDiaryEntry(topic)
   return docs.length
 }
+
+/** Titles (normalised) that have a ready-made pack, per "Grade | Subject" key as written in the library. */
+export async function readyTitles(grade: string, subject: string): Promise<Set<string>> {
+  return new Set((await index()).get(`${norm(grade)}|${norm(subject)}`)?.keys() ?? [])
+}
+export async function readyCounts(): Promise<Map<string, number>> {
+  const out = new Map<string, number>()
+  for (const [k, v] of await index()) out.set(k, v.size)
+  return out
+}
+export const normTitle = norm
+
+/** Open (or create) the school's topic for a library entry and load its ready lesson. Returns the topic id. */
+export async function openLibraryTopic(grade: string, subject: string, chapter: string, title: string, example: string): Promise<number> {
+  let cls = await db.classes.filter((c) => c.grade === grade).first()
+  if (!cls) { const id = await db.classes.add({ grade, section: '' }); cls = (await db.classes.get(id))! }
+  let sub = await db.subjects.filter((s) => norm(s.name) === norm(subject)).first()
+  if (!sub) { const id = await db.subjects.add({ name: subject, lang: 'en' }); sub = (await db.subjects.get(id))! }
+  const existing = await db.topics.where('classId').equals(cls.id!).and((t) => t.subjectId === sub!.id && norm(t.title) === norm(title)).first()
+  const id = existing?.id ?? await db.topics.add({ classId: cls.id!, subjectId: sub.id!, chapter, title, plannedDate: new Date().toISOString().slice(0, 10), periods: 1, notes: example ? `Example to use: ${example}` : '', createdAt: now() })
+  await loadReadyPack((await db.topics.get(id))!)
+  return id
+}
