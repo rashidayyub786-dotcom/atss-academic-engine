@@ -1,5 +1,7 @@
 # Changelog
 
+## v7.3 - 9 Dec 2026 - Ready lessons: Grade 7 English (9 topics).
+
 ## v7.2 - 9 Dec 2026 - Ready lessons: Grade 7 Mathematics (10 topics).
 
 ## v7.1 - 9 Dec 2026 - Ready lessons: Grade 6 Arabic (6 topics). Grade 6 complete (73/73).
