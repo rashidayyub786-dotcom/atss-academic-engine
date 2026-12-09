@@ -1,5 +1,7 @@
 # Changelog
 
+## v3.8 - 9 Dec 2026 - Ready lessons: Grade 2 Islamiat (5 topics).
+
 ## v3.7 - 9 Dec 2026 - Ready lessons: Grade 2 Urdu (6 topics).
 
 ## v3.6 - 9 Dec 2026 - Ready lessons: Grade 2 English (7 topics): nouns, pronouns, verbs, adjectives, reading, writing, speaking.
