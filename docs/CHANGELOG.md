@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.9 - 9 Dec 2026
+- Ready lessons: Grade 5 Social Studies (7 topics) with timeline, government chart and continents chart.
+
 ## v1.8 - 9 Dec 2026
 - Ready lessons: Grade 5 General Science (8 topics) with 8 new diagrams (cells, lungs, heart, flower, separation, circuit, light, moon phases). Tighter print tables so lesson plans stay at 2 A4 pages.
 
