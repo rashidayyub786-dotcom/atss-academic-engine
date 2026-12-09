@@ -43,7 +43,8 @@ export function mindmapSvg(src: string): string {
     const x = Math.min(Math.max(bx - bw / 2, 4), W - bw - 4), y = Math.min(Math.max(by - bh / 2, 4), H - bh - 4)
     parts.push(`<rect x="${x}" y="${y}" width="${bw}" height="${bh}" rx="12" fill="#fff" stroke="${col}" stroke-width="2.5"/>`)
     title.forEach((t, k) => parts.push(`<text x="${x + bw / 2}" y="${y + 22 + k * 20}" text-anchor="middle" font-size="18" font-weight="700" fill="${col}">${esc(t)}</text>`))
-    pts.forEach((t, k) => parts.push(`<text x="${x + 10}" y="${y + 24 + title.length * 20 + k * 18}" font-size="15" fill="#222">${esc(t)}</text>`))
+    const rtl = /[\u0600-\u06FF]/.test(b.title + b.points.join(''))
+    pts.forEach((t, k) => parts.push(`<text x="${rtl ? x + bw - 10 : x + 10}" direction="${rtl ? 'rtl' : 'ltr'}" y="${y + 24 + title.length * 20 + k * 18}" font-size="15" fill="#222">${esc(t)}</text>`))
   })
   const c = wrap(centre, 14)
   const ch = 30 + c.length * 20

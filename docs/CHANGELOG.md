@@ -1,6 +1,9 @@
 # Changelog
 
 
+## v2.2 - 9 Dec 2026
+- Ready lessons: Grade 5 Islamiat in Urdu (6 topics: Surah Al-Maun, angels, Zakat, Last Sermon, Huquq-ul-Ibad, Hazrat Umar). Urdu print spacing tightened so lessons stay at 2 A4 pages; Urdu mind-map text now right-aligned.
+
 ## v2.1 - 9 Dec 2026
 - Ready lessons: Grade 5 AI & Digital Skills (6 topics: variables, if-then, chatbots, prompts, honest AI use, poster design) with 2 block-code diagrams.
 
