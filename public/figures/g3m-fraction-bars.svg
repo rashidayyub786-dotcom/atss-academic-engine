@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 170" font-family="sans-serif">
+<rect width="440" height="170" fill="#fff"/>
+<g stroke="#222" stroke-width="2">
+<rect x="90" y="15" width="320" height="34" fill="#f6e2b3"/>
+<rect x="90" y="65" width="160" height="34" fill="#c8102e" opacity=".8"/><rect x="250" y="65" width="160" height="34" fill="#f6e2b3"/>
+<rect x="90" y="115" width="80" height="34" fill="#1f6fb2" opacity=".8"/><rect x="170" y="115" width="80" height="34" fill="#f6e2b3"/><rect x="250" y="115" width="80" height="34" fill="#f6e2b3"/><rect x="330" y="115" width="80" height="34" fill="#f6e2b3"/>
+</g>
+<text x="80" y="38" text-anchor="end" font-size="16" font-weight="700">1 whole</text>
+<text x="80" y="88" text-anchor="end" font-size="16" font-weight="700">1/2</text>
+<text x="80" y="138" text-anchor="end" font-size="16" font-weight="700">1/4</text>
+</svg>

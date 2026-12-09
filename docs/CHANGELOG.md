@@ -1,5 +1,7 @@
 # Changelog
 
+## v4.4 - 9 Dec 2026 - Ready lessons: Grade 3 Mathematics (8 topics) with fraction-bar and lines-and-angles pictures.
+
 ## v4.3 - 9 Dec 2026 - Ready lessons: Grade 2 Health & PE (4) and Art & Drawing (4). Grade 2 is now complete in every subject (54 of 54 topics).
 
 ## v4.2 - 9 Dec 2026 - Ready lessons: Grade 2 Computer Science (5 topics).
