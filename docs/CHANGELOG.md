@@ -1,5 +1,7 @@
 # Changelog
 
+## v4.7 - 9 Dec 2026 - Ready lessons: Grade 3 Islamiat (5 topics).
+
 ## v4.6 - 9 Dec 2026 - Ready lessons: Grade 3 Urdu (7 topics), with an original poem for the poem lesson.
 
 ## v4.5 - 9 Dec 2026 - Ready lessons: Grade 3 English (8 topics).
