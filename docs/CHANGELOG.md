@@ -1,6 +1,9 @@
 # Changelog
 
 
+## v2.3 - 9 Dec 2026
+- Ready lessons: Grade 5 Urdu (7 topics: kinds of verbs, kinds of sentences, proverbs, summary writing, story writing, dialogue writing, central idea of a poem). Passages are original; poem lines are from Allama Iqbal (public domain).
+
 ## v2.2 - 9 Dec 2026
 - Ready lessons: Grade 5 Islamiat in Urdu (6 topics: Surah Al-Maun, angels, Zakat, Last Sermon, Huquq-ul-Ibad, Hazrat Umar). Urdu print spacing tightened so lessons stay at 2 A4 pages; Urdu mind-map text now right-aligned.
 
