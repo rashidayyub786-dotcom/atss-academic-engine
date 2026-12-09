@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.9 - 9 Dec 2026
+- Board Prep (Grades 9–10): 30/15/7-day spaced-repetition revision timetables with mock-test days; board-style model questions with marking scheme, following only school-verified BISE pattern notes (never claims to be official).
+- Video Lesson Script for any topic: storyboard, Urdu + English narration, SRT subtitles, quiz, free production steps (script only; no video is claimed).
+- Installable app (PWA) that works offline after the first visit.
+
 ## v0.8 - 9 Dec 2026
 - AI & Skills Academy: AI pathway Play Group to Grade 10; 16 Digital Skills & Earning courses with modules; one click adds modules with lesson plan + project pack (tools, steps, client-style brief, rubric, portfolio checklist, teacher verification, child-safety and legal rules); printable competency certificate (name by hand; no student data stored).
 

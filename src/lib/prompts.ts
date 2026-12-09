@@ -2,7 +2,7 @@ import type { DocKind, Lang, Level } from './db'
 
 export interface PromptContext {
   schoolName: string; grade: string; section: string; subject: string; lang: Lang
-  chapter: string; topic: string; periods: number; periodMinutes: number; notes: string; level?: Level; lessonPlan?: string
+  chapter: string; topic: string; periods: number; periodMinutes: number; notes: string; boardNotes?: string; level?: Level; lessonPlan?: string
 }
 
 const LANG_RULE: Record<Lang, string> = {
@@ -73,12 +73,27 @@ export function buildPrompt(kind: DocKind, c: PromptContext): string {
 9. Teacher Verification Checklist (competencies observed before marking complete)
 10. Safety, Ethics and Law: privacy, copyright, honest work, AI use rules, scam awareness; parental consent and supervision for any online/earning activity; follow platform age limits; never share personal contact details; no unsupervised contact with unknown clients; never promise income
 11. Extension for Advanced Students`
+    case 'board_practice':
+      return `${base}\n\nCreate BOARD-STYLE MODEL PRACTICE for SSC (${c.grade}) students preparing for BISE Abbottabad. Label it clearly: "Model questions (school-made), not an official board or past paper."
+${c.boardNotes ? `School-verified board pattern notes (follow these exactly):\n${c.boardNotes}` : 'No verified pattern notes were provided: use a general SSC format (MCQs, short questions, long questions/numericals) and DO NOT state chapter weightages, marks distribution or claims about what will come in the exam.'}
+Sections: 1. Key concepts and definitions to master  2. Model MCQs (10, 4 options, answers at the end)  3. Model short questions (8)  4. Model long questions / numericals / diagrams (3)  5. Common mistakes students make  6. How to write a full-marks answer (structure, keywords, diagrams, units)  7. Time-management tips  8. After a line "---": Answer Key and Marking Scheme with step marks.`
+    case 'video_script':
+      return `${base}\n\nPrepare an EDUCATIONAL VIDEO PRODUCTION PACKAGE (script and plan only; no video is being generated). First, in 2 lines, say whether a video genuinely helps for this topic and why; if not, suggest a better activity and still give a short plan. Then:
+1. Title and Learning Objectives  2. Target length (2-5 minutes) and style (animated explainer / whiteboard / demonstration / conversation)
+3. Scene-by-Scene Storyboard (table: Scene | Duration | Visuals and animation instructions | On-screen text | Narration)
+4. Full Narration Script in ${c.lang === 'en' ? 'English, plus an Urdu version' : 'Urdu, plus an English version'} (clear, age-appropriate pronunciation notes)
+5. Subtitles in SRT format for the main narration
+6. Recap (3 key points)  7. Quiz (5 questions with answers)  8. Follow-up worksheet task
+9. Quality checklist: subject accuracy, curriculum fit, age-appropriateness, copyright-safe visuals and music, audio clarity
+10. How to produce it free: e.g. slides + screen recording, teacher-recorded voice; note that any paid AI video/voice service needs the principal's approval.`
     case 'test':
       return `${base}\n\nCreate a TOPIC TEST with: title, total marks, duration, instructions; Section A objective (MCQs with 4 options, no answer clues), Section B short questions, Section C one longer/application question. Map each question to a learning outcome and difficulty (easy/medium/hard) in a small table at the end of the paper. Label it "Practice test (school-made), not an official board paper". After a line "---" add "Answer Key and Marking Scheme" with step marks.${planRef}`
   }
 }
 
 export const KIND_LABEL: Record<DocKind, string> = {
+  board_practice: 'Board Practice',
+  video_script: 'Video Lesson Script',
   project: 'Project Pack',
   lesson_plan: 'Lesson Plan', worksheet: 'Worksheet', homework: 'Homework', test: 'Topic Test',
 }

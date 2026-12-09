@@ -7,7 +7,7 @@ import { KIND_LABEL } from '../lib/prompts'
 import { Badge, Button, Card, Empty } from '../components/ui'
 import SendPanel from '../components/SendPanel'
 
-const JOBS = [...FULL_PACK, { kind: 'project' as const, label: 'Project Pack' }]
+const JOBS = [...FULL_PACK, { kind: 'project' as const, label: 'Project Pack' }, { kind: 'video_script' as const, label: 'Video Lesson Script' }, { kind: 'board_practice' as const, label: 'Board Practice (Gr 9–10)' }]
 
 export const statusTone = (s: GeneratedDoc['status']) => (s === 'approved' ? 'green' : s === 'draft' ? 'amber' : 'gray')
 

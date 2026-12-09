@@ -2,7 +2,7 @@ import Dexie, { type Table } from 'dexie'
 
 /** All data stays on this computer (browser IndexedDB). No student data is stored. */
 export type Lang = 'en' | 'ur' | 'ar'
-export type DocKind = 'lesson_plan' | 'worksheet' | 'homework' | 'test' | 'project'
+export type DocKind = 'lesson_plan' | 'worksheet' | 'homework' | 'test' | 'project' | 'board_practice' | 'video_script'
 export type Level = 'foundation' | 'standard' | 'challenge'
 export type DocStatus = 'draft' | 'approved' | 'archived'
 export type Source = 'ai_proposed' | 'user_entered' | 'school_approved'
