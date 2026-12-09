@@ -9,6 +9,6 @@
 | D6 | Video narration/rendering method | Deferred |
 | D9 | GitHub-only; no Supabase/external database | Owner instruction 9 Dec 2026 |
 | D10 | No student data stored at all | Owner instruction 9 Dec 2026 |
-| D11 | Hosting: GitHub Pages (private repo needs GitHub Pro, or make repo public) | Pending owner choice |
+| D11 | Hosting: GitHub Pages; repository made public (no data or keys in code) | Approved 9 Dec 2026 |
 | W1 | Topic-first workflow: teachers add topics, engine generates materials | Confirmed 9 Dec 2026 |
 | W2 | Build autonomously; stop only for paid, account/credential or destructive steps | Owner instruction 9 Dec 2026 |
