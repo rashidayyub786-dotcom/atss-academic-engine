@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.8 - 9 Dec 2026
+- Ready lessons: Grade 5 General Science (8 topics) with 8 new diagrams (cells, lungs, heart, flower, separation, circuit, light, moon phases). Tighter print tables so lesson plans stay at 2 A4 pages.
+
 ## v1.7 - 9 Dec 2026
 - Ready lessons: Grade 5 English (9 topics) and Maths Bar graphs; Grade 5 Maths now complete (9/9). New figures for bar graphs, past continuous, reported speech and story mountain.
 
