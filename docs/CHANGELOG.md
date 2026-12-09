@@ -1,6 +1,9 @@
 # Changelog
 
 
+## v3.2 - 9 Dec 2026
+- Ready lessons: Grade 1 General Knowledge (5 topics) and Health & PE (4 topics).
+
 ## v3.1 - 9 Dec 2026
 - Ready lessons: Grade 1 Quran (5 topics: harakaat and sukoon, shaddah, Surah Al-Asr, Surah Al-Feel, dua when leaving home).
 
