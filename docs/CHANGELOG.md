@@ -1,5 +1,7 @@
 # Changelog
 
+## v7.1 - 9 Dec 2026 - Ready lessons: Grade 6 Arabic (6 topics). Grade 6 complete (73/73).
+
 ## v7.0 - 9 Dec 2026 - Ready lessons: Grade 6 Health & Physical Education (4 topics).
 
 ## v6.9 - 9 Dec 2026 - Ready lessons: Grade 6 AI & Digital Skills (6 topics).
