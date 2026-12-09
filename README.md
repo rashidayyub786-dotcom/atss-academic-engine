@@ -1,23 +1,25 @@
 # ATSS AI Academic Engine
 
-Multi-school AI academic operating system. First school: Al-Tarbiyyah School System (ATSS), Haripur, KP, Pakistan.
+Teaching-content engine for Al-Tarbiyyah School System (ATSS), Haripur. Teachers add topics; Claude prepares lesson plans,
+worksheets, homework, tests and diary entries; teachers review, approve and print on A4. No student data is stored.
 
 Built and maintained by Claude (the only AI developer and AI provider for this project).
 
-## Run locally
+## How teachers use it
+1. **School Setup**: add classes and subjects (press "Add common subjects").
+2. **Settings & Backup**: paste the Claude API key once on each computer.
+3. **Topics**: choose class and subject, type topics one per line, press "Add topics".
+4. Open a topic and press **Generate full pack**. Read each draft, edit if needed, press **Approve**.
+5. **A4 print preview**: choose teacher copy, student copy or answer key, then Print / Save as PDF.
+6. **Add to diary**, then mark the lesson Completed, Partly done or Not taught. Print the weekly diary.
+7. Download a **backup** every week.
+
+## Developers
 ```bash
-npm install
-npm run dev     # start app
-npm test        # run tests
-npm run build   # production build
+npm install && npm run dev   # local app
+npm test                     # tests
+npm run build                # production build (dist/)
 ```
+Docs: [Architecture](docs/ARCHITECTURE.md) · [Decisions](docs/DECISIONS.md) · [Requirements](docs/REQUIREMENTS_TRACEABILITY.md) · [Changelog](docs/CHANGELOG.md)
 
-## Documentation
-- [Architecture](docs/ARCHITECTURE.md)
-- [Decisions log](docs/DECISIONS.md)
-- [Requirements traceability](docs/REQUIREMENTS_TRACEABILITY.md)
-- [Changelog](docs/CHANGELOG.md)
-
-## Rules
-- Private repository. Never commit API keys, passwords or student data.
-- ATSS logo (`src/assets/branding/atss-logo.jpg`) is the official file and must not be edited.
+The ATSS logo (`src/assets/branding/atss-logo.jpg`) is the official file and must not be edited.

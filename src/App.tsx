@@ -1,23 +1,31 @@
-import logo from './assets/branding/atss-logo.jpg'
+import { HashRouter, Route, Routes } from 'react-router-dom'
+import Layout from './components/Layout'
+import Dashboard from './pages/Dashboard'
+import Setup from './pages/Setup'
+import Settings from './pages/Settings'
+import Topics from './pages/Topics'
+import TopicView from './pages/TopicView'
+import DocView from './pages/DocView'
+import Diary from './pages/Diary'
+import PrintDoc from './pages/PrintDoc'
+import PrintDiary from './pages/PrintDiary'
 
 export default function App() {
   return (
-    <div className="min-h-screen flex flex-col">
-      <header className="bg-ink text-white border-b-4 border-brand">
-        <div className="mx-auto max-w-6xl flex items-center gap-4 p-4">
-          {/* Official ATSS logo, used unchanged */}
-          <img src={logo} alt="Al-Tarbiyyah School System logo" className="h-14 w-auto bg-white rounded" />
-          <div>
-            <h1 className="text-xl font-bold">ATSS AI Academic Engine</h1>
-            <p className="text-sm text-gray-300">Al-Tarbiyyah School System, Haripur</p>
-          </div>
-        </div>
-      </header>
-      <main className="mx-auto max-w-6xl flex-1 p-6">
-        <h2 className="text-2xl font-semibold text-brand">Welcome</h2>
-        <p className="mt-2">Phase 0 foundation is in place. Login, school setup and topic-based lesson generation arrive in the next phases.</p>
-      </main>
-      <footer className="text-center text-xs text-gray-500 p-4">© ATSS AI Academic Engine</footer>
-    </div>
+    <HashRouter>
+      <Routes>
+        <Route element={<Layout />}>
+          <Route index element={<Dashboard />} />
+          <Route path="setup" element={<Setup />} />
+          <Route path="settings" element={<Settings />} />
+          <Route path="topics" element={<Topics />} />
+          <Route path="topics/:id" element={<TopicView />} />
+          <Route path="docs/:id" element={<DocView />} />
+          <Route path="diary" element={<Diary />} />
+        </Route>
+        <Route path="print/doc/:id" element={<PrintDoc />} />
+        <Route path="print/diary" element={<PrintDiary />} />
+      </Routes>
+    </HashRouter>
   )
 }

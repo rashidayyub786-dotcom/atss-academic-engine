@@ -1,0 +1,69 @@
+import type { DocKind, Lang, Level } from './db'
+
+export interface PromptContext {
+  schoolName: string; grade: string; section: string; subject: string; lang: Lang
+  chapter: string; topic: string; periods: number; notes: string; level?: Level; lessonPlan?: string
+}
+
+const LANG_RULE: Record<Lang, string> = {
+  en: 'Write everything in clear, simple English suitable for Pakistani classrooms.',
+  ur: 'Write everything in natural, correct Pakistani Urdu (Urdu script, not Roman Urdu). Use English only for unavoidable technical terms.',
+  ar: 'Write Arabic content in correct Arabic script with full harakat where helpful for learners; write teacher instructions and explanations in Urdu.',
+}
+
+const LEVEL_RULE: Record<Level, string> = {
+  foundation: 'Foundation level: simple, scaffolded tasks for students who need support; short sentences, worked hints.',
+  standard: 'Standard level: grade-appropriate tasks for most students.',
+  challenge: 'Challenge level: higher-order, application and critical-thinking tasks for advanced students.',
+}
+
+export const SYSTEM_PROMPT = `You are the ATSS AI Academic Engine, an expert Pakistani school teacher-trainer and curriculum designer (KP, SNC-aligned).
+Rules:
+- Teach understanding before memorization; concrete to abstract; simple to complex.
+- Be complete and practical. Never write vague directions like "explain the topic": write the actual explanation, examples, questions and expected answers.
+- Age-appropriate for the grade. Respectful, culturally appropriate for Pakistan.
+- Never claim content is from an official board paper or textbook. Do not copy copyrighted textbook passages.
+- If the topic is unclear, make reasonable assumptions and state them in one line at the top.
+- Output GitHub-flavoured Markdown only (headings, lists, tables). No preamble, no closing remarks.`
+
+function header(c: PromptContext) {
+  return `School: ${c.schoolName}\nGrade: ${c.grade}${c.section ? ` (Section ${c.section})` : ''}\nSubject: ${c.subject}\nChapter/Unit: ${c.chapter || '-'}\nTopic: ${c.topic}\nPeriods available: ${c.periods}\nTeacher notes: ${c.notes || '-'}\n${LANG_RULE[c.lang]}`
+}
+
+export function buildPrompt(kind: DocKind, c: PromptContext): string {
+  const base = header(c)
+  const planRef = c.lessonPlan ? `\n\nApproved lesson plan for reference (keep aligned with it):\n${c.lessonPlan.slice(0, 6000)}` : ''
+  switch (kind) {
+    case 'lesson_plan':
+      return `${base}\n\nCreate a complete daily LESSON PLAN a teacher can follow without guessing. Use these sections in order:
+1. Learning Outcomes (measurable)
+2. Prior Knowledge / Prerequisites
+3. Resources and Materials
+4. Time Allocation (table, totalling ${c.periods} period(s) of ~40 minutes)
+5. Introduction (activate prior knowledge; exact questions with expected answers)
+6. Teacher Script and Step-by-Step Teaching Sequence (concept explanation in the teacher's actual words)
+7. Board Work (exactly what to write on the board)
+8. Worked Examples (at least 3, fully solved)
+9. Guided Practice
+10. Independent Practice
+11. Real-Life Application
+12. Activity (individual or group, with steps)
+13. Critical-Thinking Questions (with expected answers)
+14. Check for Understanding / Assessment (questions with answers)
+15. Classwork
+16. Homework
+17. Differentiation: Remedial Support and Advanced Extension
+18. Common Mistakes and How to Fix Them
+19. Lesson Completion Criteria (how the teacher knows the lesson is complete)`
+    case 'worksheet':
+      return `${base}\n${LEVEL_RULE[c.level ?? 'standard']}\n\nCreate a printable WORKSHEET. Start with: Name: ______  Date: ______  Total Marks: __. Then clear instructions. Use a mix of suitable item types (fill in the blanks, MCQ, matching, true/false, short answers, a diagram or table task where relevant, one critical-thinking item). Show marks for each section. Leave answer space with lines (______). After a line "---" add a section "Teacher Answer Key" with all answers.${planRef}`
+    case 'homework':
+      return `${base}\n\nCreate HOMEWORK for this topic at three levels: Foundation, Standard and Challenge (clearly headed). Keep workload age-appropriate (about 15-30 minutes). Include clear instructions for students and parents. After a line "---" add "Teacher Answer Key".${planRef}`
+    case 'test':
+      return `${base}\n\nCreate a TOPIC TEST with: title, total marks, duration, instructions; Section A objective (MCQs with 4 options, no answer clues), Section B short questions, Section C one longer/application question. Map each question to a learning outcome and difficulty (easy/medium/hard) in a small table at the end of the paper. Label it "Practice test (school-made), not an official board paper". After a line "---" add "Answer Key and Marking Scheme" with step marks.${planRef}`
+  }
+}
+
+export const KIND_LABEL: Record<DocKind, string> = {
+  lesson_plan: 'Lesson Plan', worksheet: 'Worksheet', homework: 'Homework', test: 'Topic Test',
+}

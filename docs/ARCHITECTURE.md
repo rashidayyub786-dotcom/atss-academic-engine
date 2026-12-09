@@ -1,34 +1,41 @@
 # Architecture
 
-## Stack (approved D1, 9 Dec 2026)
-| Layer | Choice |
+## Principles (owner decisions, 9 Dec 2026)
+- **GitHub-only.** Code, tests, docs and hosting (GitHub Pages) live on GitHub. No Supabase or other database service.
+- **No student data.** This is a teaching-content system: topics in, lesson plans / diary / worksheets / homework / tests out.
+- **Claude is the only AI.** Generation calls the Anthropic Claude API directly from the browser with the school's own key.
+
+## How it runs
+| Part | Choice |
 |---|---|
-| Frontend | React 19 + TypeScript + Vite + Tailwind CSS, installable PWA (later) |
-| Backend / DB | Supabase: PostgreSQL, Auth, Storage, Edge Functions |
-| Tenant isolation | `school_id` on every tenant table + PostgreSQL Row-Level Security |
-| AI | Anthropic Claude API, called only from server-side Edge Functions (key never in browser) |
-| PDF / print | Server-side Chromium HTML-to-PDF, Noto Nastaliq Urdu / Noto Naskh Arabic fonts, A4 |
-| Tests | Vitest + Testing Library (UI), SQL tests for RLS isolation |
-| CI | GitHub Actions: build + test on every push |
+| App | React 19 + TypeScript + Vite + Tailwind, static site on GitHub Pages (HashRouter) |
+| Storage | Browser IndexedDB (Dexie) on each computer; JSON backup / restore |
+| AI | Claude Messages API, default model `claude-sonnet-5-5` (changeable in Settings). Key stored only on the device, excluded from backups |
+| Print | Browser print to A4 PDF; Noto Nastaliq Urdu and Noto Naskh Arabic bundled; RTL/LTR per subject |
+| Tests / CI | Vitest + Testing Library; GitHub Actions runs tests and build on every push, then deploys to Pages |
 
-## Core workflow (confirmed by owner)
-Content is not pre-planned. Teacher picks class + subject, adds topics (syllabus after 22 Sept 2026),
-then the engine generates lesson plan, diary entry, worksheets, homework and test per topic.
-Human review/approval before use or print.
-
+## Workflow
 ```
-Teacher -> add Topic -> [Claude Edge Function] -> Draft (AI-proposed)
-        -> Review/edit -> Approved -> A4 PDF / Diary / Reports
+School Setup (classes, sections, subjects, language direction)
+  -> Teacher adds topics per class + subject (one per line, auto-dated by school day)
+  -> Claude generates: Lesson Plan, Worksheets (Foundation/Standard/Challenge), Homework, Topic Test
+  -> Draft (AI-proposed) -> teacher edits -> Approve
+  -> A4 preview: full / student copy / answer key only -> Print or Save as PDF
+  -> Add to Teacher Diary (pre-filled from approved plan) -> mark Completed / Partly / Not taught
+  -> Unfinished lessons rescheduled to next school day -> weekly diary print
 ```
 
-## Content provenance
-Every generated item carries `source`: `official_verified | school_approved | ai_proposed | user_entered`
-and `status`: `draft | in_review | approved | archived`. Approved items are versioned, never overwritten.
+## Content rules
+- Every document has `source` (`ai_proposed | user_entered | school_approved`), `status` (`draft | approved | archived`) and a version.
+- Approved documents are never overwritten: editing creates a new draft version; approving archives the previous approved version.
+- Tests are labelled "Practice test (school-made), not an official board paper".
 
-## Roles
-Super Admin, School Owner/Principal, Academic Coordinator, Examination Controller,
-Subject Coordinator, Teacher, Student, Parent.
+## Multi-school
+Each school uses its own copy of the app data on its own computers and sets its own school name. Data of one school never
+reaches another because nothing leaves the device (except the prompt sent to Claude, which contains no student data).
 
-## Data domains (built per phase)
-Tenancy, identity/access, academic structure, curriculum/topics, teaching (lesson plans, diary),
-learning tasks, assessment, learning intelligence, AI/media, digital skills, documents, audit logs.
+## Known limits of GitHub-only
+- Data does not sync between computers or teachers; use backup/restore to move it.
+- Clearing browser data deletes local work, so regular backups are needed.
+- No logins or coordinator review across devices. Would need an online database later if ever wanted.
+- GitHub Pages for a private repository needs a paid GitHub plan; the published site address is public (it contains only the app, no data or keys).

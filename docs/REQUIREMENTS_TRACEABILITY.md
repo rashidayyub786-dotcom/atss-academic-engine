@@ -1,31 +1,25 @@
 # Requirements traceability
 
-Status: Planned | In progress | Done (implemented and tested). A requirement is Done only with a passing test.
+Done = implemented and covered by a passing test or verified screenshot.
 
-| ID | Requirement (source: Master Knowledge doc section) | Phase | Status | Test |
-|---|---|---|---|---|
-| R01 | Private repo, no secrets/student data committed (2) | 0 | Done | .gitignore, .env.example |
-| R02 | ATSS logo used unchanged (3, 20) | 0 | Done | App.test.tsx |
-| R03 | Secure login, roles and permissions (3) | 1 | Planned | |
-| R04 | Strict tenant isolation (3, 23) | 1 | Planned | RLS isolation tests |
-| R05 | Audit logs for sensitive actions (3) | 1 | Planned | |
-| R06 | Per-school logo and branding upload (3) | 1 | Planned | |
-| R07 | Academic years, terms, grades, sections, subjects (3, 6) | 2 | Planned | |
-| R08 | Calendar, holidays, teaching-day calculation (19) | 2 | Planned | |
-| R09 | A4 PDF with Urdu RTL / English LTR / Arabic RTL, preview (13, 20) | 3 | Planned | |
-| R10 | Teacher adds topics per class/subject (W1) | 4 | Planned | |
-| R11 | Curriculum import PDF/Word/Excel with human approval (4) | 4+ | Planned | |
-| R12 | Provenance + versioning, never silent overwrite (4) | 4 | Planned | |
-| R13 | Daily lesson plan with full script, examples, Q&A (8) | 5 | Planned | |
-| R14 | Teacher diary from actual completion (9) | 5 | Planned | |
-| R15 | Worksheets/homework 3 levels + answer keys (13) | 5 | Planned | |
-| R16 | Topic test with answer key and marking scheme (14) | 5 | Planned | |
-| R17 | Teacher AI assistant (17) | 5 | Planned | |
-| R18 | Question bank, blueprints, paper versions A-D (14) | 7 | Planned | |
-| R19 | Student profile, mastery, gaps, revision (15, 16) | 8 | Planned | |
-| R20 | AI subject PG-10, coding, robotics, STEM (11) | 9 | Planned | |
-| R21 | Digital skills academy, portfolio, certificates, child safety (18) | 10 | Planned | |
-| R22 | BISE Abbottabad board prep, verified sources only (15) | 11 | Planned | |
-| R23 | Video learning packages, no false render claims (12) | 12 | Planned | |
-| R24 | PWA + offline sync (21) | 13 | Planned | |
-| R25 | Security hardening, backups, SaaS onboarding (23) | 14 | Planned | |
+| ID | Requirement | Status | Evidence |
+|---|---|---|---|
+| R01 | Private repo; no secrets or student data committed | Done | .gitignore, no data stored |
+| R02 | Official ATSS logo used unchanged | Done | App.test.tsx, print header |
+| R07 | Classes, sections, subjects (age-appropriate, configurable) | Done | Setup page |
+| R09 | A4 print with Urdu RTL / English LTR / Arabic RTL, preview before print | Done | Print preview, verified Nastaliq screenshot |
+| R10 | Teacher adds topics per class/subject | Done | Topics page |
+| R12 | Provenance + versioning; approved work never overwritten | Done | lib.test.ts (versioning) |
+| R13 | Daily lesson plan with full script, examples, Q&A, completion criteria | Done | prompts test |
+| R14 | Teacher diary from actual completion; unfinished lessons rescheduled | Done | Diary page, date tests |
+| R15 | Worksheets (3 levels) and homework with separate answer keys | Done | prompts + splitAnswerKey tests |
+| R16 | Topic test with answer key, marking scheme, outcome mapping; not labelled official | Done | prompts test |
+| R17 | Claude only AI provider; key kept on device and out of backups | Done | claude + backup tests |
+| R26 | Backup and restore | Done | lib.test.ts |
+| R03-R06 | Logins, roles, audit logs | Not applicable under GitHub-only, no student data (D9, D10) | |
+| R18 | Question bank, paper versions A-D | Planned | |
+| R20 | AI subject PG-10, coding, robotics | Planned | |
+| R21 | Digital skills academy and portfolios | Planned | |
+| R22 | BISE Abbottabad board prep (verified sources only) | Planned | |
+| R23 | Video learning packages (scripts/storyboards) | Planned | |
+| R24 | Offline install (PWA) | Planned | |
