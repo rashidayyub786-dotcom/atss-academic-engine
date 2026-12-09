@@ -1,6 +1,9 @@
 # Changelog
 
 
+## v3.1 - 9 Dec 2026
+- Ready lessons: Grade 1 Quran (5 topics: harakaat and sukoon, shaddah, Surah Al-Asr, Surah Al-Feel, dua when leaving home).
+
 ## v3.0 - 9 Dec 2026
 - Ready lessons: Grade 1 Islamiat in Urdu (5 topics).
 
