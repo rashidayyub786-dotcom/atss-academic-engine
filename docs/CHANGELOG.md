@@ -1,5 +1,7 @@
 # Changelog
 
+## v4.3 - 9 Dec 2026 - Ready lessons: Grade 2 Health & PE (4) and Art & Drawing (4). Grade 2 is now complete in every subject (53 of 53 topics).
+
 ## v4.2 - 9 Dec 2026 - Ready lessons: Grade 2 Computer Science (5 topics).
 
 ## v4.1 - 9 Dec 2026 - Ready lessons: Grade 2 AI & Digital Skills (5 topics).
