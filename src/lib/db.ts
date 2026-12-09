@@ -23,7 +23,12 @@ export type DiaryStatus = 'planned' | 'completed' | 'partial' | 'not_taught'
 export interface DiaryEntry {
   id?: number; topicId: number; date: string; status: DiaryStatus
   taught: string; classwork: string; homework: string; remarks: string
+  teacherId?: number; reportedAt?: string
 }
+/** Staff only (no student data). */
+export interface Teacher { id?: number; name: string; whatsapp: string; active: boolean }
+export interface Assignment { id?: number; teacherId: number; classId: number; subjectId: number }
+export interface SendRecord { id?: number; topicId: number; teacherId: number; token: string; sentAt: string }
 
 export class AtssDb extends Dexie {
   settings!: Table<Setting, string>
@@ -32,6 +37,9 @@ export class AtssDb extends Dexie {
   topics!: Table<Topic, number>
   docs!: Table<GeneratedDoc, number>
   diary!: Table<DiaryEntry, number>
+  teachers!: Table<Teacher, number>
+  assignments!: Table<Assignment, number>
+  sends!: Table<SendRecord, number>
   constructor(name = 'atss-academic-engine') {
     super(name)
     this.version(1).stores({
@@ -41,6 +49,11 @@ export class AtssDb extends Dexie {
       topics: '++id, classId, subjectId, plannedDate',
       docs: '++id, topicId, [topicId+kind], status',
       diary: '++id, topicId, date',
+    })
+    this.version(2).stores({
+      teachers: '++id, name',
+      assignments: '++id, teacherId, [classId+subjectId]',
+      sends: '++id, topicId, teacherId, token',
     })
   }
 }
@@ -80,7 +93,7 @@ export async function nextVersion(topicId: number, kind: DocKind, level?: Level,
   return Math.max(0, ...same.filter((d) => d.level === level).map((d) => d.version)) + 1
 }
 
-const TABLES = ['settings', 'classes', 'subjects', 'topics', 'docs', 'diary'] as const
+const TABLES = ['settings', 'classes', 'subjects', 'topics', 'docs', 'diary', 'teachers', 'assignments', 'sends'] as const
 
 /** Backup everything except the API key. */
 export async function exportBackup(database: AtssDb = db) {

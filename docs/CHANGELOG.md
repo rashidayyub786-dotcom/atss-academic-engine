@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.5 - 9 Dec 2026
+- Teachers page: name, WhatsApp number, class + subject assignments (staff data only).
+- "Send on WhatsApp": teacher gets a link to her lesson plan (plus worksheets/test) to read, print or save as PDF on her phone.
+- Teacher reports after class from her phone; report comes back on WhatsApp; principal taps once to save it in the diary.
+- Dashboard: syllabus progress by class, subject and teacher.
+- Print links on every document.
+
 ## v0.4 - 9 Dec 2026
 - Ready-made topic library: 824 starter topics with examples for every class (Play Group to Grade 10) and subject. Written by Claude, not an official syllabus.
 - "Add & prepare everything": one click adds the chosen topics, generates lesson plan, 3 worksheets, homework, test and a planned diary entry.

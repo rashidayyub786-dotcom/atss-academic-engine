@@ -39,3 +39,10 @@ reaches another because nothing leaves the device (except the prompt sent to Cla
 - Clearing browser data deletes local work, so regular backups are needed.
 - No logins or coordinator review across devices. Would need an online database later if ever wanted.
 - GitHub Pages for a private repository needs a paid GitHub plan; the published site address is public (it contains only the app, no data or keys).
+
+## WhatsApp send / report loop (serverless)
+Principal computer -> `wa.me/<teacher>` message containing `#/t/<compressed plan>` link -> teacher's phone shows plan
+(print / PDF) and a report form -> `wa.me/<principal>` message containing `#/report/<compressed report>` link ->
+principal opens it on the same computer -> report saved to diary only if its token matches a recorded send.
+Content travels in the URL fragment, which is never sent to GitHub's servers.
+Limit: reports must be opened on the principal computer that sent the plan (data is local to it).

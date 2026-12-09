@@ -5,6 +5,7 @@ import { db, type GeneratedDoc } from '../lib/db'
 import { ensureDiaryEntry, FULL_PACK, generateDoc } from '../lib/generate'
 import { KIND_LABEL } from '../lib/prompts'
 import { Badge, Button, Card, Empty } from '../components/ui'
+import SendPanel from '../components/SendPanel'
 
 const JOBS = FULL_PACK
 
@@ -59,6 +60,8 @@ export default function TopicView() {
         {error && <p role="alert" className="mt-3 text-sm text-red-700">{error}</p>}
       </Card>
 
+      <SendPanel topic={topic} />
+
       <Card title="Documents">
         {docs.length === 0 ? <Empty>Nothing generated yet.</Empty> : (
           <ul className="divide-y">{docs.map((d) => (
@@ -67,6 +70,7 @@ export default function TopicView() {
               <Badge tone={statusTone(d.status)}>{d.status}</Badge>
               <Badge>{d.source.replace('_', ' ')}</Badge>
               <span className="text-xs text-gray-500">{new Date(d.createdAt).toLocaleString()}</span>
+              <Link to={`/print/doc/${d.id}`} className="text-sm underline ms-auto">Print</Link>
             </li>))}
           </ul>)}
       </Card>

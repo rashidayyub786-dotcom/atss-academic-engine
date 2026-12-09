@@ -9,6 +9,9 @@ import DocView from './pages/DocView'
 import Diary from './pages/Diary'
 import PrintDoc from './pages/PrintDoc'
 import PrintDiary from './pages/PrintDiary'
+import Teachers from './pages/Teachers'
+import TeacherView from './pages/TeacherView'
+import ReportImport from './pages/ReportImport'
 
 export default function App() {
   return (
@@ -22,9 +25,12 @@ export default function App() {
           <Route path="topics/:id" element={<TopicView />} />
           <Route path="docs/:id" element={<DocView />} />
           <Route path="diary" element={<Diary />} />
+          <Route path="teachers" element={<Teachers />} />
+          <Route path="report/:data" element={<ReportImport />} />
         </Route>
         <Route path="print/doc/:id" element={<PrintDoc />} />
         <Route path="print/diary" element={<PrintDiary />} />
+        <Route path="t/:data" element={<TeacherView />} />
       </Routes>
     </HashRouter>
   )

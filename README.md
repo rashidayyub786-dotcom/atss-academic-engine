@@ -12,7 +12,8 @@ Built and maintained by Claude (the only AI developer and AI provider for this p
 4. Open a topic and press **Generate full pack**. Read each draft, edit if needed, press **Approve**.
 5. **A4 print preview**: choose teacher copy, student copy or answer key, then Print / Save as PDF.
 6. **Add to diary**, then mark the lesson Completed, Partly done or Not taught. Print the weekly diary.
-7. Download a **backup** every week.
+7. **Teachers**: add teachers with WhatsApp numbers and assign classes/subjects. On a topic, press **Send on WhatsApp**. The teacher opens the link, teaches, and presses **Send report on WhatsApp**. Open that report link on the principal computer and press **Save to diary**; the dashboard updates.
+8. Download a **backup** every week.
 
 ## Developers
 ```bash

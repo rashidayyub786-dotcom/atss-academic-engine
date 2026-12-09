@@ -4,7 +4,7 @@ import logo from '../assets/branding/atss-logo.jpg'
 import { db } from '../lib/db'
 
 const links = [
-  ['/', 'Dashboard'], ['/topics', 'Topics'], ['/diary', 'Teacher Diary'], ['/setup', 'School Setup'], ['/settings', 'Settings & Backup'],
+  ['/', 'Dashboard'], ['/topics', 'Topics'], ['/diary', 'Teacher Diary'], ['/teachers', 'Teachers'], ['/setup', 'School Setup'], ['/settings', 'Settings & Backup'],
 ] as const
 
 export default function Layout() {
