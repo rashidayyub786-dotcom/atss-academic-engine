@@ -1,5 +1,7 @@
 # Changelog
 
+## v5.5 - 9 Dec 2026 - Ready lessons: Grade 4 Quran (5 topics).
+
 ## v5.4 - 9 Dec 2026 - Ready lessons: Grade 4 Urdu (7 topics).
 
 ## v5.3 - 9 Dec 2026 - Ready lessons: Grade 4 English (9 topics).
