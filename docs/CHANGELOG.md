@@ -1,5 +1,7 @@
 # Changelog
 
+## v3.5 - 9 Dec 2026 - Ready lessons: Grade 2 Mathematics (8 topics) with half/quarter and clock pictures.
+
 
 ## v3.4 - 9 Dec 2026
 - Ready lessons: Grade 1 Art & Drawing (4 topics). Grade 1 is now complete in every subject (53 of 53 topics).
