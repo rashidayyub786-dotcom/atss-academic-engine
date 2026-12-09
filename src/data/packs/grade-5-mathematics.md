@@ -1009,3 +1009,131 @@ A flight leaves at 09:15 and lands at 11:45. How long is the flight?
 A. 1) b 2) b 3) b 4) a
 B. 1) 18:20 2) 4:50 pm 3) 11:30 pm
 C. 2 hours 30 minutes (3 working, 2 answer)
+
+@@ Bar graphs
+[[DOC:lesson_plan]]
+# Bar Graphs
+**Grade 5 · Mathematics · Data · 35 minutes**
+
+> **Big idea:** a bar graph turns numbers into bars, so we can **compare at a glance**. The taller the bar, the bigger the number.
+
+![Favourite fruits of Class 5](figures/g5m-bar-graph.svg)
+
+## Goals: students can
+- read a bar graph (title, labels, scale)
+- answer questions: most, least, difference, total
+- draw a bar graph from a tally table
+
+## Period plan
+| Min | Step | Teacher | Students |
+|---|---|---|---|
+| 0–4 | Recall | Make a tally of 7 and 12 on the board | Draw tallies |
+| 4–8 | Hook | Hands-up survey: favourite fruit | Vote, count |
+| 8–18 | Teach | Parts of a bar graph + read the picture | Answer |
+| 18–27 | Practice | Draw the class survey as a bar graph | Draw on squared paper |
+| 27–32 | Think + exit | Think and Exit | Answer |
+| 32–35 | Mind map + homework | Mind map | Copy |
+
+## Teach it simply
+1. **Title** tells what the graph is about.
+2. **Labels**: fruit names along the bottom; number of students up the side.
+3. **Scale**: each line goes up by 2. Start at 0 and keep the gaps equal.
+4. **Bars**: same width, with equal gaps between them. Read the number at the top of each bar.
+5. In the picture: Mango 12 is the **most**, Guava 5 is the **least**, and the difference is 12 − 5 = **7**.
+
+## Mind map
+```mindmap
+Bar graph
+- Parts
+  - title
+  - labels
+  - scale
+  - bars
+- Drawing rules
+  - start at 0
+  - equal gaps
+  - same bar width
+- Reading
+  - most / least
+  - difference
+  - total
+- Used for
+  - surveys
+  - marks, rainfall
+```
+
+## Let's practise (use the picture)
+1. How many like Apple? → **8**
+2. Which fruit is liked by 9 students? → **Orange**
+3. How many more like Mango than Banana? → **6**
+4. Total students in the survey? → 12 + 8 + 6 + 9 + 5 = **40**
+
+## Think deeper
+- Why must the scale start at 0? → Otherwise bars look bigger or smaller than they really are.
+- Is a bar graph or a list better to find the favourite quickly? → **Bar graph**: you just look for the tallest bar.
+
+## Creative corner
+Do a survey at home: *"Favourite dish in my family"*. Make a tally, draw a bar graph, and write 3 sentences about what it shows.
+
+## Exit ticket
+1. Least liked fruit? → Guava  2. Mango − Apple? → 4  3. What does the scale show? → the numbers (counts)
+
+**Teacher tip:** check that every student starts the scale at 0.
+
+[[DOC:worksheet:standard]]
+# Worksheet: Bar Graphs
+Name: ______  Date: ______  Total Marks: 15
+
+![Favourite fruits](figures/g5m-bar-graph.svg)
+
+**A. Read the graph (6)**
+1. Students who like Orange ____ 2. Most liked fruit ____ 3. Least liked fruit ____
+4. Banana + Guava ____ 5. Mango − Orange ____ 6. Total students ____
+
+**B. Draw (6)**
+Draw a bar graph: Cricket 10, Football 6, Hockey 4, Badminton 8. Use the scale 0, 2, 4, 6, 8, 10.
+
+**C. Think (3)**
+Write one true sentence comparing two sports in your graph.
+
+---
+### Answer Key
+A. 1) 9 2) Mango 3) Guava 4) 11 5) 3 6) 40
+B. Check: title, labels, scale from 0, correct bar heights (2 marks each for bars)
+C. e.g. Cricket is liked by 6 more students than Hockey.
+
+[[DOC:homework]]
+# Homework: Bar Graphs
+Name: ______  Date: ______
+
+Weekly rainfall (mm): Mon 4, Tue 8, Wed 2, Thu 6, Fri 10.
+1. Draw a bar graph.
+2. Which day had the most rain?
+3. How much more rain fell on Tuesday than on Wednesday?
+4. Total rainfall in the week?
+
+---
+### Answer Key
+1. Check the graph  2. Friday  3. 6 mm  4. 30 mm
+
+[[DOC:test]]
+# Test: Bar Graphs
+Name: ______  Date: ______  Time: 15 minutes  Total Marks: 15
+
+**A. Choose (4)**
+1. The tallest bar shows the (a) least (b) most (c) total
+2. A scale should start at (a) 1 (b) 0 (c) 5
+3. Bars should have (a) equal width (b) different widths (c) no gaps
+4. The title tells (a) the biggest number (b) what the graph is about (c) the scale
+
+**B. Use the fruit graph (6)**
+1. Apple + Orange  2. Mango − Guava  3. Which fruits have more than 7 votes?
+
+**C. Problem (5)**
+Books read: Ali 6, Sara 9, Omar 3. Draw a bar graph and write who read the most.
+
+---
+### Answer Key
+A. 1) b 2) b 3) a 4) b
+B. 1) 17 2) 7 3) Mango, Apple, Orange
+C. Correct graph (3), Sara (2)

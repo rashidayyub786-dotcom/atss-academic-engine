@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.7 - 9 Dec 2026
+- Ready lessons: Grade 5 English (9 topics) and Maths Bar graphs; Grade 5 Maths now complete (9/9). New figures for bar graphs, past continuous, reported speech and story mountain.
+
 ## v1.6 - 9 Dec 2026
 - Foundation: staff login (principal / admin / teacher) with salted PBKDF2 password hashes and role-based pages; Users & Roles page.
 - Multi-school on one device: each school has its own separate browser database (strict isolation), its own accounts, profile and logo.
