@@ -1,5 +1,7 @@
 # Changelog
 
+## v3.6 - 9 Dec 2026 - Ready lessons: Grade 2 English (7 topics): nouns, pronouns, verbs, adjectives, reading, writing, speaking.
+
 ## v3.5 - 9 Dec 2026 - Ready lessons: Grade 2 Mathematics (8 topics) with half/quarter and clock pictures.
 
 
