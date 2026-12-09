@@ -1,5 +1,7 @@
 # Changelog
 
+## v7.0 - 9 Dec 2026 - Ready lessons: Grade 6 Health & Physical Education (4 topics).
+
 ## v6.9 - 9 Dec 2026 - Ready lessons: Grade 6 AI & Digital Skills (6 topics).
 
 ## v6.8 - 9 Dec 2026 - Ready lessons: Grade 6 Computer Science (6 topics).
