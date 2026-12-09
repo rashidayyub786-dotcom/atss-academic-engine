@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" font-family="Arial, sans-serif" font-size="12">
+<rect width="320" height="260" fill="#fff"/>
+<rect x="10" y="10" width="300" height="200" fill="#f3f8ec" stroke="#333" stroke-width="2"/>
+<path d="M10 150 C80 130 140 170 210 140 S300 120 310 110" stroke="#4a90d9" stroke-width="8" fill="none"/>
+<text x="230" y="105" fill="#1f5fa8">River</text>
+<line x1="60" y1="10" x2="60" y2="210" stroke="#999" stroke-width="4"/>
+<line x1="10" y1="70" x2="310" y2="70" stroke="#999" stroke-width="4"/>
+<text x="66" y="30" fill="#555">Main Road</text>
+<rect x="90" y="40" width="22" height="22" fill="#c8102e"/><text x="118" y="56">School</text>
+<polygon points="200,40 212,22 224,40" fill="#2e7d32"/><polygon points="215,48 227,30 239,48" fill="#2e7d32"/><text x="245" y="44">Forest</text>
+<rect x="30" y="95" width="18" height="18" fill="#8a5a1a"/><text x="20" y="128">Mosque</text>
+<circle cx="150" cy="105" r="9" fill="#f0a500"/><text x="164" y="110">Market</text>
+<g transform="translate(275,170)"><line x1="0" y1="18" x2="0" y2="-14" stroke="#222" stroke-width="2"/><path d="M-6,-8 L0,-18 L6,-8 z" fill="#222"/><text x="0" y="32" text-anchor="middle" font-weight="bold">N</text></g>
+<g transform="translate(20,228)">
+<rect x="0" y="0" width="50" height="8" fill="#222"/><rect x="50" y="0" width="50" height="8" fill="#fff" stroke="#222"/><rect x="100" y="0" width="50" height="8" fill="#222"/>
+<text x="0" y="24">0</text><text x="45" y="24">1 km</text><text x="95" y="24">2 km</text><text x="145" y="24">3 km</text>
+<text x="175" y="10" font-weight="bold">Each block = 1 km</text>
+</g>
+</svg>
