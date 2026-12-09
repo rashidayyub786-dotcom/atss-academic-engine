@@ -1,5 +1,7 @@
 # Changelog
 
+## v6.2 - 9 Dec 2026 - Ready lessons: Grade 6 Mathematics (10 topics). Middle-school tests are 20 marks.
+
 ## v6.1 - 9 Dec 2026 - Ready lessons: Grade 4 Health & PE (4) and Art (4). Grade 4 is now complete (71 of 71 topics).
 
 ## v6.0 - 9 Dec 2026 - Ready lessons: Grade 4 AI & Digital Skills (6 topics).

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 220" font-family="Arial, sans-serif">
+<rect width="300" height="220" fill="#fff"/>
+<rect x="30" y="40" width="240" height="140" fill="#f3f3f3" stroke="#bbb" stroke-dasharray="6 4"/>
+<polygon points="30,180 270,180 150,40" fill="#fde2e4" stroke="#c8102e" stroke-width="3"/>
+<line x1="150" y1="40" x2="150" y2="180" stroke="#1f6feb" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="150" y="168" width="12" height="12" fill="none" stroke="#1f6feb" stroke-width="2"/>
+<text x="158" y="125" font-size="16" fill="#1f6feb" font-weight="bold" stroke="#fff" stroke-width="4" paint-order="stroke">h = 4 cm</text>
+<text x="150" y="204" font-size="16" text-anchor="middle" font-weight="bold">b = 6 cm</text>
+<text x="150" y="26" font-size="14" text-anchor="middle" fill="#555">Triangle = half of the rectangle</text>
+</svg>
