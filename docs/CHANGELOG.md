@@ -1,5 +1,7 @@
 # Changelog
 
+## v4.1 - 9 Dec 2026 - Ready lessons: Grade 2 AI & Digital Skills (5 topics).
+
 ## v4.0 - 9 Dec 2026 - Ready lessons: Grade 2 General Knowledge (5 topics).
 
 ## v3.9 - 9 Dec 2026 - Ready lessons: Grade 2 Quran (5 topics): madd letters, Para 1 start, Surah Quraish, Surah Al-Maun, dua for knowledge.
