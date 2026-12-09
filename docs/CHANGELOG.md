@@ -1,5 +1,7 @@
 # Changelog
 
+## v4.8 - 9 Dec 2026 - Ready lessons: Grade 3 Quran (5 topics): noon sakin rules, daily nazra routine, Surah Al-Kafirun, Surah An-Nasr, dua at the end of a gathering.
+
 ## v4.7 - 9 Dec 2026 - Ready lessons: Grade 3 Islamiat (5 topics).
 
 ## v4.6 - 9 Dec 2026 - Ready lessons: Grade 3 Urdu (7 topics), with an original poem for the poem lesson.
