@@ -1,6 +1,9 @@
 # Changelog
 
 
+## v2.8 - 9 Dec 2026
+- Ready lessons: Grade 1 English (7 topics) with a Thirsty Crow picture.
+
 ## v2.7 - 9 Dec 2026
 - Ready lessons: Grade 1 Mathematics (7 topics) with tens-and-ones, clock and shapes pictures. 10-mark worksheets and tests for junior classes.
 

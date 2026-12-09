@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" font-family="sans-serif">
+<rect width="360" height="200" fill="#fff"/>
+<path d="M110 60 Q90 70 92 110 Q95 175 150 180 Q205 175 208 110 Q210 70 190 60 Z" fill="#d98c4a" stroke="#7a4a20" stroke-width="3"/>
+<rect x="115" y="50" width="70" height="14" rx="4" fill="#c27a3a" stroke="#7a4a20" stroke-width="3"/>
+<path d="M98 120 Q150 112 202 120 L200 140 Q150 178 100 140 Z" fill="#7ec8f0" opacity=".85"/>
+<g fill="#888"><circle cx="130" cy="160" r="7"/><circle cx="150" cy="165" r="7"/><circle cx="170" cy="160" r="7"/><circle cx="140" cy="150" r="6"/><circle cx="160" cy="150" r="6"/></g>
+<g transform="translate(225 30)"><ellipse cx="40" cy="45" rx="38" ry="22" fill="#222"/><circle cx="72" cy="30" r="16" fill="#222"/><circle cx="77" cy="26" r="3" fill="#fff"/><polygon points="86,30 104,36 86,38" fill="#e0a000"/><path d="M10 45 L-10 30 L5 55 Z" fill="#222"/><line x1="35" y1="65" x2="30" y2="85" stroke="#222" stroke-width="3"/><line x1="48" y1="65" x2="52" y2="85" stroke="#222" stroke-width="3"/></g>
+<circle cx="225" cy="150" r="7" fill="#888"/><path d="M228 140 Q215 100 200 95" fill="none" stroke="#c8102e" stroke-width="2" stroke-dasharray="4 4"/>
+<text x="20" y="195" font-size="13" fill="#222">Pebbles go in, water comes up!</text>
+</svg>
