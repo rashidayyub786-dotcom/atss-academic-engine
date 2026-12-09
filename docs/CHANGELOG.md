@@ -2,7 +2,7 @@
 
 
 ## v2.5 - 9 Dec 2026
-- Ready lessons: Grade 5 Health & PE (4 topics) and Art & Drawing (4 topics) with long-jump and perspective diagrams. Grade 5 now has ready lessons in every subject (66 topics).
+- Ready lessons: Grade 5 Health & PE (4 topics) and Art & Drawing (4 topics) with long-jump and perspective diagrams. Grade 5 now has ready lessons in every subject (70 of 70 library topics).
 
 ## v2.4 - 9 Dec 2026
 - Ready lessons: Grade 5 Quran (5 topics: Idgham, Madd, weekly Para target, last ten surahs, meaning of Al-Fatiha), written in Urdu with Arabic examples. Arabic print spacing tightened.
