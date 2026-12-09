@@ -3,6 +3,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { db, getSetting, now } from '../lib/db'
 import { libraryFor } from '../lib/library'
 import { prepareTopic } from '../lib/generate'
+import { loadReadyPack } from '../lib/packs'
 import { Button, Card, Empty, Field, Input } from './ui'
 
 const nextDay = (d: Date) => { let n = new Date(d.getTime() + 86400000); if (n.getUTCDay() === 0) n = new Date(n.getTime() + 86400000); return n }
@@ -25,17 +26,19 @@ export default function TopicLibrary({ classId, subjectId, grade, subject }: { c
     if (!chosen.length) return setMsg('Tick at least one topic that is not added yet.')
     if (prepare && !(await getSetting('apiKey'))) prepare = false // free mode: add topics now, generate on each topic page with Claude chat
     const freeMode = !(await getSetting('apiKey'))
-    let d = new Date(date + 'T00:00:00Z')
+    let d = new Date(date + 'T00:00:00Z'); let ready = 0
     for (const [n, t] of chosen.entries()) {
       const id = await db.topics.add({ classId, subjectId, chapter: t.chapter, title: t.title, plannedDate: d.toISOString().slice(0, 10), periods: 1, notes: t.example ? `Example to use: ${t.example}` : '', createdAt: now() })
       d = nextDay(d)
+      if (await loadReadyPack((await db.topics.get(id))!)) { ready++; continue }
       if (prepare) {
         try { await prepareTopic((await db.topics.get(id))!, (step) => setBusy(`Topic ${n + 1} of ${chosen.length} (${t.title}): writing ${step}…`)) }
         catch (e) { setBusy(''); return setMsg((e as Error).message) }
       }
     }
     setBusy(''); setPicked(new Set())
-    setMsg(prepare ? `${chosen.length} topic(s) added with lesson plan, worksheets, homework, test and diary entry ready for review.` : freeMode && wantPrepare ? `${chosen.length} topic(s) added. Open each topic and press "Generate full pack" to prepare it free with Claude chat.` : `${chosen.length} topic(s) added.`)
+    const readyNote = ready ? ` ${ready} came with ready-made lessons already loaded.` : ''
+    setMsg(readyNote.trim() && ready === chosen.length ? `${chosen.length} topic(s) added with ready-made lesson plan, worksheet, homework, test and diary entry. Review and approve them.` : (prepare ? `${chosen.length} topic(s) added with lesson plan, worksheets, homework, test and diary entry ready for review.` : freeMode && wantPrepare ? `${chosen.length} topic(s) added. Open each topic and press "Generate full pack" to prepare it free with Claude chat.` : `${chosen.length} topic(s) added.`) + readyNote)
   }
 
   return (

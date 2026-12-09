@@ -7,6 +7,7 @@ import { KIND_LABEL } from '../lib/prompts'
 import { Badge, Button, Card, Empty } from '../components/ui'
 import SendPanel from '../components/SendPanel'
 import ChatBridge from '../components/ChatBridge'
+import { loadReadyPack, readyPackFor } from '../lib/packs'
 import { buildChatPrompt, saveChatAnswer, type Job } from '../lib/manual'
 import { getSetting } from '../lib/db'
 
@@ -24,6 +25,7 @@ export default function TopicView() {
   const [busy, setBusy] = useState<string>('')
   const [error, setError] = useState('')
   const [chatJobs, setChatJobs] = useState<Job[] | null>(null)
+  const ready = useLiveQuery(async () => (topic && docs.length === 0 ? !!(await readyPackFor(topic)) : false), [topic, docs.length], false)
 
   if (!topic) return <Empty>Loading…</Empty>
 
@@ -55,6 +57,10 @@ export default function TopicView() {
         {topic.notes && <p className="text-sm text-gray-500 mt-1">Notes: {topic.notes}</p>}
       </Card>
 
+      {ready && <Card title="Ready-made lessons available">
+        <p className="text-sm mb-2">Claude has already written this topic's lesson plan, worksheet, homework and test. Load them, then review and approve.</p>
+        <Button onClick={async () => { await loadReadyPack(topic) }}>Load ready-made lessons</Button>
+      </Card>}
       <Card title="Generate with Claude">
         {!hasPlan && <p className="text-sm text-amber-800 mb-3">Tip: generate and approve the lesson plan first, so worksheets and tests follow it.</p>}
         <div className="flex gap-2 flex-wrap">

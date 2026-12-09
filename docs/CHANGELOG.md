@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.3 - 9 Dec 2026
+- Ready-made lessons: packs written in advance by Claude ship inside the app (src/data/packs) and load automatically as drafts when a matching library topic is added. Pilot: Grade 5 Mathematics, 8 topics (lesson plan, standard worksheet, homework, test).
+
 ## v1.2 - 9 Dec 2026
 - Batch mode on the Topics page: prepare full packs for several topics of one class and subject in a single Claude chat round.
 
