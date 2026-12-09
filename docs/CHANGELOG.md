@@ -1,5 +1,7 @@
 # Changelog
 
+## v6.7 - 9 Dec 2026 - Ready lessons: Grade 6 Social Studies (6 topics).
+
 ## v6.6 - 9 Dec 2026 - Ready lessons: Grade 6 General Science (9 topics).
 
 ## v6.5 - 9 Dec 2026 - Ready lessons: Grade 6 Quran (4) and Islamiat (6).
