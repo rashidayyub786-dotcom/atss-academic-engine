@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 170" font-family="sans-serif">
+<rect width="400" height="170" fill="#fff"/>
+<g fill="#1f6fb2" stroke="#fff" stroke-width="1">
+<g id="r"><rect x="20" y="20" width="16" height="16"/><rect x="20" y="36" width="16" height="16"/><rect x="20" y="52" width="16" height="16"/><rect x="20" y="68" width="16" height="16"/><rect x="20" y="84" width="16" height="16"/><rect x="20" y="100" width="16" height="16"/><rect x="20" y="116" width="16" height="16"/><rect x="20" y="132" width="16" height="16"/><rect x="20" y="148" width="16" height="16"/><rect x="20" y="4" width="16" height="16"/></g>
+<use href="#r" x="26"/><use href="#r" x="52"/><use href="#r" x="78"/><use href="#r" x="104"/><use href="#r" x="130"/>
+</g>
+<g fill="#c8102e"><rect x="220" y="60" width="16" height="16"/><rect x="242" y="60" width="16" height="16"/><rect x="264" y="60" width="16" height="16"/><rect x="220" y="82" width="16" height="16"/><rect x="242" y="82" width="16" height="16"/><rect x="264" y="82" width="16" height="16"/><rect x="220" y="104" width="16" height="16"/></g>
+<text x="300" y="70" font-size="18" font-weight="700" fill="#1f6fb2">6 tens</text>
+<text x="300" y="100" font-size="18" font-weight="700" fill="#c8102e">7 ones</text>
+<text x="300" y="135" font-size="22" font-weight="800" fill="#222">= 67</text>
+</svg>

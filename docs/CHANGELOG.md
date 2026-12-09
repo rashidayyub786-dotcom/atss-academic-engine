@@ -1,6 +1,9 @@
 # Changelog
 
 
+## v2.7 - 9 Dec 2026
+- Ready lessons: Grade 1 Mathematics (7 topics) with tens-and-ones, clock and shapes pictures. 10-mark worksheets and tests for junior classes.
+
 ## v2.6 - 9 Dec 2026
 - Ready lessons: Grade 4 Mathematics (10 topics) with place-value, angles and perimeter diagrams.
 
