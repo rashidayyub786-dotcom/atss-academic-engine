@@ -4,6 +4,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { db, now } from '../lib/db'
 import { subjectFits } from '../lib/defaults'
 import TopicLibrary from '../components/TopicLibrary'
+import BatchPrepare from '../components/BatchPrepare'
 import { Badge, Button, Card, Empty, Field, Input, Select, TextArea } from '../components/ui'
 
 const today = () => new Date().toISOString().slice(0, 10)
@@ -52,6 +53,7 @@ export default function Topics() {
         </div>
       </Card>
       <TopicLibrary key={`${cId}-${sId}`} classId={cId} subjectId={sId} grade={grade ?? ''} subject={subjects.find((s) => s.id === sId)?.name ?? ''} />
+      <BatchPrepare classId={cId} subjectId={sId} subject={subjects.find((s) => s.id === sId)?.name ?? ''} />
       <Card title="Add your own topics">
         <div className="grid md:grid-cols-3 gap-x-4">
           <Field label="Chapter / Unit"><Input value={chapter} onChange={(e) => setChapter(e.target.value)} placeholder="e.g. Unit 3: Fractions" /></Field>

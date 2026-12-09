@@ -29,3 +29,14 @@ test('pasted question JSON from Claude chat is saved', async () => {
   const pasted = '```json\n[{"type":"fill","difficulty":"easy","text":"Light travels in ____ lines.","answer":"straight"}]\n```'
   expect(await saveQuestions((await db.topics.get(id))!, pasted)).toBe(1)
 })
+
+describe('batch mode', () => {
+  it('splits a multi-topic answer by topic markers', async () => {
+    const { parseBatchAnswer } = await import('./manual')
+    const jobs = [{ kind: 'lesson_plan' as const, label: 'Lesson Plan' }, { kind: 'test' as const, label: 'Test' }]
+    const text = 'Sure!\n[[DOC:lesson_plan#4]]\n# LP four\n[[DOC:test#4]]\nT4\n######## TOPIC 2 of 2: X ########\n[[DOC:lesson_plan#9]]\nLP nine\n[[DOC:test#99]]\nignored'
+    const r = parseBatchAnswer(text, [4, 9], jobs)
+    expect(r.map((d) => `${d.topicId}:${d.job.kind}`)).toEqual(['4:lesson_plan', '4:test', '9:lesson_plan'])
+    expect(r[1].content).toBe('T4')
+  })
+})

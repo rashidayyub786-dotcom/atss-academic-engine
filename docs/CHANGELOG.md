@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.2 - 9 Dec 2026
+- Batch mode on the Topics page: prepare full packs for several topics of one class and subject in a single Claude chat round.
+
 ## v1.1 - 9 Dec 2026
 - Easier Claude chat flow: two buttons only. "Open in Claude" copies the request and opens claude.ai with it filled in; "Paste & save" reads the copied answer and saves the drafts in one click (paste box kept as a fallback).
 
