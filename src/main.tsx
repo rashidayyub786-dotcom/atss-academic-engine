@@ -9,3 +9,6 @@ seedDefaults().catch(console.error).finally(() => createRoot(document.getElement
     <App />
   </StrictMode>,
 ))
+
+// Ask the browser to keep saved lessons permanently (not auto-cleared when disk is low).
+navigator.storage?.persist?.().catch(() => {})
