@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* ATSS theme: red, black, white. Per-school branding will override these in Phase 1. */
+@theme {
+  --color-brand: #c8102e;
+  --color-brand-dark: #8f0b20;
+  --color-ink: #111111;
+  --font-urdu: "Noto Nastaliq Urdu", serif;
+  --font-arabic: "Noto Naskh Arabic", serif;
+}
+
+body { @apply bg-white text-ink antialiased; }
