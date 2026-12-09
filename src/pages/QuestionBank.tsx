@@ -2,7 +2,9 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db, now, type Difficulty, type QType, type Question } from '../lib/db'
-import { DEFAULT_MARKS, generateQuestions, QTYPE_LABEL } from '../lib/assessment'
+import { DEFAULT_MARKS, generateQuestions, QTYPE_LABEL, QUESTION_SYSTEM, questionPrompt, saveQuestions } from '../lib/assessment'
+import ChatBridge from '../components/ChatBridge'
+import { getSetting } from '../lib/db'
 import ClassSubjectPicker, { useClassSubject } from '../components/ClassSubjectPicker'
 import { Badge, Button, Card, Empty, Field, Input, Select, TextArea } from '../components/ui'
 
@@ -18,8 +20,11 @@ export default function QuestionBank() {
   const dir = cs.subject && cs.subject.lang !== 'en' ? 'rtl' : 'ltr'
 
   const tId = topics.some((t) => t.id === topicId) ? topicId : topics[0]?.id || 0
+  const [chatTopic, setChatTopic] = useState(0)
   const generate = async (all: boolean) => {
-    setMsg(''); const list = all ? topics.filter((t) => !questions.some((q) => q.topicId === t.id)) : topics.filter((t) => t.id === tId)
+    setMsg('')
+    if (!(await getSetting('apiKey'))) { setChatTopic(tId); if (all) setMsg('Free mode works one topic at a time. Choose each topic and repeat.'); return }
+    const list = all ? topics.filter((t) => !questions.some((q) => q.topicId === t.id)) : topics.filter((t) => t.id === tId)
     let n = 0
     for (const [i, t] of list.entries()) {
       setBusy(`Claude is writing questions for ${t.title} (${i + 1} of ${list.length})…`)
@@ -56,6 +61,10 @@ export default function QuestionBank() {
         {busy && <p role="status" className="text-sm mt-2">{busy}</p>}
         {msg && <p role="status" className="text-sm mt-2 text-green-800">{msg}</p>}
       </Card>
+
+      {chatTopic > 0 && topics.some((t) => t.id === chatTopic) && <ChatBridge key={chatTopic} title={`Free method: questions for ${topics.find((t) => t.id === chatTopic)!.title}`}
+        makePrompt={async () => `${QUESTION_SYSTEM}\n\n${await questionPrompt(topics.find((t) => t.id === chatTopic)!)}`} onClose={() => setChatTopic(0)}
+        onSave={async (a) => `${await saveQuestions(topics.find((t) => t.id === chatTopic)!, a)} questions saved as drafts. Check and approve them below.`} />}
 
       {edit && (
         <Card title={edit.id ? 'Edit question' : 'New question'} actions={<><Button onClick={save}>Save</Button><Button variant="ghost" onClick={() => setEdit(null)}>Cancel</Button></>}>

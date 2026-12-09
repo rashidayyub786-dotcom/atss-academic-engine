@@ -22,10 +22,12 @@ function CoursePanel({ course }: { course: Course }) {
   const [busy, setBusy] = useState(''); const [msg, setMsg] = useState('')
   const cId = classId || classes[0]?.id || 0
 
-  const run = async (prepare: boolean) => {
+  const run = async (wantPrepare: boolean) => {
+    let prepare = wantPrepare
     setMsg('')
     if (!cId) return setMsg('This course is for ' + course.grades[0] + ' and above. Add that class in School Setup.')
-    if (prepare && !(await getSetting('apiKey'))) return setMsg('Add your Claude API key in Settings & Backup first, or use "Add only".')
+    if (prepare && !(await getSetting('apiKey'))) prepare = false // free mode: add topics now, generate on each topic page with Claude chat
+    const freeMode = !(await getSetting('apiKey'))
     const subjectId = await ensureAcademySubject()
     let d = new Date(date + 'T00:00:00Z')
     const mods = course.modules.filter((_, i) => picked.has(i))
@@ -41,7 +43,7 @@ function CoursePanel({ course }: { course: Course }) {
         } catch (e) { setBusy(''); return setMsg((e as Error).message) }
       }
     }
-    setBusy(''); setMsg(`${mods.length} module(s) added under Topics → ${SUBJECT}${prepare ? ', with lesson plan, project pack and diary entry ready for review' : ''}.`)
+    setBusy(''); setMsg(`${mods.length} module(s) added under Topics → ${SUBJECT}${prepare ? ', with lesson plan, project pack and diary entry ready for review' : freeMode && wantPrepare ? '. Open each module on the Topics page and use "Lesson Plan" and "Project Pack" (free with Claude chat)' : ''}.`)
   }
 
   return (

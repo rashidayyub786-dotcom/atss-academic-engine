@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.0 - 9 Dec 2026
+- Free mode, no API key needed: "Use Claude chat" builds one prompt, opens claude.ai, and the pasted answer is split automatically into draft documents (plus a diary entry when a lesson plan is included). Works for topic packs and the Question Bank. The API key is now optional.
+
 ## v0.9 - 9 Dec 2026
 - Board Prep (Grades 9–10): 30/15/7-day spaced-repetition revision timetables with mock-test days; board-style model questions with marking scheme, following only school-verified BISE pattern notes (never claims to be official).
 - Video Lesson Script for any topic: storyboard, Urdu + English narration, SRT subtitles, quiz, free production steps (script only; no video is claimed).

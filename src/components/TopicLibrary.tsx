@@ -19,10 +19,12 @@ export default function TopicLibrary({ classId, subjectId, grade, subject }: { c
   const isAdded = (title: string) => added.some((t) => t.title === title)
 
   const toggle = (i: number) => setPicked((p) => { const n = new Set(p); if (n.has(i)) n.delete(i); else n.add(i); return n })
-  const run = async (prepare: boolean) => {
+  const run = async (wantPrepare: boolean) => {
+    let prepare = wantPrepare
     setMsg(''); const chosen = [...picked].sort((a, b) => a - b).map((i) => lib[i]).filter((t) => !isAdded(t.title))
     if (!chosen.length) return setMsg('Tick at least one topic that is not added yet.')
-    if (prepare && !(await getSetting('apiKey'))) return setMsg('Add your Claude API key in Settings & Backup first, or use "Add only".')
+    if (prepare && !(await getSetting('apiKey'))) prepare = false // free mode: add topics now, generate on each topic page with Claude chat
+    const freeMode = !(await getSetting('apiKey'))
     let d = new Date(date + 'T00:00:00Z')
     for (const [n, t] of chosen.entries()) {
       const id = await db.topics.add({ classId, subjectId, chapter: t.chapter, title: t.title, plannedDate: d.toISOString().slice(0, 10), periods: 1, notes: t.example ? `Example to use: ${t.example}` : '', createdAt: now() })
@@ -33,7 +35,7 @@ export default function TopicLibrary({ classId, subjectId, grade, subject }: { c
       }
     }
     setBusy(''); setPicked(new Set())
-    setMsg(prepare ? `${chosen.length} topic(s) added with lesson plan, worksheets, homework, test and diary entry ready for review.` : `${chosen.length} topic(s) added.`)
+    setMsg(prepare ? `${chosen.length} topic(s) added with lesson plan, worksheets, homework, test and diary entry ready for review.` : freeMode && wantPrepare ? `${chosen.length} topic(s) added. Open each topic and press "Generate full pack" to prepare it free with Claude chat.` : `${chosen.length} topic(s) added.`)
   }
 
   return (

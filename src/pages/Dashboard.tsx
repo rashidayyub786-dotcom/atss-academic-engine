@@ -19,7 +19,6 @@ export default function Dashboard() {
   const rows = useLiveQuery(() => progressRows(), [], [])
   if (!s) return null
   const steps: [boolean, string, string][] = [
-    [s.hasKey, 'Connect Claude (API key)', '/settings'],
     [s.teachers > 0, 'Add teachers with WhatsApp numbers', '/teachers'],
     [s.topics > 0, 'Pick topics for a class', '/topics'],
     [s.approved > 0, 'Approve a lesson plan', '/topics'],

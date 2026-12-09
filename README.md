@@ -24,3 +24,6 @@ npm run build                # production build (dist/)
 Docs: [Architecture](docs/ARCHITECTURE.md) · [Decisions](docs/DECISIONS.md) · [Requirements](docs/REQUIREMENTS_TRACEABILITY.md) · [Changelog](docs/CHANGELOG.md)
 
 The ATSS logo (`src/assets/branding/atss-logo.jpg`) is the official file and must not be edited.
+
+## Free mode (no API key)
+On any topic, press Generate. Without an API key the app shows 3 steps: Copy prompt, Open Claude (free claude.ai account), paste Claude's answer back and press "Save as drafts". Review and approve as usual.

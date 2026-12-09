@@ -7,15 +7,26 @@ export const QTYPE_LABEL: Record<QType, string> = { mcq: 'Multiple choice', fill
 export const DEFAULT_MARKS: Record<QType, number> = { mcq: 1, fill: 1, true_false: 1, short: 3, long: 6 }
 
 /** Claude writes original practice questions for a topic as JSON; saved as AI-proposed drafts. */
-export async function generateQuestions(topic: Topic, fetchImpl?: typeof fetch): Promise<number> {
+export async function questionPrompt(topic: Topic): Promise<string> {
   const c = await topicContext(topic)
-  const prompt = `Class: ${c.grade}\nSubject: ${c.subject}\nChapter: ${topic.chapter}\nTopic: ${topic.title}\nLanguage: ${c.lang === 'ur' ? 'Urdu script' : c.lang === 'ar' ? 'Arabic for content, Urdu for instructions' : 'English'}
+  return `Class: ${c.grade}\nSubject: ${c.subject}\nChapter: ${topic.chapter}\nTopic: ${topic.title}\nLanguage: ${c.lang === 'ur' ? 'Urdu script' : c.lang === 'ar' ? 'Arabic for content, Urdu for instructions' : 'English'}
 Write ORIGINAL school-made practice questions (never claim they are past board papers) for this topic, age-appropriate for the class:
 6 mcq, 3 fill, 3 true_false, 4 short, 2 long. Mix difficulty: about 30% easy, 50% medium, 20% hard.
 MCQs: exactly 4 options, one correct, no clues in wording, plausible distractors. Answers must be correct and unambiguous.
 Return ONLY a JSON array, no other text. Each item:
 {"type":"mcq|fill|true_false|short|long","difficulty":"easy|medium|hard","text":"...","options":["..","..","..",".."] (mcq only),"answer":"exact correct answer (for mcq the full text of the correct option)","explanation":"one line why / marking points","outcome":"learning outcome tested"}`
-  const raw = await generateWithClaude({ apiKey: await getSetting('apiKey'), model: await getSetting('model', DEFAULT_MODEL), system: SYSTEM_PROMPT.replace(/Output GitHub-flavoured Markdown only.*$/m, 'Output valid JSON only.'), prompt, fetchImpl })
+}
+
+export const QUESTION_SYSTEM = SYSTEM_PROMPT.replace(/Output GitHub-flavoured Markdown only.*$/m, 'Output valid JSON only.')
+
+export async function generateQuestions(topic: Topic, fetchImpl?: typeof fetch): Promise<number> {
+  const prompt = await questionPrompt(topic)
+  const raw = await generateWithClaude({ apiKey: await getSetting('apiKey'), model: await getSetting('model', DEFAULT_MODEL), system: QUESTION_SYSTEM, prompt, fetchImpl })
+  return saveQuestions(topic, raw)
+}
+
+/** Save questions from Claude's JSON answer (API or pasted from Claude chat). */
+export async function saveQuestions(topic: Topic, raw: string): Promise<number> {
   const items = parseQuestionJson(raw)
   const rows: Question[] = items.map((q) => ({
     topicId: topic.id!, classId: topic.classId, subjectId: topic.subjectId, type: q.type, difficulty: q.difficulty,

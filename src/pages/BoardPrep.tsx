@@ -24,6 +24,7 @@ export default function BoardPrep() {
 
   const practice = async () => {
     setMsg('')
+    if (!(await getSetting('apiKey'))) return setMsg('Free mode: open each topic (Topics page) and press "Board Practice (Gr 9–10)". It uses your Claude chat, no API key needed.')
     for (const [i, t] of chosen.entries()) {
       setBusy(`Claude is writing board practice ${i + 1} of ${chosen.length}: ${t.title}…`)
       try { await generateDoc(t, 'board_practice') } catch (e) { setBusy(''); return setMsg((e as Error).message) }

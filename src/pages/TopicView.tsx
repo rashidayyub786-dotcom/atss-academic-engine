@@ -6,6 +6,9 @@ import { ensureDiaryEntry, FULL_PACK, generateDoc } from '../lib/generate'
 import { KIND_LABEL } from '../lib/prompts'
 import { Badge, Button, Card, Empty } from '../components/ui'
 import SendPanel from '../components/SendPanel'
+import ChatBridge from '../components/ChatBridge'
+import { buildChatPrompt, saveChatAnswer, type Job } from '../lib/manual'
+import { getSetting } from '../lib/db'
 
 const JOBS = [...FULL_PACK, { kind: 'project' as const, label: 'Project Pack' }, { kind: 'video_script' as const, label: 'Video Lesson Script' }, { kind: 'board_practice' as const, label: 'Board Practice (Gr 9–10)' }]
 
@@ -20,11 +23,13 @@ export default function TopicView() {
   const docs = useLiveQuery(() => db.docs.where({ topicId: id }).reverse().sortBy('createdAt'), [id], [])
   const [busy, setBusy] = useState<string>('')
   const [error, setError] = useState('')
+  const [chatJobs, setChatJobs] = useState<Job[] | null>(null)
 
   if (!topic) return <Empty>Loading…</Empty>
 
   const run = async (jobs: typeof JOBS) => {
     setError('')
+    if (!(await getSetting('apiKey'))) { setChatJobs(jobs); return } // free mode via Claude chat
     for (const j of jobs) {
       setBusy(`Claude is writing: ${j.label}…`)
       try { await generateDoc(topic, j.kind, j.level) } catch (e) { setError((e as Error).message); setBusy(''); return }
@@ -59,6 +64,10 @@ export default function TopicView() {
         {busy && <p role="status" className="mt-3 text-sm">{busy} This can take up to a minute.</p>}
         {error && <p role="alert" className="mt-3 text-sm text-red-700">{error}</p>}
       </Card>
+
+      {chatJobs && <ChatBridge key={chatJobs.map((j) => j.label).join()} title={`Free method: ${chatJobs.length > 1 ? 'full pack' : chatJobs[0].label} with Claude chat`}
+        makePrompt={() => buildChatPrompt(topic, chatJobs)} onClose={() => setChatJobs(null)}
+        onSave={async (answer) => { const saved = await saveChatAnswer(topic, answer, chatJobs); if (chatJobs.some((j) => j.kind === 'lesson_plan')) await ensureDiaryEntry(topic); return `Saved as drafts: ${saved.join(', ')}. Review them below.` }} />}
 
       <SendPanel topic={topic} />
 
