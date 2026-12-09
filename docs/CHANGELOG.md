@@ -1,5 +1,7 @@
 # Changelog
 
+## v5.9 - 9 Dec 2026 - Ready lessons: Grade 4 Computer Science (5 topics).
+
 ## v5.8 - 9 Dec 2026 - Ready lessons: Grade 4 Social Studies (7 topics) with a map-scale figure.
 
 ## v5.7 - 9 Dec 2026 - Ready lessons: Grade 4 General Science (8 topics) with 3 new diagrams.
