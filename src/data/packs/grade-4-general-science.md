@@ -290,7 +290,6 @@ Digestion
 2. What does saliva do?
 3. Give one good eating habit.
 
-**Teacher tip:** a 7-metre rope shows how long the small intestine is in an adult (about 6–7 m), folded inside the tummy.
 
 [[DOC:worksheet:standard]]
 # Worksheet: Digestive System
