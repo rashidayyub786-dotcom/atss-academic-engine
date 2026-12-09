@@ -1,5 +1,8 @@
 # Changelog
 
+## v0.7 - 9 Dec 2026
+- New look: sidebar menu on computers, bottom bar + menu grid on mobile (no sideways scrolling), glass cards, 3D tiles, red/black gradient hero, icons.
+
 ## v0.6 - 9 Dec 2026
 - Question Bank: Claude writes 18 original practice questions per topic (MCQ, fill-in, true/false, short, long) with answers, difficulty and outcome; teachers add, edit, approve.
 - Exam Papers: choose chapters, exam type (class test, monthly, mid-term, final), counts and marks; balanced difficulty; versions A–D with shuffled questions and options; separate answer keys; A4 print. Papers are labelled school-made practice, never board papers.

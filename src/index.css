@@ -55,3 +55,31 @@ body { @apply bg-white text-ink antialiased; }
   .a4-header img { height: 48px; }
   .a4-meta td { display: inline-block; border: none; padding: 2px 6px; }
 }
+
+/* ---------- Modern 3D look (screen only) ---------- */
+@media screen {
+  .app-bg {
+    background:
+      radial-gradient(1200px 500px at 110% -10%, rgba(200,16,46,.14), transparent 60%),
+      radial-gradient(900px 400px at -10% 110%, rgba(17,17,17,.10), transparent 60%),
+      linear-gradient(180deg, #f8f9fb, #eef0f4);
+  }
+  .sidebar-glow { background: linear-gradient(180deg, #111 0%, #1a0a0d 60%, #2a0a12 100%); box-shadow: 8px 0 30px -12px rgba(200,16,46,.45); }
+  .nav-item { display: flex; align-items: center; gap: .75rem; padding: .6rem .9rem; border-radius: .9rem; font-size: .875rem; color: #d1d5db; transition: all .2s; }
+  .nav-item:hover { background: rgba(255,255,255,.07); color: #fff; transform: translateX(3px); }
+  .nav-active { background: linear-gradient(135deg, var(--color-brand), var(--color-brand-dark)); color: #fff; box-shadow: 0 8px 20px -8px rgba(200,16,46,.8), inset 0 1px 0 rgba(255,255,255,.25); }
+  .glass-card {
+    background: rgba(255,255,255,.82); backdrop-filter: blur(14px); border: 1px solid rgba(255,255,255,.7); border-radius: 1.25rem;
+    box-shadow: 0 1px 0 rgba(255,255,255,.9) inset, 0 18px 40px -22px rgba(17,17,17,.35), 0 2px 6px -2px rgba(17,17,17,.08);
+  }
+  .btn-3d { box-shadow: 0 6px 14px -6px rgba(200,16,46,.8), inset 0 1px 0 rgba(255,255,255,.3); }
+  .btn-3d:hover { transform: translateY(-1px); box-shadow: 0 10px 20px -8px rgba(200,16,46,.9), inset 0 1px 0 rgba(255,255,255,.3); }
+  .btn-3d:active { transform: translateY(1px); }
+  .tile3d { transition: transform .25s, box-shadow .25s; box-shadow: 0 10px 24px -14px rgba(17,17,17,.45); transform: perspective(700px) rotateX(0) translateZ(0); }
+  .tile3d:hover { transform: perspective(700px) rotateX(6deg) translateY(-4px); box-shadow: 0 22px 36px -18px rgba(200,16,46,.55); }
+  .hero-3d {
+    background: radial-gradient(600px 220px at 85% 0%, rgba(255,255,255,.18), transparent 60%), linear-gradient(135deg, #111 0%, #3a0812 55%, var(--color-brand) 100%);
+    box-shadow: 0 30px 60px -30px rgba(200,16,46,.7), inset 0 1px 0 rgba(255,255,255,.15);
+  }
+  .grid-glow { background-image: linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px); background-size: 28px 28px; }
+}
