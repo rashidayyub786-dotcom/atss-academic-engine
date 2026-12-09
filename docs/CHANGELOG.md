@@ -1,5 +1,7 @@
 # Changelog
 
+## v5.1 - 9 Dec 2026 - Ready lessons: Grade 3 Computer Science (5 topics).
+
 ## v5.0 - 9 Dec 2026 - Ready lessons: Grade 3 AI & Digital Skills (5 topics).
 
 ## v4.9 - 9 Dec 2026 - Ready lessons: Grade 3 General Knowledge (5 topics) with states-of-matter and compass pictures.
