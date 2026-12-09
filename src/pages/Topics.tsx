@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useLiveQuery } from 'dexie-react-hooks'
 import { db, now } from '../lib/db'
+import { subjectFits } from '../lib/defaults'
 import { Badge, Button, Card, Empty, Field, Input, Select, TextArea } from '../components/ui'
 
 const today = () => new Date().toISOString().slice(0, 10)
@@ -24,7 +25,10 @@ export default function Topics() {
   if (!classes.length || !subjects.length)
     return <Card title="Topics"><Empty>First add classes and subjects in <Link className="text-brand underline" to="/setup">School Setup</Link>.</Empty></Card>
 
-  const cId = classId || classes[0].id!, sId = subjectId || subjects[0].id!
+  const cId = classId || classes[0].id!
+  const grade = classes.find((c) => c.id === cId)?.grade
+  const fitting = subjects.filter((s) => subjectFits(s, grade))
+  const sId = fitting.some((s) => s.id === subjectId) ? subjectId : fitting[0]?.id ?? subjects[0].id!
   const add = async () => {
     const list = titles.split('\n').map((t) => t.trim()).filter(Boolean)
     if (!list.length) return
@@ -43,7 +47,7 @@ export default function Topics() {
       <Card title="Add topics">
         <div className="grid md:grid-cols-3 gap-x-4">
           <Field label="Class"><Select value={cId} onChange={(e) => setClassId(+e.target.value)}>{classes.map((c) => <option key={c.id} value={c.id}>{label(c.id!)}</option>)}</Select></Field>
-          <Field label="Subject"><Select value={sId} onChange={(e) => setSubjectId(+e.target.value)}>{subjects.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}</Select></Field>
+          <Field label="Subject"><Select value={sId} onChange={(e) => setSubjectId(+e.target.value)}>{fitting.map((s) => <option key={s.id} value={s.id}>{s.name}</option>)}</Select></Field>
           <Field label="Chapter / Unit"><Input value={chapter} onChange={(e) => setChapter(e.target.value)} placeholder="e.g. Unit 3: Fractions" /></Field>
           <Field label="First teaching date"><Input type="date" value={date} onChange={(e) => setDate(e.target.value)} /></Field>
           <Field label="Periods per topic"><Input type="number" min={1} max={10} value={periods} onChange={(e) => setPeriods(Math.max(1, +e.target.value))} /></Field>

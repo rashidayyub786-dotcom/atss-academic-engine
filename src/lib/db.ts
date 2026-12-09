@@ -9,7 +9,8 @@ export type Source = 'ai_proposed' | 'user_entered' | 'school_approved'
 
 export interface Setting { key: string; value: string }
 export interface SchoolClass { id?: number; grade: string; section: string }
-export interface Subject { id?: number; name: string; lang: Lang }
+/** grades: classes this subject is offered in (empty = all classes). */
+export interface Subject { id?: number; name: string; lang: Lang; grades?: string[] }
 export interface Topic {
   id?: number; classId: number; subjectId: number; chapter: string; title: string
   plannedDate: string; periods: number; notes: string; createdAt: string

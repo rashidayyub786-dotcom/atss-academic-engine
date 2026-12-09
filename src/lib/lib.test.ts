@@ -48,10 +48,11 @@ describe('backup', () => {
   })
 })
 
-const ctx: PromptContext = { schoolName: 'ATSS', grade: 'Grade 5', section: 'A', subject: 'Urdu', lang: 'ur', chapter: 'Ch 2', topic: 'واحد جمع', periods: 2, notes: '' }
+const ctx: PromptContext = { schoolName: 'ATSS', grade: 'Grade 5', section: 'A', subject: 'Urdu', lang: 'ur', chapter: 'Ch 2', topic: 'واحد جمع', periods: 2, periodMinutes: 35, notes: '' }
 describe('prompts', () => {
   it('lesson plan asks for every required teaching section', () => {
     const p = buildPrompt('lesson_plan', ctx)
+    expect(p).toContain('EXACTLY 35 minutes'); expect(p).toContain('Period 1'); expect(p).toContain('End-of-Period Revision')
     for (const s of ['Learning Outcomes', 'Teacher Script', 'Board Work', 'Worked Examples', 'Guided Practice', 'Critical-Thinking', 'Homework', 'Remedial', 'Lesson Completion Criteria']) expect(p).toContain(s)
     expect(p).toMatch(/Pakistani Urdu/)
   })

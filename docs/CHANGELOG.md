@@ -1,5 +1,10 @@
 # Changelog
 
+## v0.3 - 9 Dec 2026
+- All ATSS classes and age-appropriate subjects preloaded on first use.
+- Lesson plans fit the period length (default 35 min) with a minute-by-minute table, start-of-period revision and end-of-period recall questions.
+- Topics page shows only subjects taught in the chosen class.
+
 ## v0.2 - 9 Dec 2026: Topic-to-materials engine (GitHub-only)
 - School Setup: school name, classes/sections (Play Group to Grade 10), subjects with English/Urdu/Arabic direction.
 - Topics: add many topics at once per class and subject, auto-dated by school day.

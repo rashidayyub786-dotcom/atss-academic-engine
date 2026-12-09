@@ -2,7 +2,7 @@ import type { DocKind, Lang, Level } from './db'
 
 export interface PromptContext {
   schoolName: string; grade: string; section: string; subject: string; lang: Lang
-  chapter: string; topic: string; periods: number; notes: string; level?: Level; lessonPlan?: string
+  chapter: string; topic: string; periods: number; periodMinutes: number; notes: string; level?: Level; lessonPlan?: string
 }
 
 const LANG_RULE: Record<Lang, string> = {
@@ -27,7 +27,7 @@ Rules:
 - Output GitHub-flavoured Markdown only (headings, lists, tables). No preamble, no closing remarks.`
 
 function header(c: PromptContext) {
-  return `School: ${c.schoolName}\nGrade: ${c.grade}${c.section ? ` (Section ${c.section})` : ''}\nSubject: ${c.subject}\nChapter/Unit: ${c.chapter || '-'}\nTopic: ${c.topic}\nPeriods available: ${c.periods}\nTeacher notes: ${c.notes || '-'}\n${LANG_RULE[c.lang]}`
+  return `School: ${c.schoolName}\nGrade: ${c.grade}${c.section ? ` (Section ${c.section})` : ''}\nSubject: ${c.subject}\nChapter/Unit: ${c.chapter || '-'}\nTopic: ${c.topic}\nPeriods available: ${c.periods} period(s) of ${c.periodMinutes} minutes each\nTeacher notes: ${c.notes || '-'}\n${LANG_RULE[c.lang]}`
 }
 
 export function buildPrompt(kind: DocKind, c: PromptContext): string {
@@ -39,7 +39,7 @@ export function buildPrompt(kind: DocKind, c: PromptContext): string {
 1. Learning Outcomes (measurable)
 2. Prior Knowledge / Prerequisites
 3. Resources and Materials
-4. Time Allocation (table, totalling ${c.periods} period(s) of ~40 minutes)
+4. Minute-by-Minute Period Plan: a table (Minutes | Stage | What the teacher does | What students do) totalling EXACTLY ${c.periodMinutes} minutes${c.periods > 1 ? ' for EACH period (separate tables headed Period 1, Period 2, ...; say what is covered in each period)' : ''}. Stages in order: quick revision of the previous lesson (3-5 min), introduction/hook, teaching, activity or guided practice, independent practice, check for understanding, end-of-period revision/recap (2-3 min), homework instructions (1 min). The content must realistically fit the time; do not overload a ${c.periodMinutes}-minute period.
 5. Introduction (activate prior knowledge; exact questions with expected answers)
 6. Teacher Script and Step-by-Step Teaching Sequence (concept explanation in the teacher's actual words)
 7. Board Work (exactly what to write on the board)
@@ -52,9 +52,10 @@ export function buildPrompt(kind: DocKind, c: PromptContext): string {
 14. Check for Understanding / Assessment (questions with answers)
 15. Classwork
 16. Homework
-17. Differentiation: Remedial Support and Advanced Extension
-18. Common Mistakes and How to Fix Them
-19. Lesson Completion Criteria (how the teacher knows the lesson is complete)`
+17. End-of-Period Revision (3-5 quick recall questions with answers)
+18. Differentiation: Remedial Support and Advanced Extension
+19. Common Mistakes and How to Fix Them
+20. Lesson Completion Criteria (how the teacher knows the lesson is complete)`
     case 'worksheet':
       return `${base}\n${LEVEL_RULE[c.level ?? 'standard']}\n\nCreate a printable WORKSHEET. Start with: Name: ______  Date: ______  Total Marks: __. Then clear instructions. Use a mix of suitable item types (fill in the blanks, MCQ, matching, true/false, short answers, a diagram or table task where relevant, one critical-thinking item). Show marks for each section. Leave answer space with lines (______). After a line "---" add a section "Teacher Answer Key" with all answers.${planRef}`
     case 'homework':

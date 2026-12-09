@@ -6,7 +6,7 @@ worksheets, homework, tests and diary entries; teachers review, approve and prin
 Built and maintained by Claude (the only AI developer and AI provider for this project).
 
 ## How teachers use it
-1. **School Setup**: add classes and subjects (press "Add common subjects").
+1. Classes (Play Group to Grade 10) and age-appropriate subjects are preloaded. **School Setup** lets you add sections or change the period length (default 35 minutes).
 2. **Settings & Backup**: paste the Claude API key once on each computer.
 3. **Topics**: choose class and subject, type topics one per line, press "Add topics".
 4. Open a topic and press **Generate full pack**. Read each draft, edit if needed, press **Approve**.
