@@ -1,6 +1,9 @@
 # Changelog
 
 
+## v2.1 - 9 Dec 2026
+- Ready lessons: Grade 5 AI & Digital Skills (6 topics: variables, if-then, chatbots, prompts, honest AI use, poster design) with 2 block-code diagrams.
+
 ## v2.0 - 9 Dec 2026
 - Ready lessons: Grade 5 Computer Science (5 topics) with a spreadsheet diagram. All lesson plans print on 2 A4 pages, worksheets on 1.
 ## v1.9 - 9 Dec 2026
