@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 170" font-family="sans-serif">
+<rect width="420" height="170" fill="#fff"/>
+<rect x="20" y="20" width="110" height="100" fill="#f6e2b3" stroke="#222" stroke-width="2"/>
+<g fill="#1f6fb2"><circle cx="40" cy="40" r="8"/><circle cx="60" cy="40" r="8"/><circle cx="80" cy="40" r="8"/><circle cx="100" cy="40" r="8"/><circle cx="40" cy="60" r="8"/><circle cx="60" cy="60" r="8"/><circle cx="80" cy="60" r="8"/><circle cx="100" cy="60" r="8"/><circle cx="40" cy="80" r="8"/><circle cx="60" cy="80" r="8"/><circle cx="80" cy="80" r="8"/><circle cx="100" cy="80" r="8"/><circle cx="40" cy="100" r="8"/><circle cx="60" cy="100" r="8"/><circle cx="80" cy="100" r="8"/><circle cx="100" cy="100" r="8"/></g>
+<rect x="155" y="20" width="110" height="100" fill="#f6e2b3" stroke="#222" stroke-width="2"/>
+<g fill="#1f6fb2"><circle cx="170" cy="100" r="8"/><circle cx="190" cy="105" r="8"/><circle cx="212" cy="98" r="8"/><circle cx="235" cy="106" r="8"/><circle cx="252" cy="96" r="8"/><circle cx="178" cy="82" r="8"/><circle cx="200" cy="85" r="8"/><circle cx="224" cy="80" r="8"/><circle cx="246" cy="78" r="8"/></g>
+<rect x="290" y="20" width="110" height="100" fill="#f6e2b3" stroke="#222" stroke-width="2"/>
+<g fill="#1f6fb2"><circle cx="305" cy="35" r="8"/><circle cx="360" cy="45" r="8"/><circle cx="330" cy="75" r="8"/><circle cx="385" cy="95" r="8"/><circle cx="310" cy="105" r="8"/></g>
+<text x="75" y="145" text-anchor="middle" font-size="16" font-weight="700">solid (ice)</text>
+<text x="210" y="145" text-anchor="middle" font-size="16" font-weight="700">liquid (water)</text>
+<text x="345" y="145" text-anchor="middle" font-size="16" font-weight="700">gas (steam)</text>
+<text x="75" y="163" text-anchor="middle" font-size="12">packed tight</text>
+<text x="210" y="163" text-anchor="middle" font-size="12">slide around</text>
+<text x="345" y="163" text-anchor="middle" font-size="12">spread out</text>
+</svg>
