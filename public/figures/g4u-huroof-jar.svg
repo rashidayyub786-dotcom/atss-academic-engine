@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 150" font-family="Noto Nastaliq Urdu, Noto Naskh Arabic, sans-serif">
+<rect width="420" height="150" fill="#fff"/>
+<g>
+<rect x="20" y="60" width="90" height="55" fill="#f4d9a6" stroke="#8a5a1a" stroke-width="2"/>
+<circle cx="65" cy="45" r="15" fill="#c8102e"/>
+<text x="65" y="140" text-anchor="middle" font-size="20">ڈبے پر</text>
+</g>
+<g>
+<rect x="165" y="60" width="90" height="55" fill="#f4d9a6" stroke="#8a5a1a" stroke-width="2"/>
+<circle cx="210" cy="90" r="15" fill="#c8102e" opacity="0.9"/>
+<rect x="165" y="60" width="90" height="55" fill="none" stroke="#8a5a1a" stroke-width="2"/>
+<text x="210" y="140" text-anchor="middle" font-size="20">ڈبے میں</text>
+</g>
+<g>
+<rect x="310" y="60" width="90" height="55" fill="#f4d9a6" stroke="#8a5a1a" stroke-width="2"/>
+<circle cx="292" cy="100" r="15" fill="#c8102e"/>
+<text x="355" y="140" text-anchor="middle" font-size="20">ڈبے سے باہر</text>
+</g>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#222"/></marker></defs>
+</svg>
