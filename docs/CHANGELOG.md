@@ -1,5 +1,7 @@
 # Changelog
 
+## v3.9 - 9 Dec 2026 - Ready lessons: Grade 2 Quran (5 topics): madd letters, Para 1 start, Surah Quraish, Surah Al-Maun, dua for knowledge.
+
 ## v3.8 - 9 Dec 2026 - Ready lessons: Grade 2 Islamiat (5 topics).
 
 ## v3.7 - 9 Dec 2026 - Ready lessons: Grade 2 Urdu (6 topics).
