@@ -1,5 +1,7 @@
 # Changelog
 
+## v4.2 - 9 Dec 2026 - Ready lessons: Grade 2 Computer Science (5 topics).
+
 ## v4.1 - 9 Dec 2026 - Ready lessons: Grade 2 AI & Digital Skills (5 topics).
 
 ## v4.0 - 9 Dec 2026 - Ready lessons: Grade 2 General Knowledge (5 topics).
