@@ -1,5 +1,6 @@
 import { marked } from 'marked'
 import type { Lang } from './db'
+import { mindmapSvg } from './mindmap'
 
 export const dirFor = (lang: Lang) => (lang === 'en' ? 'ltr' : 'rtl')
 
@@ -7,6 +8,12 @@ export const dirFor = (lang: Lang) => (lang === 'en' ? 'ltr' : 'rtl')
 export function renderMarkdown(md: string): string {
   const renderer = new marked.Renderer()
   renderer.html = ({ text }) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+  const baseCode = renderer.code.bind(renderer)
+  renderer.code = (tok) => (tok.lang === 'mindmap' ? mindmapSvg(tok.text) : baseCode(tok))
+  // Pictures: only the app's own figures (figures/*.svg|png) are shown; other image links stay as text.
+  renderer.image = ({ href, text }) => /^figures\/[\w-]+\.(svg|png)$/.test(href)
+    ? `<figure class="doc-figure"><img src="${href}" alt="${text.replace(/"/g, '&quot;')}"/>${text ? `<figcaption>${text.replace(/</g, '&lt;')}</figcaption>` : ''}</figure>`
+    : text.replace(/</g, '&lt;')
   return marked.parse(md, { renderer, gfm: true, async: false }) as string
 }
 

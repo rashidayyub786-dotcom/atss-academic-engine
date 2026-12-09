@@ -85,3 +85,11 @@ body { @apply bg-white text-ink antialiased; }
 }
 .cert-border { border: 6px double var(--color-brand); padding: 12mm; min-height: 255mm; }
 .cert-line { border-bottom: 1.5px solid #000; width: 70%; margin: 18px auto 10px; height: 18px; }
+
+/* Pictures and mind maps inside documents */
+.doc-content figure.doc-figure, .doc-content figure.mindmap { margin: 0.8rem auto; text-align: center; break-inside: avoid; page-break-inside: avoid; }
+.doc-content figure.doc-figure { float: right; width: 46%; margin: 0.2rem 0 0.6rem 1rem; }
+.doc-content figure.doc-figure img { width: 100%; height: auto; display: block; }
+.doc-content h2 { clear: both; }
+.doc-content figure.mindmap svg { width: 100%; max-width: 640px; height: auto; }
+.doc-content figcaption { font-size: 0.8rem; color: #555; margin-top: 0.25rem; }

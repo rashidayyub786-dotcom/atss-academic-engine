@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.4 - 9 Dec 2026
+- Simpler, student-level ready-made lessons: big idea, pictures, auto-drawn mind maps (```mindmap blocks), critical thinking, creative writing; lesson plan fits 2 A4 pages. Grade 5 Mathematics rewritten with 8 diagrams (public/figures).
+
 ## v1.3 - 9 Dec 2026
 - Ready-made lessons: packs written in advance by Claude ship inside the app (src/data/packs) and load automatically as drafts when a matching library topic is added. Pilot: Grade 5 Mathematics, 8 topics (lesson plan, standard worksheet, homework, test).
 

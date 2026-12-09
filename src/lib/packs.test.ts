@@ -14,7 +14,7 @@ describe('ready-made packs', () => {
       for (const [title, docs] of topics) {
         expect(section.toLowerCase()).toContain(`> ${title} ::`)
         expect(docs.map((d) => d.kind + (d.level ?? ''))).toEqual(['lesson_plan', 'worksheetstandard', 'homework', 'test'])
-        docs.forEach((d) => expect(d.content.length).toBeGreaterThan(300))
+        docs.forEach((d) => expect(d.content.length).toBeGreaterThan(150))
       }
     })
   }
