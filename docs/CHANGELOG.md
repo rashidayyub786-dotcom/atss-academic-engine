@@ -1,5 +1,8 @@
 # Changelog
 
+
+## v2.0 - 9 Dec 2026
+- Ready lessons: Grade 5 Computer Science (5 topics) with a spreadsheet diagram. All lesson plans print on 2 A4 pages, worksheets on 1.
 ## v1.9 - 9 Dec 2026
 - Ready lessons: Grade 5 Social Studies (7 topics) with timeline, government chart and continents chart.
 
