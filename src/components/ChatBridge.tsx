@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import { ClipboardPaste, ExternalLink } from 'lucide-react'
 import { CLAUDE_CHAT_URL } from '../lib/manual'
 import { Button, Card, TextArea } from './ui'
@@ -11,6 +11,8 @@ export default function ChatBridge({ title, makePrompt, onSave, onClose }: {
   const [opened, setOpened] = useState(false); const [manual, setManual] = useState(false)
   const [msg, setMsg] = useState(''); const [err, setErr] = useState('')
   useEffect(() => { makePrompt().then(setPrompt) }, [makePrompt])
+  const box = useRef<HTMLDivElement>(null)
+  useEffect(() => { box.current?.scrollIntoView?.({ behavior: 'smooth', block: 'start' }) }, [])
 
   const open = async () => {
     try { await navigator.clipboard.writeText(prompt) } catch { /* prefilled link still works */ }
@@ -28,7 +30,7 @@ export default function ChatBridge({ title, makePrompt, onSave, onClose }: {
   }
 
   return (
-    <Card title={title} actions={<Button variant="ghost" onClick={onClose}>Close</Button>}>
+    <div ref={box} className="scroll-mt-20"><Card title={title} actions={<Button variant="ghost" onClick={onClose}>Close</Button>}>
       <div className="grid sm:grid-cols-2 gap-3">
         <div className="rounded-xl border border-gray-200 p-3">
           <p className="text-sm font-semibold mb-2">Step 1</p>
@@ -48,6 +50,6 @@ export default function ChatBridge({ title, makePrompt, onSave, onClose }: {
       {msg && <p role="status" className="text-sm text-green-800 mt-2">{msg}</p>}
       {err && <p role="alert" className="text-sm text-red-700 mt-2">{err}</p>}
       {!manual && <button className="text-xs text-gray-500 underline mt-3" onClick={() => setManual(true)}>Paste by hand instead</button>}
-    </Card>
+    </Card></div>
   )
 }
