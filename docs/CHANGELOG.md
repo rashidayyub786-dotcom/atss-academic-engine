@@ -1,5 +1,7 @@
 # Changelog
 
+## v6.0 - 9 Dec 2026 - Ready lessons: Grade 4 AI & Digital Skills (6 topics).
+
 ## v5.9 - 9 Dec 2026 - Ready lessons: Grade 4 Computer Science (5 topics).
 
 ## v5.8 - 9 Dec 2026 - Ready lessons: Grade 4 Social Studies (7 topics) with a map-scale figure.
