@@ -1,6 +1,9 @@
 # Changelog
 
 
+## v3.0 - 9 Dec 2026
+- Ready lessons: Grade 1 Islamiat in Urdu (5 topics).
+
 ## v2.9 - 9 Dec 2026
 - Ready lessons: Grade 1 Urdu (6 topics).
 
