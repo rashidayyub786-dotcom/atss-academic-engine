@@ -1,4 +1,6 @@
 import Library from './pages/Library'
+import Users from './pages/Users'
+import AuthGate, { RequireStaff } from './components/AuthGate'
 import ContentProgress from './pages/ContentProgress'
 import { HashRouter, Route, Routes } from 'react-router-dom'
 import Layout from './components/Layout'
@@ -25,22 +27,23 @@ export default function App() {
   return (
     <HashRouter>
       <Routes>
-        <Route element={<Layout />}>
+        <Route element={<AuthGate><Layout /></AuthGate>}>
           <Route index element={<Dashboard />} />
-          <Route path="setup" element={<Setup />} />
-          <Route path="settings" element={<Settings />} />
+          <Route path="setup" element={<RequireStaff><Setup /></RequireStaff>} />
+          <Route path="settings" element={<RequireStaff><Settings /></RequireStaff>} />
+          <Route path="users" element={<RequireStaff><Users /></RequireStaff>} />
           <Route path="library" element={<Library />} />
-          <Route path="progress" element={<ContentProgress />} />
+          <Route path="progress" element={<RequireStaff><ContentProgress /></RequireStaff>} />
           <Route path="topics" element={<Topics />} />
           <Route path="topics/:id" element={<TopicView />} />
           <Route path="docs/:id" element={<DocView />} />
           <Route path="diary" element={<Diary />} />
-          <Route path="teachers" element={<Teachers />} />
+          <Route path="teachers" element={<RequireStaff><Teachers /></RequireStaff>} />
           <Route path="questions" element={<QuestionBank />} />
           <Route path="papers" element={<Papers />} />
           <Route path="academy" element={<Academy />} />
           <Route path="board" element={<BoardPrep />} />
-          <Route path="report/:data" element={<ReportImport />} />
+          <Route path="report/:data" element={<RequireStaff><ReportImport /></RequireStaff>} />
         </Route>
         <Route path="print/doc/:id" element={<PrintDoc />} />
         <Route path="print/diary" element={<PrintDiary />} />

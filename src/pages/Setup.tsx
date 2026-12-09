@@ -3,6 +3,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { db, getSetting, setSetting, type Lang } from '../lib/db'
 import { DEFAULT_SUBJECTS, GRADES } from '../lib/defaults'
 import { normalizeWhatsapp } from '../lib/share'
+import SchoolFoundation from '../components/SchoolFoundation'
 import { Badge, Button, Card, Empty, Field, Input, Select } from '../components/ui'
 
 export const LANG_LABEL: Record<Lang, string> = { en: 'English (LTR)', ur: 'Urdu (RTL)', ar: 'Arabic (RTL)' }
@@ -10,7 +11,6 @@ export const LANG_LABEL: Record<Lang, string> = { en: 'English (LTR)', ur: 'Urdu
 export default function Setup() {
   const classes = useLiveQuery(() => db.classes.toArray(), [], [])
   const subjects = useLiveQuery(() => db.subjects.toArray(), [], [])
-  const [school, setSchool] = useState('')
   const [minutes, setMinutes] = useState('35')
   const [pwa, setPwa] = useState('')
   const [saved, setSaved] = useState(false)
@@ -19,7 +19,7 @@ export default function Setup() {
   const [subName, setSubName] = useState('')
   const [subLang, setSubLang] = useState<Lang>('en')
 
-  useEffect(() => { getSetting('schoolName', 'Al-Tarbiyyah School System, Haripur').then(setSchool); getSetting('periodMinutes', '35').then(setMinutes); getSetting('principalWhatsapp').then(setPwa) }, [])
+  useEffect(() => { getSetting('periodMinutes', '35').then(setMinutes); getSetting('principalWhatsapp').then(setPwa) }, [])
 
   const addClass = async () => {
     if (classes.some((c) => c.grade === grade && c.section === section.trim())) return
@@ -40,13 +40,11 @@ export default function Setup() {
 
   return (
     <>
-      <Card title="School">
-        <Field label="School name (printed on every document)">
-          <Input value={school} onChange={(e) => { setSchool(e.target.value); setSaved(false) }} />
-        </Field>
+      <SchoolFoundation />
+      <Card title="Teaching settings">
         <Field label="Period length (minutes)"><Input type="number" min={20} max={60} value={minutes} onChange={(e) => { setMinutes(e.target.value); setSaved(false) }} /></Field>
         <Field label="Principal's WhatsApp number (teacher reports come here)"><Input value={pwa} onChange={(e) => { setPwa(e.target.value); setSaved(false) }} placeholder="0300-1234567" inputMode="tel" /></Field>
-        <Button onClick={async () => { await setSetting('principalWhatsapp', normalizeWhatsapp(pwa)); await setSetting('schoolName', school.trim()); await setSetting('periodMinutes', String(Math.min(60, Math.max(20, +minutes || 35)))); setSaved(true) }}>Save</Button>
+        <Button onClick={async () => { await setSetting('principalWhatsapp', normalizeWhatsapp(pwa)); await setSetting('periodMinutes', String(Math.min(60, Math.max(20, +minutes || 35)))); setSaved(true) }}>Save</Button>
         {saved && <span className="ml-3 text-sm text-green-700">Saved</span>}
       </Card>
 

@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import logo from '../assets/branding/atss-logo.jpg'
+import SchoolLogo from './SchoolLogo'
 
 /** A4 page frame with school header. Use the browser's Print / Save as PDF. */
 export default function PrintFrame({ schoolName, title, meta, draft, toolbar, children }: {
@@ -14,7 +14,7 @@ export default function PrintFrame({ schoolName, title, meta, draft, toolbar, ch
       {draft && <p className="print:hidden text-center text-sm text-amber-800 mb-2">This is a draft. Approve it before final printing.</p>}
       <div className="a4-sheet">
         <header className="a4-header">
-          <img src={logo} alt="School logo" />
+          <SchoolLogo alt="School logo" />
           <div>
             <div className="a4-school">{schoolName}</div>
             <div className="a4-title">{title}{draft && <span className="a4-draft"> DRAFT</span>}</div>

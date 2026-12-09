@@ -46,3 +46,10 @@ Principal computer -> `wa.me/<teacher>` message containing `#/t/<compressed plan
 principal opens it on the same computer -> report saved to diary only if its token matches a recorded send.
 Content travels in the URL fragment, which is never sent to GitHub's servers.
 Limit: reports must be opened on the principal computer that sent the plan (data is local to it).
+
+## Foundation (v1.6)
+- **Tenancy:** `src/lib/tenancy.ts` keeps a list of schools in localStorage; each school's data lives in its own IndexedDB (`atss-academic-engine` for ATSS, `atss-school-<id>` for others). Switching school reloads the app on the other database, so data can never mix.
+- **Login and roles:** `src/lib/auth.ts`. Staff accounts in the `users` table (v4). Passwords stored only as salted PBKDF2-SHA256 hashes. Session lasts 12 hours on the device. Roles: principal, admin (everything), teacher (teaching pages only). `AuthGate` / `RequireStaff` guard the routes; the WhatsApp teacher link (`#/t/...`) and print pages stay open.
+- **Limit:** there is no server (by the owner's choice: GitHub-only, free), so accounts exist per device. Cross-device shared login would need a hosted backend.
+- **School profile:** settings `schoolName`, `schoolAddress`, `schoolLogo` (uploaded file, used as-is); tables `academicYears`, `campuses`.
+- **Content:** ready lessons in `src/data/packs/*.md`; Lesson Library (`/library`) and Content Progress (`/progress`) count real written and school-approved lessons.

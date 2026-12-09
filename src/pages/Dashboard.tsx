@@ -5,7 +5,7 @@ import { db } from '../lib/db'
 import { progressRows } from '../lib/teaching'
 import { NAV } from '../components/nav'
 import { Card, Empty } from '../components/ui'
-import logo from '../assets/branding/atss-logo.jpg'
+import SchoolLogo from '../components/SchoolLogo'
 
 export default function Dashboard() {
   const today = new Date().toISOString().slice(0, 10)
@@ -32,7 +32,7 @@ export default function Dashboard() {
         <div className="grid-glow absolute inset-0 opacity-60" aria-hidden />
         <div className="relative flex items-center gap-5 flex-wrap">
           {/* Official ATSS logo, used unchanged */}
-          <img src={logo} alt="ATSS logo" className="h-20 w-20 object-contain bg-white rounded-2xl p-1 shadow-2xl shadow-black/40 hidden sm:block" />
+          <SchoolLogo alt="ATSS logo" className="h-20 w-20 object-contain bg-white rounded-2xl p-1 shadow-2xl shadow-black/40 hidden sm:block" />
           <div className="flex-1 min-w-[14rem]">
             <p className="text-sm text-red-100 flex items-center gap-1"><Sparkles size={14} /> {hour < 12 ? 'Good morning' : hour < 17 ? 'Good afternoon' : 'Good evening'}</p>
             <h2 className="text-2xl md:text-3xl font-bold tracking-tight">{s.school}</h2>

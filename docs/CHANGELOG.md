@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.6 - 9 Dec 2026
+- Foundation: staff login (principal / admin / teacher) with salted PBKDF2 password hashes and role-based pages; Users & Roles page.
+- Multi-school on one device: each school has its own separate browser database (strict isolation), its own accounts, profile and logo.
+- School profile (name, address, logo upload; ATSS keeps its official logo unchanged), academic years (with current year) and campuses.
+
 ## v1.5 - 9 Dec 2026
 - Lesson Library page (Class → Subject → Chapter → Topic → Open lesson) and Content Progress dashboard (ready / verified per grade and subject, counted from real content).
 - API key and Claude-chat writing moved to optional sections; the core flow needs no key and no paid service.

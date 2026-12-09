@@ -1,3 +1,4 @@
+import { currentSchool } from './tenancy'
 import Dexie, { type Table } from 'dexie'
 
 /** All data stays on this computer (browser IndexedDB). No student data is stored. */
@@ -8,6 +9,11 @@ export type DocStatus = 'draft' | 'approved' | 'archived'
 export type Source = 'ai_proposed' | 'user_entered' | 'school_approved'
 
 export interface Setting { key: string; value: string }
+export type Role = 'principal' | 'admin' | 'teacher'
+/** Staff login account (no student accounts: the app stores no student data). Password stored only as a PBKDF2 hash. */
+export interface User { id?: number; name: string; username: string; role: Role; salt: string; hash: string; active: boolean; teacherId?: number; createdAt: string }
+export interface AcademicYear { id?: number; name: string; start: string; end: string; current: boolean }
+export interface Campus { id?: number; name: string; address: string }
 export interface SchoolClass { id?: number; grade: string; section: string }
 /** grades: classes this subject is offered in (empty = all classes). */
 export interface Subject { id?: number; name: string; lang: Lang; grades?: string[] }
@@ -54,6 +60,9 @@ export class AtssDb extends Dexie {
   sends!: Table<SendRecord, number>
   questions!: Table<Question, number>
   papers!: Table<Paper, number>
+  users!: Table<User, number>
+  academicYears!: Table<AcademicYear, number>
+  campuses!: Table<Campus, number>
   constructor(name = 'atss-academic-engine') {
     super(name)
     this.version(1).stores({
@@ -73,10 +82,15 @@ export class AtssDb extends Dexie {
       questions: '++id, topicId, [classId+subjectId], status',
       papers: '++id, [classId+subjectId], createdAt',
     })
+    this.version(4).stores({
+      users: '++id, &username, role',
+      academicYears: '++id, name',
+      campuses: '++id, name',
+    })
   }
 }
 
-export const db = new AtssDb()
+export const db = new AtssDb(currentSchool().dbName)
 export const now = () => new Date().toISOString()
 
 export async function getSetting(key: string, fallback = ''): Promise<string> {
@@ -111,7 +125,7 @@ export async function nextVersion(topicId: number, kind: DocKind, level?: Level,
   return Math.max(0, ...same.filter((d) => d.level === level).map((d) => d.version)) + 1
 }
 
-const TABLES = ['settings', 'classes', 'subjects', 'topics', 'docs', 'diary', 'teachers', 'assignments', 'sends', 'questions', 'papers'] as const
+const TABLES = ['settings', 'classes', 'subjects', 'topics', 'docs', 'diary', 'teachers', 'assignments', 'sends', 'questions', 'papers', 'users', 'academicYears', 'campuses'] as const
 
 /** Backup everything except the API key. */
 export async function exportBackup(database: AtssDb = db) {

@@ -1,3 +1,4 @@
+import SchoolsPanel from '../components/SchoolsPanel'
 import { useEffect, useRef, useState } from 'react'
 import { exportBackup, getSetting, importBackup, setSetting } from '../lib/db'
 import { DEFAULT_MODEL } from '../lib/claude'
@@ -33,6 +34,7 @@ export default function Settings() {
         </div>
       </Card>
       {msg && <p role="status" className="text-sm text-green-800">{msg}</p>}
+      <SchoolsPanel />
       <details className="mb-4"><summary className="cursor-pointer text-sm text-gray-600 px-1 py-2">Advanced (optional, paid): Claude API key</summary>
       <Card title="Claude API key (optional)">
         <p className="text-sm text-gray-600 mb-3"><b>Not needed.</b> Ready lessons work without any key. A key only adds automatic writing of new material, and Anthropic charges per use. To use a key, paste your Anthropic API key (from console.anthropic.com). It is saved only on this computer and is never included in backups.</p>
