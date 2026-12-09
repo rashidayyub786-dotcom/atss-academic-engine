@@ -17,7 +17,7 @@ Done = implemented and covered by a passing test or verified screenshot.
 | R17 | Claude only AI provider; key kept on device and out of backups | Done | claude + backup tests |
 | R26 | Backup and restore | Done | lib.test.ts |
 | R03-R06 | Logins, roles, audit logs | Not applicable under GitHub-only, no student data (D9, D10) | |
-| R18 | Question bank, paper versions A-D | Planned | |
+| R18 | Question bank, blueprints, paper versions A-D, answer keys | Done | assessment.test.ts |
 | R20 | AI subject PG-10, coding, robotics | Planned | |
 | R21 | Digital skills academy and portfolios | Planned | |
 | R22 | BISE Abbottabad board prep (verified sources only) | Planned | |

@@ -28,6 +28,18 @@ export interface DiaryEntry {
 /** Staff only (no student data). */
 export interface Teacher { id?: number; name: string; whatsapp: string; active: boolean }
 export interface Assignment { id?: number; teacherId: number; classId: number; subjectId: number }
+export type QType = 'mcq' | 'fill' | 'true_false' | 'short' | 'long'
+export type Difficulty = 'easy' | 'medium' | 'hard'
+export interface Question {
+  id?: number; topicId: number; classId: number; subjectId: number; type: QType; difficulty: Difficulty; marks: number
+  text: string; options?: string[]; answer: string; explanation: string; outcome: string
+  source: Source; status: 'draft' | 'approved'; usedCount: number; createdAt: string
+}
+export interface PaperVersion { label: string; questionIds: number[]; optionOrders: Record<number, number[]> }
+export interface Paper {
+  id?: number; classId: number; subjectId: number; title: string; examType: string; durationMin: number
+  instructions: string; topicIds: number[]; marks: Partial<Record<QType, number>>; versions: PaperVersion[]; createdAt: string
+}
 export interface SendRecord { id?: number; topicId: number; teacherId: number; token: string; sentAt: string }
 
 export class AtssDb extends Dexie {
@@ -40,6 +52,8 @@ export class AtssDb extends Dexie {
   teachers!: Table<Teacher, number>
   assignments!: Table<Assignment, number>
   sends!: Table<SendRecord, number>
+  questions!: Table<Question, number>
+  papers!: Table<Paper, number>
   constructor(name = 'atss-academic-engine') {
     super(name)
     this.version(1).stores({
@@ -54,6 +68,10 @@ export class AtssDb extends Dexie {
       teachers: '++id, name',
       assignments: '++id, teacherId, [classId+subjectId]',
       sends: '++id, topicId, teacherId, token',
+    })
+    this.version(3).stores({
+      questions: '++id, topicId, [classId+subjectId], status',
+      papers: '++id, [classId+subjectId], createdAt',
     })
   }
 }
@@ -93,7 +111,7 @@ export async function nextVersion(topicId: number, kind: DocKind, level?: Level,
   return Math.max(0, ...same.filter((d) => d.level === level).map((d) => d.version)) + 1
 }
 
-const TABLES = ['settings', 'classes', 'subjects', 'topics', 'docs', 'diary', 'teachers', 'assignments', 'sends'] as const
+const TABLES = ['settings', 'classes', 'subjects', 'topics', 'docs', 'diary', 'teachers', 'assignments', 'sends', 'questions', 'papers'] as const
 
 /** Backup everything except the API key. */
 export async function exportBackup(database: AtssDb = db) {

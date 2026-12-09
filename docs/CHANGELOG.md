@@ -1,5 +1,9 @@
 # Changelog
 
+## v0.6 - 9 Dec 2026
+- Question Bank: Claude writes 18 original practice questions per topic (MCQ, fill-in, true/false, short, long) with answers, difficulty and outcome; teachers add, edit, approve.
+- Exam Papers: choose chapters, exam type (class test, monthly, mid-term, final), counts and marks; balanced difficulty; versions A–D with shuffled questions and options; separate answer keys; A4 print. Papers are labelled school-made practice, never board papers.
+
 ## v0.5 - 9 Dec 2026
 - Teachers page: name, WhatsApp number, class + subject assignments (staff data only).
 - "Send on WhatsApp": teacher gets a link to her lesson plan (plus worksheets/test) to read, print or save as PDF on her phone.
