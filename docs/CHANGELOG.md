@@ -1,5 +1,7 @@
 # Changelog
 
+## v8.1 - 11 Dec 2026 - Ready lessons: Grade 7 Health & Physical Education (4 topics).
+
 ## v8.0 - 11 Dec 2026 - Ready lessons: Grade 7 AI & Digital Skills (6 topics).
 
 ## v7.9 - 11 Dec 2026 - Ready lessons: Grade 7 Computer Science (6 topics).
