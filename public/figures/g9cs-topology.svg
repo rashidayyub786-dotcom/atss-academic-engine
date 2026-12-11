@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" font-family="Arial, sans-serif">
+<rect width="300" height="300" fill="#fff"/>
+<text x="150" y="22" text-anchor="middle" font-size="16" font-weight="bold" fill="#b91c1c">Star topology</text>
+<g stroke="#111" stroke-width="2">
+<line x1="150" y1="85" x2="80" y2="50"/><line x1="150" y1="85" x2="220" y2="50"/>
+<line x1="150" y1="85" x2="80" y2="120"/><line x1="150" y1="85" x2="220" y2="120"/>
+</g>
+<rect x="128" y="72" width="44" height="26" rx="4" fill="#b91c1c"/>
+<text x="150" y="90" text-anchor="middle" font-size="11" fill="#fff" font-weight="bold">Switch</text>
+<g fill="#e5e7eb" stroke="#111" stroke-width="1.5">
+<rect x="60" y="38" width="40" height="24" rx="3"/><rect x="200" y="38" width="40" height="24" rx="3"/>
+<rect x="60" y="108" width="40" height="24" rx="3"/><rect x="200" y="108" width="40" height="24" rx="3"/>
+</g>
+<g font-size="10" text-anchor="middle"><text x="80" y="54">PC</text><text x="220" y="54">PC</text><text x="80" y="124">PC</text><text x="220" y="124">PC</text></g>
+<line x1="20" y1="152" x2="280" y2="152" stroke="#ccc" stroke-dasharray="4 4"/>
+<text x="150" y="178" text-anchor="middle" font-size="16" font-weight="bold" fill="#b91c1c">Bus topology</text>
+<line x1="30" y1="250" x2="270" y2="250" stroke="#111" stroke-width="4"/>
+<g stroke="#111" stroke-width="2"><line x1="60" y1="250" x2="60" y2="222"/><line x1="120" y1="250" x2="120" y2="222"/><line x1="180" y1="250" x2="180" y2="222"/><line x1="240" y1="250" x2="240" y2="222"/></g>
+<g fill="#e5e7eb" stroke="#111" stroke-width="1.5"><rect x="40" y="198" width="40" height="24" rx="3"/><rect x="100" y="198" width="40" height="24" rx="3"/><rect x="160" y="198" width="40" height="24" rx="3"/><rect x="220" y="198" width="40" height="24" rx="3"/></g>
+<g font-size="10" text-anchor="middle"><text x="60" y="214">PC</text><text x="120" y="214">PC</text><text x="180" y="214">PC</text><text x="240" y="214">PC</text></g>
+<text x="150" y="275" text-anchor="middle" font-size="11">one shared cable (backbone)</text>
+<rect x="24" y="244" width="6" height="12" fill="#b91c1c"/><rect x="270" y="244" width="6" height="12" fill="#b91c1c"/>
+<text x="150" y="292" text-anchor="middle" font-size="10" fill="#555">red ends = terminators</text>
+</svg>
