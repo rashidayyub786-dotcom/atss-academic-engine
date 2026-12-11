@@ -1,5 +1,7 @@
 # Changelog
 
+## v9.6 - 11 Dec 2026 - Ready lessons: Grade 9 Urdu (8 topics).
+
 ## v9.5 - 11 Dec 2026 - Ready lessons: Grade 9 English (11 topics).
 
 ## v9.4 - 11 Dec 2026 - Ready lessons: Grade 9 Mathematics (11 topics, linear graph figure).
