@@ -1,5 +1,7 @@
 # Changelog
 
+## v9.2 - 11 Dec 2026 - Ready lessons: Grade 8 Health & PE (4 topics).
+
 ## v9.1 - 11 Dec 2026 - Ready lessons: Grade 8 AI & Digital Skills (7 topics).
 
 ## v9.0 - 11 Dec 2026 - Ready lessons: Grade 8 Computer Science (6 topics).
