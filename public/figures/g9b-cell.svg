@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" font-family="Arial, sans-serif">
+<rect width="300" height="300" fill="#fff"/>
+<text x="150" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#b91c1c">Animal cell</text>
+<ellipse cx="120" cy="160" rx="95" ry="95" fill="#fde8e8" stroke="#111" stroke-width="2.5"/>
+<circle cx="115" cy="145" r="30" fill="#fca5a5" stroke="#111" stroke-width="2"/>
+<circle cx="118" cy="143" r="10" fill="#7f1d1d"/>
+<ellipse cx="75" cy="210" rx="22" ry="11" fill="#fff" stroke="#b91c1c" stroke-width="2"/>
+<path d="M56 210 q6 -8 12 0 t12 0 t12 0" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+<ellipse cx="160" cy="210" rx="20" ry="10" fill="#fff" stroke="#b91c1c" stroke-width="2"/>
+<path d="M143 210 q5 -7 10 0 t10 0 t10 0" fill="none" stroke="#b91c1c" stroke-width="1.5"/>
+<g fill="#111"><circle cx="170" cy="115" r="2.5"/><circle cx="178" cy="124" r="2.5"/><circle cx="80" cy="100" r="2.5"/><circle cx="110" cy="235" r="2.5"/></g>
+<g stroke="#111" stroke-width="1.2">
+<line x1="122" y1="140" x2="228" y2="55"/>
+<line x1="143" y1="135" x2="228" y2="90"/>
+<line x1="178" y1="124" x2="228" y2="125"/>
+<line x1="210" y1="170" x2="228" y2="170"/>
+<line x1="178" y1="212" x2="228" y2="240"/>
+</g>
+<g font-size="11" fill="#111">
+<text x="232" y="59">nucleolus</text><text x="232" y="94">nucleus</text><text x="232" y="129">ribosome</text><text x="232" y="166">cell</text><text x="232" y="179">membrane</text><text x="232" y="238">mito-</text><text x="232" y="251">chondrion</text>
+</g>
+<text x="40" y="182" font-size="11" fill="#555">cytoplasm</text>
+</svg>

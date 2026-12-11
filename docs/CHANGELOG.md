@@ -1,5 +1,7 @@
 # Changelog
 
+## v10.1 - 11 Dec 2026 - Ready lessons: Grade 9 Biology (9 topics) + animal cell figure.
+
 ## v10.0 - 11 Dec 2026 - Ready lessons: Grade 9 Computer Science (7 topics) + network topology figure.
 
 ## v9.9 - 11 Dec 2026 - Ready lessons: Grade 9 AI & Digital Skills (7 topics).
