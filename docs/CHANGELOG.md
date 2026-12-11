@@ -1,5 +1,7 @@
 # Changelog
 
+## v9.9 - 11 Dec 2026 - Ready lessons: Grade 9 AI & Digital Skills (7 topics).
+
 ## v9.8 - 11 Dec 2026 - Ready lessons: Grade 9 Islamiat (6 topics).
 
 ## v9.7 - 11 Dec 2026 - Ready lessons: Grade 9 Quran (4 topics).
