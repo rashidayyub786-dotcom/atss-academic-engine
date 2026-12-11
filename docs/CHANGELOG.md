@@ -1,5 +1,7 @@
 # Changelog
 
+## v9.4 - 11 Dec 2026 - Ready lessons: Grade 9 Mathematics (11 topics, linear graph figure).
+
 ## v9.3 - 11 Dec 2026 - Ready lessons: Grade 8 Arabic (6 topics). Grade 8 complete (75/75).
 
 ## v9.2 - 11 Dec 2026 - Ready lessons: Grade 8 Health & PE (4 topics).
