@@ -1,5 +1,7 @@
 # Changelog
 
+## v10.5 - 11 Dec 2026 - Ready lessons: Grade 10 Mathematics (11 topics) + tangent figure.
+
 ## v10.4 - 11 Dec 2026 - Ready lessons: Grade 9 Pakistan Studies (6 topics). Grade 9 complete (86/86).
 
 ## v10.3 - 11 Dec 2026 - Ready lessons: Grade 9 Physics (9 topics) + see-saw moments figure.
