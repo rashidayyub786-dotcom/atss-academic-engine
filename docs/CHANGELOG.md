@@ -1,5 +1,7 @@
 # Changelog
 
+## v11.0 - 11 Dec 2026 - Ready lessons: Grade 10 AI & Digital Skills (7 topics).
+
 ## v10.9 - 11 Dec 2026 - Ready lessons: Grade 10 Islamiat (6 topics).
 
 ## v10.8 - 11 Dec 2026 - Ready lessons: Grade 10 Quran (4 topics).
