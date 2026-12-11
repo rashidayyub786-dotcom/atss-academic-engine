@@ -1,5 +1,7 @@
 # Changelog
 
+## v8.3 - 11 Dec 2026 - Ready lessons: Grade 8 Mathematics (10 topics, 2 figures).
+
 ## v8.2 - 11 Dec 2026 - Ready lessons: Grade 7 Arabic (6 topics). Grade 7 complete (73/73).
 
 ## v8.1 - 11 Dec 2026 - Ready lessons: Grade 7 Health & Physical Education (4 topics).
