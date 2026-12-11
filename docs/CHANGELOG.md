@@ -1,5 +1,7 @@
 # Changelog
 
+## v7.8 - 11 Dec 2026 - Ready lessons: Grade 7 Social Studies (6 topics).
+
 ## v7.7 - 11 Dec 2026 - Ready lessons: Grade 7 General Science (9 topics).
 
 ## v7.6 - 11 Dec 2026 - Ready lessons: Grade 7 Islamiat (6 topics).
