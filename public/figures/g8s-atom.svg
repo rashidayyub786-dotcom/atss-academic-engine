@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" font-family="Arial, sans-serif" font-size="14">
+<rect width="300" height="300" fill="#fff"/>
+<text x="150" y="24" text-anchor="middle" font-weight="bold" font-size="16">Carbon atom (C)</text>
+<circle cx="150" cy="150" r="60" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="150" cy="150" r="105" fill="none" stroke="#94a3b8" stroke-width="2"/>
+<circle cx="150" cy="150" r="28" fill="#fee2e2" stroke="#dc2626" stroke-width="2.5"/>
+<text x="150" y="147" text-anchor="middle" font-weight="bold" fill="#dc2626">6p</text>
+<text x="150" y="163" text-anchor="middle" font-weight="bold" fill="#111">6n</text>
+<g fill="#1e3a8a">
+<circle cx="90" cy="150" r="7"/><circle cx="210" cy="150" r="7"/>
+<circle cx="150" cy="45" r="7"/><circle cx="150" cy="255" r="7"/><circle cx="45" cy="150" r="7"/><circle cx="255" cy="150" r="7"/>
+</g>
+<text x="20" y="285" font-size="13"><tspan fill="#dc2626" font-weight="bold">p</tspan> proton (+)   <tspan font-weight="bold">n</tspan> neutron (0)   <tspan fill="#1e3a8a" font-weight="bold">●</tspan> electron (−)</text>
+<text x="222" y="112" font-size="12" fill="#475569">shell 1: 2</text>
+<text x="200" y="60" font-size="12" fill="#475569">shell 2: 4</text>
+</svg>
