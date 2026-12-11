@@ -1,5 +1,7 @@
 # Changelog
 
+## v9.0 - 11 Dec 2026 - Ready lessons: Grade 8 Computer Science (6 topics).
+
 ## v8.9 - 11 Dec 2026 - Ready lessons: Grade 8 Social Studies (7 topics).
 
 ## v8.8 - 11 Dec 2026 - Ready lessons: Grade 8 General Science (9 topics, atom figure).
