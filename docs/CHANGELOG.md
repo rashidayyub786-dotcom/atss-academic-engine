@@ -1,5 +1,7 @@
 # Changelog
 
+## v9.8 - 11 Dec 2026 - Ready lessons: Grade 9 Islamiat (6 topics).
+
 ## v9.7 - 11 Dec 2026 - Ready lessons: Grade 9 Quran (4 topics).
 
 ## v9.6 - 11 Dec 2026 - Ready lessons: Grade 9 Urdu (8 topics).
