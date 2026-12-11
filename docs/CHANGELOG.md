@@ -1,5 +1,7 @@
 # Changelog
 
+## v10.4 - 11 Dec 2026 - Ready lessons: Grade 9 Pakistan Studies (6 topics). Grade 9 complete (86/86).
+
 ## v10.3 - 11 Dec 2026 - Ready lessons: Grade 9 Physics (9 topics) + see-saw moments figure.
 
 ## v10.2 - 11 Dec 2026 - Ready lessons: Grade 9 Chemistry (8 topics) + sodium atom figure.
