@@ -1,5 +1,7 @@
 # Changelog
 
+## v10.2 - 11 Dec 2026 - Ready lessons: Grade 9 Chemistry (8 topics) + sodium atom figure.
+
 ## v10.1 - 11 Dec 2026 - Ready lessons: Grade 9 Biology (9 topics) + animal cell figure.
 
 ## v10.0 - 11 Dec 2026 - Ready lessons: Grade 9 Computer Science (7 topics) + network topology figure.
