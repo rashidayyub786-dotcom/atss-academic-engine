@@ -1,5 +1,7 @@
 # Changelog
 
+## v7.6 - 11 Dec 2026 - Ready lessons: Grade 7 Islamiat (6 topics).
+
 ## v7.5 - 11 Dec 2026 - Ready lessons: Grade 7 Quran (4 topics).
 
 ## v7.4 - 9 Dec 2026 - Ready lessons: Grade 7 Urdu (7 topics).
