@@ -1,5 +1,7 @@
 # Changelog
 
+## v7.9 - 11 Dec 2026 - Ready lessons: Grade 7 Computer Science (6 topics).
+
 ## v7.8 - 11 Dec 2026 - Ready lessons: Grade 7 Social Studies (6 topics).
 
 ## v7.7 - 11 Dec 2026 - Ready lessons: Grade 7 General Science (9 topics).
