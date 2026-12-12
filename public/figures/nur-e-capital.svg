@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" font-family="Arial, sans-serif">
+<rect width="300" height="300" fill="#fff"/>
+<text x="150" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#b91c1c">Big letter, small letter</text>
+<g font-size="44" font-weight="bold" text-anchor="middle">
+<text x="60" y="95" fill="#b91c1c">A</text><text x="120" y="95" fill="#111">a</text><text x="190" y="95" fill="#b91c1c">B</text><text x="250" y="95" fill="#111">b</text>
+<text x="60" y="175" fill="#b91c1c">C</text><text x="120" y="175" fill="#111">c</text><text x="190" y="175" fill="#b91c1c">D</text><text x="250" y="175" fill="#111">d</text>
+<text x="60" y="255" fill="#b91c1c">E</text><text x="120" y="255" fill="#111">e</text><text x="190" y="255" fill="#b91c1c">F</text><text x="250" y="255" fill="#111">f</text>
+</g>
+<g stroke="#ccc" stroke-width="2"><line x1="150" y1="50" x2="150" y2="270"/><line x1="20" y1="120" x2="280" y2="120"/><line x1="20" y1="200" x2="280" y2="200"/></g>
+<text x="150" y="292" text-anchor="middle" font-size="13" fill="#444">Same sound, two shapes</text>
+</svg>
