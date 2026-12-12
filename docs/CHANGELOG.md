@@ -1,5 +1,7 @@
 # Changelog
 
+## v11.5 - 12 Dec 2026 - Ready lessons: Grade 10 Pakistan Studies (6 topics). Grade 10 complete.
+
 ## v11.4 - 12 Dec 2026 - Ready lessons: Grade 10 Physics (9 topics).
 
 ## v11.3 - 12 Dec 2026 - Ready lessons: Grade 10 Chemistry (8 topics).
