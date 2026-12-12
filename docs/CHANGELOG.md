@@ -1,5 +1,7 @@
 # Changelog
 
+## v12.1 - 12 Dec 2026 - Ready lessons: Play Group General Knowledge (5), Art & Drawing (4), AI & Digital Skills (4). Play Group complete.
+
 ## v12.0 - 12 Dec 2026 - Ready lessons: Play Group Islamiat (5 topics).
 
 ## v11.9 - 12 Dec 2026 - Ready lessons: Play Group Quran (5 topics).
