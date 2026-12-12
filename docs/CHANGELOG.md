@@ -1,5 +1,7 @@
 # Changelog
 
+## v11.9 - 12 Dec 2026 - Ready lessons: Play Group Quran (5 topics).
+
 ## v11.8 - 12 Dec 2026 - Ready lessons: Play Group Mathematics (6 topics) with 2 figures.
 
 ## v11.7 - 12 Dec 2026 - Ready lessons: Play Group Urdu (6 topics).
