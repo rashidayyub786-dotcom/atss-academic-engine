@@ -1,5 +1,7 @@
 # Changelog
 
+## v13.0 - 12 Dec 2026 - Ready lessons: Prep Mathematics (7) with tens figure.
+
 ## v12.9 - 12 Dec 2026 - Ready lessons: Prep Urdu (6).
 
 ## v12.8 - 12 Dec 2026 - Ready lessons: Prep English (7) with blending figure.
