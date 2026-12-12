@@ -1,5 +1,7 @@
 # Changelog
 
+## v12.4 - 12 Dec 2026 - Ready lessons: Nursery Mathematics (6 topics) with a figure.
+
 ## v12.3 - 12 Dec 2026 - Ready lessons: Nursery Urdu (6 topics).
 
 ## v12.2 - 12 Dec 2026 - Ready lessons: Nursery English (7 topics) with a figure.
