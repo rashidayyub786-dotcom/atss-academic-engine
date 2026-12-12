@@ -1,5 +1,7 @@
 # Changelog
 
+## v12.3 - 12 Dec 2026 - Ready lessons: Nursery Urdu (6 topics).
+
 ## v12.2 - 12 Dec 2026 - Ready lessons: Nursery English (7 topics) with a figure.
 
 ## v12.1 - 12 Dec 2026 - Ready lessons: Play Group General Knowledge (5), Art & Drawing (4), AI & Digital Skills (4). Play Group complete.
