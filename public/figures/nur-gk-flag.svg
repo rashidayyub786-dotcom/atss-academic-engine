@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" font-family="Arial, sans-serif">
+<rect width="300" height="300" fill="#fff"/>
+<text x="150" y="40" text-anchor="middle" font-size="18" font-weight="bold" fill="#b91c1c">Our flag</text>
+<rect x="15" y="60" width="270" height="180" fill="#01411C" stroke="#111" stroke-width="2"/>
+<rect x="15" y="60" width="67.5" height="180" fill="#fff" stroke="#111" stroke-width="2"/>
+<circle cx="190" cy="150" r="54" fill="#fff"/>
+<circle cx="207" cy="134" r="48" fill="#01411C"/>
+<polygon points="245.0,97.1 239.0,107.5 246.4,117.0 234.6,114.5 227.9,124.5 226.6,112.5 215.0,109.2 226.1,104.3 225.6,92.2 233.7,101.2" fill="#fff"/>
+<text x="150" y="275" text-anchor="middle" font-size="15" fill="#111">green, white, crescent and star</text>
+</svg>
