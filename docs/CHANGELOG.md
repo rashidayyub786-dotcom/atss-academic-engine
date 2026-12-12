@@ -1,5 +1,7 @@
 # Changelog
 
+## v11.3 - 12 Dec 2026 - Ready lessons: Grade 10 Chemistry (8 topics).
+
 ## v11.2 - 12 Dec 2026 - Ready lessons: Grade 10 Biology (9 topics) with reflex-arc figure.
 
 ## v11.1 - 11 Dec 2026 - Ready lessons: Grade 10 Computer Science (7 topics).
