@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" font-family="Arial, sans-serif">
+<rect width="300" height="300" fill="#fff"/>
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#111"/></marker></defs>
+<text x="150" y="20" text-anchor="middle" font-size="15" font-weight="bold" fill="#b91c1c">Reflex arc</text>
+<g font-size="12" text-anchor="middle">
+<rect x="20" y="38" width="120" height="36" rx="8" fill="#fde8e8" stroke="#111" stroke-width="2"/><text x="80" y="54">Stimulus</text><text x="80" y="68" font-size="10">(hot pan)</text>
+<rect x="20" y="98" width="120" height="36" rx="8" fill="#fde8e8" stroke="#111" stroke-width="2"/><text x="80" y="114">Receptor</text><text x="80" y="128" font-size="10">(skin)</text>
+<rect x="20" y="158" width="120" height="36" rx="8" fill="#fca5a5" stroke="#111" stroke-width="2"/><text x="80" y="181">Sensory neuron</text>
+<rect x="90" y="222" width="120" height="44" rx="8" fill="#111" stroke="#111" stroke-width="2"/><text x="150" y="240" fill="#fff">Relay neuron</text><text x="150" y="256" fill="#fff" font-size="10">(spinal cord)</text>
+<rect x="160" y="158" width="120" height="36" rx="8" fill="#fca5a5" stroke="#111" stroke-width="2"/><text x="220" y="181">Motor neuron</text>
+<rect x="160" y="98" width="120" height="36" rx="8" fill="#fde8e8" stroke="#111" stroke-width="2"/><text x="220" y="114">Effector</text><text x="220" y="128" font-size="10">(arm muscle)</text>
+<rect x="160" y="38" width="120" height="36" rx="8" fill="#fde8e8" stroke="#111" stroke-width="2"/><text x="220" y="54">Response</text><text x="220" y="68" font-size="10">(hand pulls away)</text>
+</g>
+<g stroke="#111" stroke-width="2" fill="none" marker-end="url(#a)">
+<line x1="80" y1="74" x2="80" y2="96"/><line x1="80" y1="134" x2="80" y2="156"/>
+<path d="M80,194 L80,244 L88,244"/>
+<path d="M212,244 L220,244 L220,196"/>
+<line x1="220" y1="158" x2="220" y2="136"/><line x1="220" y1="98" x2="220" y2="76"/>
+</g>
+<text x="150" y="290" text-anchor="middle" font-size="11" fill="#444">Fast, automatic, no thinking needed</text>
+</svg>
