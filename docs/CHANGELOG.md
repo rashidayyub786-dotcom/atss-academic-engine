@@ -1,5 +1,7 @@
 # Changelog
 
+## v12.8 - 12 Dec 2026 - Ready lessons: Prep English (7) with blending figure.
+
 ## v12.7 - 12 Dec 2026 - Ready lessons: Nursery General Knowledge (5), Art & Drawing (4), AI & Digital Skills (4). Nursery complete.
 
 ## v12.6 - 12 Dec 2026 - Ready lessons: Nursery Islamiat (5 topics).

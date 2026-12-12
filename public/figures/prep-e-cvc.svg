@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" font-family="Arial, sans-serif">
+<rect width="300" height="300" fill="#fff"/>
+<text x="150" y="28" text-anchor="middle" font-size="16" font-weight="bold" fill="#b91c1c">Blend the sounds</text>
+<g font-size="40" font-weight="bold" text-anchor="middle">
+<rect x="25" y="55" width="70" height="70" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/><text x="60" y="104" fill="#111">s</text>
+<rect x="115" y="55" width="70" height="70" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/><text x="150" y="104" fill="#b91c1c">u</text>
+<rect x="205" y="55" width="70" height="70" rx="10" fill="#fee2e2" stroke="#b91c1c" stroke-width="2"/><text x="240" y="104" fill="#111">n</text>
+</g>
+<g stroke="#111" stroke-width="3" fill="none"><path d="M60 135 Q150 175 240 135"/><path d="M150 160 L150 185"/><path d="M140 177 L150 190 L160 177"/></g>
+<circle cx="110" cy="245" r="28" fill="#facc15" stroke="#ca8a04" stroke-width="3"/>
+<g stroke="#ca8a04" stroke-width="3"><line x1="110" y1="205" x2="110" y2="195"/><line x1="70" y1="245" x2="60" y2="245"/><line x1="82" y1="217" x2="75" y2="210"/><line x1="82" y1="273" x2="75" y2="280"/><line x1="138" y1="217" x2="145" y2="210"/></g>
+<text x="210" y="258" text-anchor="middle" font-size="40" font-weight="bold" fill="#111">sun</text>
+</svg>
