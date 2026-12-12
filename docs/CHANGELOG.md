@@ -1,5 +1,7 @@
 # Changelog
 
+## v11.6 - 12 Dec 2026 - Ready lessons: Play Group English (7 topics) with 2 figures.
+
 ## v11.5 - 12 Dec 2026 - Ready lessons: Grade 10 Pakistan Studies (6 topics). Grade 10 complete.
 
 ## v11.4 - 12 Dec 2026 - Ready lessons: Grade 10 Physics (9 topics).

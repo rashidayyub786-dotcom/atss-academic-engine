@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300" font-family="Arial, sans-serif">
+<rect width="300" height="300" fill="#fff"/>
+<g font-size="54" font-weight="bold" fill="#b91c1c" text-anchor="middle"><text x="55" y="70">a</text><text x="150" y="70">b</text><text x="245" y="70">c</text></g>
+<circle cx="55" cy="160" r="38" fill="#dc2626" stroke="#111" stroke-width="3"/><path d="M55,122 q4,-16 14,-20" stroke="#111" stroke-width="4" fill="none"/><ellipse cx="72" cy="112" rx="12" ry="6" fill="#16a34a" stroke="#111" stroke-width="2"/>
+<circle cx="150" cy="160" r="38" fill="#fff" stroke="#111" stroke-width="3"/><path d="M112,160 h76 M150,122 v76" stroke="#dc2626" stroke-width="5"/><path d="M122,133 q28,27 0,54 M178,133 q-28,27 0,54" stroke="#111" stroke-width="2" fill="none"/>
+<circle cx="245" cy="168" r="34" fill="#f59e0b" stroke="#111" stroke-width="3"/><path d="M215,150 l4,-34 l20,20 z M275,150 l-4,-34 l-20,20 z" fill="#f59e0b" stroke="#111" stroke-width="3" stroke-linejoin="round"/><circle cx="233" cy="162" r="4" fill="#111"/><circle cx="257" cy="162" r="4" fill="#111"/><path d="M239,178 q6,6 12,0" stroke="#111" stroke-width="2" fill="none"/><path d="M220,176 h-20 M220,182 h-18 M270,176 h20 M270,182 h18" stroke="#111" stroke-width="2"/>
+<g font-size="20" text-anchor="middle" fill="#111"><text x="55" y="240">apple</text><text x="150" y="240">ball</text><text x="245" y="240">cat</text></g>
+<text x="150" y="285" text-anchor="middle" font-size="14" fill="#444">Say the sound, then the word</text>
+</svg>
